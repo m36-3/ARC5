@@ -1,0 +1,142 @@
+/* =============================================================
+   lesson.css — إضافات صفحات مقالات المستوى الأول
+   فوق UNIT01/article.css (الهوية والألوان والوضع الليلي).
+   ============================================================= */
+
+.lesson-page .lesson-en {
+  font-family: 'Poppins', sans-serif;
+  text-align: left;
+  color: var(--color-text-secondary);
+  font-size: 1rem;
+}
+.lesson-page .lesson-meta { justify-content: flex-start; }
+.lesson-page .article-stats-grid { flex-wrap: wrap; }
+
+/* رأس القسم وروابط الاقتباس */
+.lesson-page .sub-heading {
+  font-size: 1.1rem;
+  font-weight: 800;
+  margin: 28px 0 10px;
+  color: var(--color-text-primary);
+}
+.lesson-page .article-body-wrapper ul,
+.lesson-page .article-body-wrapper ol {
+  padding-inline-start: 1.4em;
+  margin: 0 0 18px;
+  line-height: 1.9;
+}
+.lesson-page .article-body-wrapper li { margin-bottom: 6px; }
+
+sup.cite { font-size: 0.72em; line-height: 0; }
+sup.cite a {
+  color: var(--color-primary);
+  text-decoration: none;
+  font-family: 'Poppins', sans-serif;
+  padding: 0 1px;
+}
+sup.cite a:hover { text-decoration: underline; }
+
+/* ملاحظات وتنبيهات داخل النص */
+.note-inline {
+  background: rgba(245, 158, 11, 0.08);
+  border-right: 4px solid var(--color-warning);
+  padding: 12px 16px;
+  border-radius: var(--border-radius-sm);
+  font-size: 0.95em;
+}
+.lesson-page blockquote {
+  margin: 0 0 18px;
+  padding: 12px 18px;
+  border-right: 4px solid var(--color-disabled);
+  background: rgba(100, 116, 139, 0.07);
+  border-radius: var(--border-radius-sm);
+  color: var(--color-text-primary);
+}
+.lesson-page blockquote p { margin: 0 0 6px; }
+.lesson-page blockquote p:last-child { margin: 0; }
+
+/* أهداف التعلّم والخلاصة */
+.objectives-box { align-items: flex-start; }
+.objectives-box ol { margin: 8px 0 0; padding-inline-start: 1.3em; font-size: 14px; line-height: 1.8; }
+.summary-box {
+  background-color: rgba(16, 185, 129, 0.06);
+  border-right-color: var(--color-success);
+}
+.summary-box .callout-icon { color: var(--color-success); }
+.summary-box ul { margin: 0; padding-inline-start: 1.3em; }
+
+/* مثال تطبيقي */
+.example-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-right: 4px solid var(--color-secondary);
+  border-radius: var(--border-radius-sm);
+  padding: 18px 22px;
+  box-shadow: var(--shadow-soft);
+}
+.example-card > :last-child { margin-bottom: 0; }
+
+/* اختبر فهمك */
+.self-check { display: flex; flex-direction: column; gap: 16px; }
+.sc-item {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--border-radius-sm);
+  padding: 18px 20px;
+}
+.sc-q { margin: 0 0 10px; font-weight: 700; }
+.sc-num {
+  display: inline-block;
+  min-width: 2.4em;
+  text-align: center;
+  background: rgba(37, 99, 235, 0.1);
+  color: var(--color-primary);
+  border-radius: var(--border-radius-badge);
+  padding: 2px 10px;
+  margin-inline-end: 6px;
+  font-size: 0.85em;
+}
+.sc-options { list-style: none; margin: 0 0 12px; padding: 0; display: grid; gap: 8px; }
+.sc-options li {
+  background: rgba(100, 116, 139, 0.07);
+  border-radius: 10px;
+  padding: 8px 12px;
+  margin: 0;
+}
+.sc-answer summary {
+  cursor: pointer;
+  color: var(--color-primary);
+  font-weight: 700;
+  list-style: none;
+  padding: 6px 0;
+}
+.sc-answer summary::-webkit-details-marker { display: none; }
+.sc-answer summary::before { content: "▸ "; display: inline-block; transition: transform .2s; }
+.sc-answer[open] summary::before { transform: rotate(90deg); }
+.sc-answer p { margin: 8px 0 0; padding: 12px 14px; background: rgba(16, 185, 129, 0.07); border-radius: 10px; }
+
+/* المراجع */
+.references { font-size: 0.9rem; line-height: 1.7; color: var(--color-text-secondary); text-align: left; }
+.references ol { padding-inline-start: 0; padding-left: 1.6em; }
+.references li { margin-bottom: 10px; overflow-wrap: anywhere; }
+.references li:target { background: rgba(37, 99, 235, 0.1); border-radius: 8px; }
+.references a { color: var(--color-primary); }
+.references .sub-heading { font-family: var(--font-sans); direction: rtl; text-align: right; }
+
+/* أزرار نهاية الدرس */
+.lesson-page .check-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+
+@media (max-width: 768px) {
+  .lesson-page .article-stats-grid { gap: 8px; }
+  .lesson-page .check-actions .btn { width: 100%; justify-content: center; text-align: center; }
+  .example-card, .sc-item { padding: 14px 16px; }
+}
+
+@media print {
+  .sc-answer { display: block; }
+  .sc-answer summary { display: none; }
+}
+
+/* نتيجة الاختبار: "2 / 4" تبقى بترتيبها في الاتجاه RTL */
+.quiz-score, .quiz-last-result { direction: ltr; unicode-bidi: isolate; }
+.quiz-last-result { display:inline-block; }
