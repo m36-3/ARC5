@@ -1,0 +1,44 @@
+/* =============================================================
+   site-header.css — الترويسة الموحدة للصفحات التي لا تحمّل main.css
+   (المقالات، الفرص وورش العمل، دليل النشر، فضاء الوحدة).
+   مطابقة بصرياً لترويسة الصفحة الرئيسية وصفحات المسارات والأدوات.
+   كل القواعد محصورة داخل #main-header حتى لا تتعارض مع Tailwind.
+   ============================================================= */
+#main-header {
+  --h-navy: #0f2c59; --h-blue: #1b63b9; --h-hero: #093d75;
+  background: #fff; box-shadow: 0 8px 24px rgba(149, 157, 165, .12);
+  position: sticky; top: 0; z-index: 40; padding: 15px 0;
+  font-family: 'Cairo', 'Tajawal', sans-serif; direction: rtl; text-align: right; line-height: 1.5;
+}
+#main-header *, #main-header *::before, #main-header *::after { box-sizing: border-box; }
+#main-header .container { width: 100%; max-width: 1200px; margin: 0 auto; padding: 0 20px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+#main-header a { text-decoration: none; color: inherit; }
+#main-header ul { list-style: none; margin: 0; padding: 0; }
+#main-header #logo-wrapper { display: flex; align-items: center; gap: 12px; flex: 0 0 auto; }
+#main-header #site-logo { height: 45px; width: auto; display: block; }
+#main-header #logo-text { font-size: 1.25rem; font-weight: 700; color: var(--h-navy); white-space: nowrap; }
+#main-header #desktop-nav { display: block; }
+#main-header #nav-list { display: flex; gap: 30px; font-size: .95rem; }
+#main-header #nav-list a { color: var(--h-navy); font-weight: 500; padding: 6px 2px; opacity: .72; transition: opacity .2s, color .2s; border-bottom: 2px solid transparent; }
+#main-header #nav-list a:hover { opacity: 1; }
+#main-header #nav-list a.active { opacity: 1; color: var(--h-blue); border-bottom-color: var(--h-blue); font-weight: 700; }
+#main-header #auth-actions { display: flex; align-items: center; gap: 12px; flex: 0 0 auto; }
+#main-header #auth-actions a, #main-header #auth-actions button { white-space: nowrap; }
+#main-header .btn { padding: 10px 22px; border-radius: 16px; font-size: .95rem; font-weight: 600; font-family: inherit; cursor: pointer; border: 0; background: none; color: var(--h-navy); }
+#main-header .btn-link { padding: 8px 12px; }
+#main-header .nav-toggle { display: none; background: none; border: 0; font-size: 1.4rem; color: var(--h-navy); cursor: pointer; padding: 6px 10px; }
+
+@media (max-width: 1200px) { #main-header #nav-list { gap: 16px; } #main-header #nav-list a { font-size: .9rem; } }
+@media (max-width: 900px) {
+  #main-header .container { position: relative; flex-wrap: wrap; }
+  #main-header .nav-toggle { display: inline-flex; margin-inline-start: auto; }
+  #main-header #desktop-nav { display: none; position: absolute; top: 100%; right: 0; left: 0; background: #fff; box-shadow: 0 8px 24px rgba(149, 157, 165, .18); padding: 12px 20px 18px; }
+  #main-header #desktop-nav.is-open { display: block; }
+  #main-header #nav-list { flex-direction: column; align-items: flex-start; gap: 14px; }
+  #main-header #logo-text { font-size: 1.05rem; }
+}
+@media (max-width: 480px) { #main-header #logo-text { display: none; } #main-header .user-nav-name { max-width: 90px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } }
+
+/* ست عناصر في القائمة: منع التفاف النص وتضييق الفواصل قليلاً */
+#main-header #nav-list a { white-space: nowrap; }
+@media (min-width: 901px) and (max-width: 1280px) { #main-header #nav-list { gap: 14px; } #main-header #nav-list a { font-size: .86rem; } #main-header #logo-text { font-size: 1.1rem; } }

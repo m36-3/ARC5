@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>وحدات المستوى | منصة المسارات البحثية</title>
+  <meta name="description" content="وحدات المستوى الدراسي في منصة المسارات البحثية: أسماء الوحدات وعدد دروسها والوقت المتوقع لها.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <link rel="stylesheet" href="main.css">
+  <link rel="stylesheet" href="components.css">
+  <link rel="stylesheet" href="levels.css">
+  <link rel="stylesheet" href="level-units.css">
+  <link rel="stylesheet" href="cards.css">
+  <link rel="stylesheet" href="polish.css">
+</head>
+<body id="page-level-units">
+
+  <!-- ===== الترويسة الموحدة ===== -->
+  <header id="main-header" class="site-header">
+    <div id="header-container" class="container">
+      <a id="logo-wrapper" class="logo-area" href="index.html" style="text-decoration:none; color:inherit;">
+        <img id="site-logo" src="logo.png" alt="شعار منصة المسارات البحثية">
+        <span id="logo-text">منصة المسارات البحثية</span>
+      </a>
+
+      <button id="nav-mobile-toggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="desktop-nav" aria-label="فتح قائمة التنقل">
+        <span aria-hidden="true">&#9776;</span>
+      </button>
+
+      <nav id="desktop-nav" class="nav-menu" aria-label="التنقل الرئيسي">
+        <ul id="nav-list">
+          <li><a data-nav-link="index.html"  href="index.html">الرئيسية</a></li>
+          <li><a data-nav-link="levels.html" href="levels.html">المسارات البحثية</a></li>
+          <li><a data-nav-link="mgala.html"  href="mgala.html">دليل النشر</a></li>
+          <li><a data-nav-link="forsa.html"  href="forsa.html">الفرص وورش العمل</a></li>
+          <li><a data-nav-link="tools.html"  href="tools.html">الأدوات المساعدة</a></li>
+          <li><a data-nav-link="community.html" href="community.html">مجتمع الباحثين</a></li>
+        </ul>
+      </nav>
+
+      <div id="auth-actions" class="auth-buttons">
+        <div id="auth-nav-container">
+          <a href="login.html" id="btn-login" class="btn btn-link">تسجيل الدخول</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+<main class="levels-page-container" dir="rtl">
+
+  <!-- مسار التنقل -->
+  <nav class="breadcrumb" aria-label="مسار التنقل">
+    <span class="breadcrumb-item"><a href="index.html">الرئيسية</a></span>
+    <span class="breadcrumb-separator"><i class="fas fa-chevron-left"></i></span>
+    <span class="breadcrumb-item"><a href="levels.html">المستويات الدراسية</a></span>
+    <span class="breadcrumb-separator"><i class="fas fa-chevron-left"></i></span>
+    <span class="breadcrumb-item active" aria-current="page" id="crumb-level">وحدات المستوى</span>
+  </nav>
+
+  <!-- حالة الخطأ: مستوى غير موجود -->
+  <div id="level-missing" class="empty-state" style="display:none;">
+    <div class="empty-state-icon"><i class="fas fa-map-signs"></i></div>
+    <h3 class="empty-state-title">لم نعثر على هذا المستوى</h3>
+    <p class="empty-state-text">ارجع إلى خريطة التعلم واختر مستوى من القائمة.</p>
+    <a href="levels.html" class="btn btn-primary">العودة إلى خريطة التعلم</a>
+  </div>
+
+  <div id="level-content" style="display:none;">
+
+    <!-- ترويسة الصفحة -->
+    <header class="page-header">
+      <div class="header-left">
+        <span class="level-number-badge" id="lu-badge"></span>
+        <h1 class="page-title" id="lu-title"></h1>
+        <p class="page-subtitle" id="lu-subtitle"></p>
+      </div>
+
+      <div class="overall-progress-card">
+        <div class="progress-info">
+          <span class="progress-label">تقدم المستوى</span>
+          <span class="progress-percentage" id="lu-percent">0%</span>
+        </div>
+        <div class="progress-bar-container">
+          <div class="progress-bar-fill" id="lu-bar" style="width: 0%;"></div>
+        </div>
+        <div class="progress-meta">
+          <span id="lu-meta-units"></span>
+          <span id="lu-meta-lessons"></span>
+        </div>
+      </div>
+    </header>
+
+    <!-- تنبيه عند كون المستوى مغلقاً -->
+    <div id="lu-notice" class="lu-notice" style="display:none;" role="note">
+      <i class="fas fa-lock"></i>
+      <span>هذا المستوى مغلق حالياً. الوحدات معروضة للاطلاع على المنهج فقط.</span>
+    </div>
+
+    <!-- شريط البحث والتصفية -->
+    <section class="controls-toolbar" aria-label="أدوات البحث والتصفية">
+      <div class="search-box-wrapper">
+        <i class="fas fa-search search-icon"></i>
+        <input type="text" id="search-input" placeholder="ابحث عن وحدة..." aria-label="بحث عن وحدة">
+        <button id="clear-search" class="clear-search-btn" type="button" aria-label="مسح البحث" style="display: none;">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+
+      <div class="filters-group">
+        <div class="select-wrapper">
+          <select id="kind-filter" aria-label="تصفية حسب النوع">
+            <option value="all">كل الأنواع</option>
+            <option value="unit">الوحدات</option>
+            <option value="lab">المختبرات وورش العمل</option>
+            <option value="project">المشروع الختامي</option>
+          </select>
+          <i class="fas fa-chevron-down select-arrow"></i>
+        </div>
+      </div>
+    </section>
+
+    <!-- قائمة الوحدات -->
+    <div class="roadmap-layout">
+      <div class="roadmap-connector-column" aria-hidden="true">
+        <div class="connector-line-wrapper">
+          <div class="connector-line-background"></div>
+          <div class="connector-line-progress" id="roadmap-progress-fill" style="height: 0%;"></div>
+        </div>
+      </div>
+
+      <section class="levels-list" id="units-container" aria-label="وحدات المستوى">
+        <div id="no-results" class="empty-state" style="display: none;">
+          <div class="empty-state-icon"><i class="fas fa-search-minus"></i></div>
+          <h3 class="empty-state-title">لا توجد وحدات تطابق بحثك</h3>
+          <button id="reset-filters-btn" class="btn btn-primary" type="button">إعادة ضبط الفلاتر</button>
+        </div>
+      </section>
+    </div>
+
+    <!-- التنقل بين المستويات -->
+    <nav class="lu-level-nav" aria-label="التنقل بين المستويات">
+      <a id="lu-next" class="btn btn-secondary" href="#" style="visibility:hidden;"></a>
+      <a href="levels.html" class="btn btn-primary-outline"><i class="fas fa-map"></i> خريطة التعلم</a>
+      <a id="lu-prev" class="btn btn-secondary" href="#" style="visibility:hidden;"></a>
+    </nav>
+  </div>
+</main>
+
+  <!-- ===== التذييل الموحد ===== -->
+  <footer id="main-footer" class="site-footer">
+    <div id="footer-legal-area" class="footer-bottom">
+      <div id="footer-container" class="container legal-text-wrapper">
+        <p id="txt-copyright">جميع الحقوق محفوظة © منصة المسارات البحثية ٢٠٢٦</p>
+      </div>
+    </div>
+  </footer>
+
+<script src="storage-key.js"></script>
+<script src="privacy.js"></script>
+<script src="database.js"></script>
+<script src="site-nav.js"></script>
+<script src="levels-data.js"></script>
+<script src="articles-data.js"></script>
+<script src="progress-l1.js"></script>
+<script src="level-units.js"></script>
+</body>
+</html>

@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مساحتي | منصة المسارات البحثية</title>
+<meta name="description" content="مساحة العمل الشخصية: تتبّع تعلّمك، أدر مشاريعك البحثية، نظّم مكتبتك، وتابع الفرص الأكاديمية.">
+<link rel="stylesheet" href="fonts/cairo.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="account.css">
+  <link rel="stylesheet" href="polish.css">
+</head>
+<body class="account-page">
+
+<header class="ac-header">
+  <div class="ac-header-in">
+    <a href="index.html" class="ac-brand">
+      <img src="logo.png" alt="شعار منصة المسارات البحثية">
+      <span>منصة المسارات البحثية</span>
+    </a>
+    <div class="ac-header-actions">
+      <a href="index.html" class="ac-btn ac-btn-ghost ac-btn-sm ac-btn-home"><i class="fas fa-house"></i> الصفحة الرئيسية</a>
+      <a href="levels.html" class="ac-btn ac-btn-ghost ac-btn-sm"><i class="fas fa-map"></i> خريطة التعلّم</a>
+      <div class="ac-chip-user"><span class="av" id="ac-avatar">—</span><span id="ac-username">…</span></div>
+      <button class="ac-btn ac-btn-ghost ac-btn-sm" id="ac-logout"><i class="fas fa-right-from-bracket"></i> خروج</button>
+    </div>
+  </div>
+</header>
+
+<div class="ac-wrap">
+  <div class="ac-layout">
+
+    <aside class="ac-side">
+      <nav aria-label="أقسام مساحتي">
+        <button class="ac-tab on" data-panel="learn" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h5v-4h5v-4h4V7"/><circle cx="19" cy="5" r="2"/></svg>
+          التعلّم
+        </button>
+        <button class="ac-tab" data-panel="research" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3v7L4 19a2 2 0 0 0 1.7 3h12.6A2 2 0 0 0 20 19l-5-9V3"/><path d="M7.5 3h9M7 14h10"/></svg>
+          البحث <span class="badge" id="badge-projects">0</span>
+        </button>
+        <button class="ac-tab" data-panel="library" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H10v16H5.5A1.5 1.5 0 0 1 4 18.5z"/><path d="M14 4h4.5A1.5 1.5 0 0 1 20 5.5v13a1.5 1.5 0 0 1-1.5 1.5H14z"/></svg>
+          المكتبة <span class="badge" id="badge-library">0</span>
+        </button>
+        <button class="ac-tab" data-panel="opps" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>
+          الفرص <span class="badge" id="badge-opps">0</span>
+        </button>
+        <button class="ac-tab" data-panel="community" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M2.5 20c0-3.3 2.9-5.5 6.5-5.5s6.5 2.2 6.5 5.5"/><circle cx="17.5" cy="7" r="2.4"/><path d="M17.5 13c2.6 0 4 1.8 4 4"/></svg>
+          مجتمعي <span class="badge" id="badge-community">0</span>
+        </button>
+        <button class="ac-tab" data-panel="identity" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.6"/><path d="M4.5 20c0-3.6 3.4-6 7.5-6s7.5 2.4 7.5 6"/></svg>
+          هويتي الأكاديمية
+        </button>
+      </nav>
+    </aside>
+
+    <main class="ac-main">
+
+      <!-- ============ التعلّم ============ -->
+      <section class="ac-panel on" id="panel-learn">
+        <div class="ac-welcome ac-sec">
+          <div class="ac-welcome-txt">
+            <h1 id="ac-greeting">أهلاً بك</h1>
+            <p id="ac-greeting-sub">تابع رحلتك من حيث توقفت.</p>
+          </div>
+          <div class="ac-welcome-stat">
+            <b class="lnum" id="ac-xp">0</b>
+            <small>نقطة خبرة</small>
+          </div>
+        </div>
+
+        <div class="ac-grid ac-g4 ac-sec" id="ac-stats"></div>
+
+        <div class="ac-sec">
+          <div class="ac-sec-head">
+            <div><h2>تقدّمك في المستويات</h2><p>محسوب من الأنشطة التي أكملتها فعلياً</p></div>
+            <a href="levels.html" class="ac-btn ac-btn-ghost ac-btn-sm">فتح خريطة التعلّم</a>
+          </div>
+          <div class="ac-card" id="ac-levels"></div>
+        </div>
+
+        <div class="ac-grid ac-g2 ac-sec">
+          <div>
+            <div class="ac-sec-head"><div><h2>مراجعات مستحقة</h2><p>بنظام التكرار المتباعد</p></div></div>
+            <div class="ac-card" id="ac-reviews"></div>
+          </div>
+          <div>
+            <div class="ac-sec-head"><div><h2>نشاطك هذا الأسبوع</h2><p>من سجل اختباراتك الفعلي</p></div></div>
+            <div class="ac-card" id="ac-week"></div>
+          </div>
+        </div>
+
+        <div class="ac-sec">
+          <div class="ac-sec-head"><div><h2>الشارات</h2><p>تُفتح تلقائياً عند بلوغ شروطها</p></div></div>
+          <div class="ac-grid ac-g4" id="ac-badges"></div>
+        </div>
+      </section>
+
+      <!-- ============ البحث ============ -->
+      <section class="ac-panel" id="panel-research">
+        <div class="ac-sec">
+          <div class="ac-sec-head">
+            <div><h2>مشاريعي البحثية</h2><p>تابع كل مشروع عبر مراحله التسع</p></div>
+            <button class="ac-btn ac-btn-main ac-btn-sm" id="btn-new-project"><i class="fas fa-plus"></i> مشروع جديد</button>
+          </div>
+          <div id="ac-projects"></div>
+        </div>
+
+        <div class="ac-sec">
+          <div class="ac-sec-head">
+            <div><h2>سجل المنشورات</h2><p>ما أضفته أنت يظهر «غير موثّق» حتى تتحقق الإدارة منه</p></div>
+            <button class="ac-btn ac-btn-main ac-btn-sm" id="btn-new-pub"><i class="fas fa-plus"></i> تسجيل بحث منشور</button>
+          </div>
+          <div id="ac-publications"></div>
+        </div>
+      </section>
+
+      <!-- ============ المكتبة ============ -->
+      <section class="ac-panel" id="panel-library">
+        <div class="ac-sec-head">
+          <div><h2>مكتبتي الشخصية</h2><p>كل ما حفظته من أقسام المنصة في مكان واحد</p></div>
+          <button class="ac-btn ac-btn-main ac-btn-sm" id="btn-lib-add"><i class="fas fa-plus"></i> إضافة</button>
+        </div>
+
+        <div class="ac-subtabs" id="lib-tabs">
+          <button class="ac-subtab on" data-lib="journals" type="button">المجلات</button>
+          <button class="ac-subtab" data-lib="papers" type="button">الأوراق البحثية</button>
+          <button class="ac-subtab" data-lib="tools" type="button">الأدوات</button>
+          <button class="ac-subtab" data-lib="notes" type="button">الملاحظات</button>
+          <button class="ac-subtab" data-lib="glossary" type="button">المصطلحات</button>
+          <button class="ac-subtab" data-lib="bookmarks" type="button">مقالات محفوظة</button>
+        </div>
+
+        <div class="ac-toolbar">
+          <input type="search" id="lib-search" placeholder="ابحث في المكتبة...">
+          <select id="lib-folder"><option value="">كل المجلدات</option></select>
+          <button class="ac-btn ac-btn-ghost ac-btn-sm" id="btn-new-folder"><i class="fas fa-folder-plus"></i> مجلد</button>
+        </div>
+
+        <div id="ac-library"></div>
+      </section>
+
+      <!-- ============ الفرص ============ -->
+      <section class="ac-panel" id="panel-opps">
+        <div class="ac-subtabs" id="opp-tabs">
+          <button class="ac-subtab on" data-opp="saved" type="button">فرص محفوظة</button>
+          <button class="ac-subtab" data-opp="registrations" type="button">تسجيلاتي</button>
+          <button class="ac-subtab" data-opp="calendar" type="button">التقويم</button>
+          <button class="ac-subtab" data-opp="certificates" type="button">الشهادات</button>
+        </div>
+        <div class="ac-sec-head">
+          <div><h2 id="opp-title">فرص محفوظة</h2><p id="opp-sub">تابع كل فرصة من الاكتشاف حتى استلام الشهادة</p></div>
+          <button class="ac-btn ac-btn-main ac-btn-sm" id="btn-opp-add"><i class="fas fa-plus"></i> إضافة</button>
+        </div>
+        <div id="ac-opps"></div>
+      </section>
+
+      <!-- ============ مجتمعي ============ -->
+      <section class="ac-panel" id="panel-community">
+        <div class="ac-grid ac-g4 ac-sec" id="cm-stats"></div>
+        <div class="ac-sec">
+          <div class="ac-sec-head">
+            <div><h2>نشاطي في المجتمع</h2><p>أسئلتك وإجاباتك وطلباتك على هذا الجهاز</p></div>
+            <a href="community.html" class="ac-btn ac-btn-main ac-btn-sm"><i class="fas fa-people-group"></i> افتح المجتمع</a>
+          </div>
+          <div class="ac-card" id="cm-feed"></div>
+        </div>
+        <div class="ac-sec">
+          <div class="ac-card" style="padding:16px 18px;font-size:.88rem;color:var(--ac-muted)">
+            جامعتك وتخصصك واهتماماتك من <a href="#" id="cm-to-identity">هويتي الأكاديمية</a> هي نفسها التي تُستعمل في المطابقة وفي شارة «انتماء معلن» داخل المجتمع. عدّلها هناك مرة واحدة.
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ الهوية الأكاديمية ============ -->
+      <section class="ac-panel" id="panel-identity">
+        <div class="ac-sec-head"><div><h2>هويتي الأكاديمية</h2><p>تُستخدم في مشاريعك ومنشوراتك داخل المنصة</p></div></div>
+        <div class="ac-card">
+          <form id="form-identity" novalidate>
+            <div class="ac-row2">
+              <div class="ac-field"><label for="id-name">الاسم الأكاديمي الكامل</label><input id="id-name" type="text" placeholder="الاسم كما يظهر في منشوراتك"></div>
+              <div class="ac-field"><label for="id-level">المرحلة أو الدرجة الأكاديمية</label><input id="id-level" type="text" placeholder="المرحلة الرابعة / ماجستير"></div>
+            </div>
+            <div class="ac-row2">
+              <div class="ac-field"><label for="id-university">الجامعة</label><input id="id-university" type="text"></div>
+              <div class="ac-field"><label for="id-college">الكلية</label><input id="id-college" type="text"></div>
+            </div>
+            <div class="ac-row2">
+              <div class="ac-field"><label for="id-dept">القسم</label><input id="id-dept" type="text"></div>
+              <div class="ac-field"><label for="id-spec">التخصص</label><input id="id-spec" type="text"></div>
+            </div>
+            <div class="ac-field"><label for="id-interests">الاهتمامات البحثية</label><input id="id-interests" type="text" placeholder="افصل بينها بفاصلة"><div class="hint">مثال: التخدير، العناية المركزة، منهجية البحث</div></div>
+            <div class="ac-field"><label for="id-bio">نبذة أكاديمية</label><textarea id="id-bio" placeholder="سطران أو ثلاثة عن اهتمامك البحثي"></textarea></div>
+
+            <h3 style="font-size:.9rem;margin:22px 0 12px">الروابط الأكاديمية</h3>
+            <div class="ac-row2">
+              <div class="ac-field"><label for="id-orcid">ORCID</label><input id="id-orcid" type="url" dir="ltr" placeholder="https://orcid.org/..."><div class="err">أدخل رابطاً صحيحاً يبدأ بـ https://</div></div>
+              <div class="ac-field"><label for="id-scholar">Google Scholar</label><input id="id-scholar" type="url" dir="ltr" placeholder="https://scholar.google.com/..."><div class="err">أدخل رابطاً صحيحاً يبدأ بـ https://</div></div>
+            </div>
+            <div class="ac-row2">
+              <div class="ac-field"><label for="id-rg">ResearchGate</label><input id="id-rg" type="url" dir="ltr" placeholder="https://researchgate.net/..."><div class="err">أدخل رابطاً صحيحاً يبدأ بـ https://</div></div>
+              <div class="ac-field"><label for="id-linkedin">LinkedIn</label><input id="id-linkedin" type="url" dir="ltr" placeholder="https://linkedin.com/in/..."><div class="err">أدخل رابطاً صحيحاً يبدأ بـ https://</div></div>
+            </div>
+
+            <h3 style="font-size:.9rem;margin:22px 0 12px">الخصوصية</h3>
+            <div class="ac-field" style="display:flex;align-items:center;gap:9px">
+              <input type="checkbox" id="id-public" style="width:auto">
+              <label for="id-public" style="margin:0">اجعل ملفي الأكاديمي قابلاً للعرض داخل المنصة</label>
+            </div>
+            <div class="ac-field" style="display:flex;align-items:center;gap:9px">
+              <input type="checkbox" id="id-showlinks" style="width:auto">
+              <label for="id-showlinks" style="margin:0">أظهر روابطي الأكاديمية لمن يطّلع على ملفي</label>
+            </div>
+            <div class="hint" style="margin-bottom:16px">التخزين محلي على هذا الجهاز؛ لا شيء يُنشر خارج متصفحك.</div>
+
+            <button type="submit" class="ac-btn ac-btn-main"><i class="fas fa-floppy-disk"></i> حفظ الهوية</button>
+          </form>
+        </div>
+      </section>
+
+    </main>
+  </div>
+</div>
+
+<div class="ac-modal" id="ac-modal">
+  <div class="ac-modal-box">
+    <div class="ac-modal-head"><h3 id="modal-title">—</h3><button class="ac-modal-x" id="modal-x" aria-label="إغلاق">&times;</button></div>
+    <div class="ac-modal-body" id="modal-body"></div>
+    <div class="ac-modal-foot">
+      <button class="ac-btn ac-btn-main" id="modal-save">حفظ</button>
+      <button class="ac-btn ac-btn-ghost" id="modal-cancel">إلغاء</button>
+    </div>
+  </div>
+</div>
+
+<div class="ac-toast" id="ac-toast" role="status" aria-live="polite"></div>
+
+<script src="storage-key.js"></script>
+    <script src="privacy.js"></script>
+<script src="database.js"></script>
+<script src="user-data.js"></script>
+<script src="account.js"></script>
+<script src="account-community.js"></script>
+</body>
+</html>

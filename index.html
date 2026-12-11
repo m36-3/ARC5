@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منصة المسارات البحثية</title>
+    <!-- الروابط الخارجية للملفات التعريفية للمظهر والخطوط -->
+    <link rel="stylesheet" href="fonts/cairo.css">
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="components.css">
+    <link rel="stylesheet" href="home.css">
+  <link rel="stylesheet" href="polish.css">
+</head>
+<body id="page-top">
+
+    <!-- الهيدر العلوي / شريط التنقل الرئيسي للموقع -->
+    <header id="main-header" class="site-header">
+        <div id="header-container" class="container">
+            <div id="logo-wrapper" class="logo-area">
+                <img id="site-logo" src="logo.png" alt="شعار منصة المسارات البحثية">
+                <span id="logo-text">منصة المسارات البحثية</span>
+            </div>
+
+            <!-- كتلة الهوية الموحدة للزائر -->
+            <div id="auth-actions" class="auth-buttons">
+                <div id="auth-nav-container">
+                    <a href="login.html" id="btn-login" class="btn btn-link">تسجيل الدخول</a>
+                </div>
+
+                <div id="user-zone" style="display: none;">
+                    <a id="btn-profile-link" href="account.html" class="btn btn-secondary" role="button">
+                        <span id="nav-user-name">الملف الشخصي</span>
+                    </a>
+                    <button id="btn-logout" class="btn btn-primary">تسجيل الخروج</button>
+                </div>
+            </div>
+
+        </div>
+    </header>
+
+    <!-- المحتوى الرئيسي للموقع -->
+    <main id="main-content">
+
+        <!-- بنر الهيرو الرئيسي -->
+        <!-- صدر الصفحة — حالتان: مستخدم عائد (تقدّم فعلي) أو زائر جديد -->
+        <section id="hero-section" class="hero-banner">
+            <div class="heroin container">
+
+                <!-- حالة الزائر الجديد (الافتراضية قبل التحقق من الجلسة) -->
+                <div id="hero-guest" class="heroleft">
+                    <div class="eyebrow"><span class="dot"></span>منصة عربية لطلبة كليات الطب والباحثين الناشئين</div>
+                    <h1 class="hero-title">من التعلّم إلى البحث،<br>ومن البحث إلى الأثر</h1>
+                    <p class="hero-sub">كل ما يحتاجه الباحث الناشئ في مكان واحد: مسار تعليمي متدرّج، وأدوات مصنّفة، ودليل للنشر العلمي. ابدأ من المستوى التمهيدي ولا تحتاج خبرة سابقة.</p>
+                    <a href="levels.html" class="hero-cta">ابدأ المستوى التمهيدي <span aria-hidden="true">←</span></a>
+                    <a href="#services-grid" class="hero-ghost">كيف تعمل المنصة؟</a>
+                </div>
+
+                <!-- حالة المستخدم العائد -->
+                <div id="hero-user" class="heroleft" hidden>
+                    <div class="eyebrow"><span class="dot"></span><span id="hero-level-label">المستوى التمهيدي · الوحدة الأولى</span></div>
+                    <h1 class="hero-title" id="hero-next-title">واصل من حيث توقفت</h1>
+                    <p class="hero-sub" id="hero-next-desc">تابع نشاطك التالي في المسار التعليمي.</p>
+                    <a href="unit1.html" class="hero-cta" id="hero-next-link">ابدأ النشاط <span aria-hidden="true">←</span></a>
+                    <a href="levels.html" class="hero-ghost">خريطة التعلّم الكاملة</a>
+                </div>
+
+                <!-- بطاقة جانبية: خطوات للزائر، تقدّم للمستخدم -->
+                <aside id="hero-side-guest" class="pcard">
+                    <div class="pcard-label">خطوتك الأولى</div>
+                    <ol class="steplist">
+                        <li><span class="stepn">1</span><span>سجّل دخولك إلى المنصة</span></li>
+                        <li><span class="stepn">2</span><span>ابدأ المستوى التمهيدي</span></li>
+                        <li><span class="stepn">3</span><span>أكمل الأنشطة واختبر فهمك</span></li>
+                    </ol>
+                    <div class="pcard-row"><span>المستوى الأول</span><b class="lnum">8 أنشطة · ~60 دقيقة</b></div>
+                </aside>
+
+                <aside id="hero-side-user" class="pcard" hidden>
+                    <div class="pcard-label">تقدّمك في الوحدة</div>
+                    <div class="pcard-ring">
+                        <span class="pcard-big lnum" id="hero-pct">0%</span>
+                        <span class="pcard-of lnum" id="hero-count">0 / 8 أنشطة</span>
+                    </div>
+                    <div class="pcard-bar"><i id="hero-bar" style="width:0%"></i></div>
+                    <div class="pcard-row"><span>الوقت المقدّر المتبقي</span><b class="lnum" id="hero-remaining">—</b></div>
+                </aside>
+
+            </div>
+        </section>
+
+<!-- قسم خدماتنا البحثية (الشبكة الذكية 2x2 المربوطة بالكامل) -->
+<!-- قسم خدماتنا البحثية (الشبكة الذكية 2x2 بعد تظليل دليل النشر وورش العمل) -->
+<section id="services-section" class="services-area">
+    <div id="services-container" class="container">
+        <h2 id="services-main-heading" class="section-title">خدماتنا البحثية</h2>
+        
+        <div id="services-grid" class="grid-container-2x2">
+            
+            <!-- [1] كرت المسارات البحثية - نشط ومفتوح -->
+            <a href="levels.html" style="text-decoration: none; color: inherit; display: block;">
+                <article id="card-research-tracks" class="service-card track-card" style="cursor: pointer;">
+                    <div id="wrapper-track-icon" class="card-icon-area">
+                        <img id="icon-track" src="https://cdn-icons-png.flaticon.com/128/9951/9951076.png" alt="أيقونة خريطة المسارات البحثية">
+                    </div>
+                    <h3 id="title-track-card" class="card-heading">المسارات البحثية</h3>
+                    <p id="desc-track-card" class="card-description">استكشف مجالات البحث المتاحة</p>
+                    <span id="btn-arrow-tracks" class="card-action-btn" aria-label="الانتقال للمسارات البحثية">
+                        <img id="icon-arrow-tracks" src="https://cdn-icons-png.flaticon.com/128/1252/1252305.png" alt="سهم الانتقال">
+                    </span>
+                </article>
+            </a>
+
+            <!-- [2] كرت التدريب وورش العمل - مظلل ومقفل مؤقتاً -->
+            <a href="forsa.html" style="text-decoration: none; color: inherit; display: block;">
+                <article id="card-workshops" class="service-card workshop-card" style="cursor: pointer;">
+                    <div id="wrapper-workshop-icon" class="card-icon-area">
+                        <img id="icon-workshop" src="https://cdn-icons-png.flaticon.com/128/4311/4311195.png" alt="أيقونة قبعة التخرج والتدريب">
+                    </div>
+                    <h3 id="title-workshop-card" class="card-heading">الفرص وورش العمل</h3>
+                    <p id="desc-workshop-card" class="card-description">تصفح الفرص الأكاديمية وورش العمل المتاحة</p>
+                    <button id="btn-arrow-workshops" class="card-action-btn" aria-label="الانتقال إلى صفحة الفرص وورش العمل" type="button">
+                        <img id="icon-arrow-workshops" src="https://cdn-icons-png.flaticon.com/128/10308/10308918.png" alt="سهم الانتقال">
+                    </button>
+                </article>
+            </a>
+
+            <!-- [3] كرت دليل النشر - مظلل ومقفل مؤقتاً -->
+            <a href="mgala.html" style="text-decoration: none; color: inherit; display: block;">
+                <article id="card-publishing-guide" class="service-card publishing-card" style="cursor: pointer;">
+                    <div id="wrapper-publishing-icon" class="card-icon-area">
+                        <img id="icon-publishing" src="https://cdn-icons-png.flaticon.com/128/2232/2232688.png" alt="أيقونة كتاب النشر المفتوح">
+                    </div>
+                    <h3 id="title-publishing-card" class="card-heading">دليل النشر</h3>
+                    <p id="desc-publishing-card" class="card-description">دليل المجلات العلمية المعتمدة وخطوات النشر</p>
+                    <button id="btn-arrow-publishing" class="card-action-btn" aria-label="الانتقال إلى دليل النشر العلمي" type="button">
+                        <img id="icon-arrow-publishing" src="https://cdn-icons-png.flaticon.com/128/10308/10308918.png" alt="سهم الانتقال">
+                    </button>
+                </article>
+            </a>
+
+            <!-- [4] كرت الأدوات المساعدة - نشط ومفتوح -->
+            <a href="tools.html" style="text-decoration: none; color: inherit; display: block;">
+                <article id="card-research-advisor" class="service-card tools-card" style="cursor: pointer;">
+                    <div id="wrapper-tools-icon" class="card-icon-area">
+                        <img id="icon-tools" src="https://cdn-icons-png.flaticon.com/128/1055/1055683.png" alt="أيقونة الأدوات والذكاء الاصطناعي">
+                    </div>
+                    <h3 id="title-tools-card" class="card-heading">الأدوات المساعدة</h3>
+                    <p id="desc-tools-card" class="card-description">برامج مكتبية ومساعدة وذكاء اصطناعي</p>
+                    <span id="btn-arrow-tools" class="card-action-btn" aria-label="الانتقال للأدوات المساعدة">
+                        <img id="icon-arrow-tools" src="https://cdn-icons-png.flaticon.com/128/10308/10308918.png" alt="سهم الانتقال">
+                    </span>
+                </article>
+            </a>
+
+        </div>
+    </div>
+</section>
+
+        <!-- مجتمع الباحثين ونظام إدارة البحوث -->
+        <section id="community-section" class="community-area">
+            <div class="container cgrid">
+                <a class="cbox cbox-primary" href="community.html" aria-label="مجتمع الباحثين">
+                    <span class="cbox-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M2.5 20c0-3.3 2.9-5.5 6.5-5.5s6.5 2.2 6.5 5.5"/><circle cx="17.5" cy="7" r="2.4"/><path d="M17.5 13c2.6 0 4 1.8 4 4"/></svg>
+                    </span>
+                    <span class="cbox-body">
+                        <strong>مجتمع الباحثين</strong>
+                        <small>تواصل مع باحثين في تخصصك، اطرح أسئلتك، وشارك خبرتك مع من يبدأ مثلك.</small>
+                        <em class="cbox-go">ادخل المجتمع ←</em>
+                    </span>
+                </a>
+                <div class="cbox cbox-light cbox-locked" data-locked-href="account.html#projects" role="group" aria-label="نظام إدارة البحوث — قيد التطوير">
+                    <span class="cbox-lock" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4.5" y="10.5" width="15" height="10" rx="2.2"/><path d="M8 10.5V7.4a4 4 0 0 1 8 0v3.1"/></svg></span>
+                    <span class="cbox-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 4.5h10l5 5v10a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 3.5 19.5V6a1.5 1.5 0 0 1 1-1.5z"/><path d="M14 4.5V10h5.5M8 14h8M8 17.5h5"/></svg>
+                    </span>
+                    <span class="cbox-body">
+                        <strong>نظام إدارة البحوث</strong>
+                        <small>نظّم بحثك الشخصي: المراجع، المسودات، الملاحظات، ومراحل الإنجاز في مكان واحد.</small>
+                        <em class="cbox-soon">قريباً — قيد التطوير</em>
+                    </span>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- الفوتر السفلي -->
+    <footer id="main-footer" class="site-footer">
+        <div class="footer-grid container">
+
+            <div class="fcol">
+                <h4>روابط سريعة</h4>
+                <ul class="flinks">
+                    <li><a href="levels.html">خريطة التعلّم</a></li>
+                    <li><a href="mgala.html">دليل النشر العلمي</a></li>
+                    <li><a href="forsa.html">الفرص وورش العمل</a></li>
+                    <li><a href="tools.html">أدوات الباحث</a></li>
+                    <li><a href="community.html">مجتمع الباحثين</a></li>
+                    <li><a href="contributors.html" class="flink-hi">المساهمون في المحتوى</a></li>
+                </ul>
+            </div>
+
+            <div class="fsponsor">
+                <div class="fsponsor-title">الراعي الرسمي</div>
+                <div class="fsponsor-row">
+                    <img src="uowa-logo.png" alt="شعار جامعة وارث الأنبياء" class="fsponsor-logo">
+                    <div class="fsponsor-name">جامعة وارث الأنبياء<br>كلية الطب البشري</div>
+                </div>
+                <a href="https://www.uowa.edu.iq" target="_blank" rel="noopener" class="fsponsor-web lnum">www.uowa.edu.iq</a>
+                <p class="fsponsor-addr">العراق — كربلاء المقدسة · طريق بغداد — كربلاء <span class="lnum">(مقابل عمود 119)</span></p>
+                <div class="fsponsor-contact">
+                    <span>✉ <a href="mailto:info@uowa.edu.iq" class="lnum">info@uowa.edu.iq</a></span>
+                    <span>☎ <a href="tel:07734896226" class="lnum">07734896226</a></span>
+                    <span>الرقم المختصر <span class="lnum">5751</span></span>
+                </div>
+            </div>
+
+            <div class="fcol fbrandcol">
+                <div class="fbrand">
+                    <img src="logo.png" alt="شعار منصة المسارات البحثية">
+                    <span>منصة المسارات البحثية</span>
+                </div>
+                <p class="fdesc">بيئة رقمية عربية تواكب الباحث الناشئ من تعلّم المنهجية حتى النشر العلمي، مصمّمة لطلبة كليات الطب والباحثين في بداية مسيرتهم.</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container legal-text-wrapper">
+                <p id="txt-copyright" class="lnum">© 2026 منصة المسارات البحثية — جميع الحقوق محفوظة</p>
+                <p class="flegal">سياسة الخصوصية · شروط الاستخدام</p>
+            </div>
+        </div>
+
+<nav id="mobile-bottom-nav" class="bottom-navigation-bar" aria-label="التنقل السفلي للهواتف">
+            <div id="bottom-nav-container" class="bottom-nav-wrapper">
+                
+                <a id="tab-home" href="#hero-section" class="bottom-nav-item active">
+                    <img id="icon-tab-home" src="https://cdn-icons-png.flaticon.com/128/1946/1946436.png" data-src="https://cdn-icons-png.flaticon.com/128/1946/1946436.png" alt="">
+                    <span id="label-tab-home">الرئيسية</span>
+                </a>
+
+                <a id="tab-tracks" href="levels.html" class="bottom-nav-item">
+                    <img id="icon-tab-tracks" src="https://cdn-icons-png.flaticon.com/128/7183/7183999.png" data-src="https://cdn-icons-png.flaticon.com/128/7183/7183999.png" alt="">
+                    <span id="label-tab-tracks">المسارات</span>
+                </a>
+
+                <a id="tab-workshops" href="forsa.html" class="bottom-nav-item">
+                    <img id="icon-tab-workshops" src="https://cdn-icons-png.flaticon.com/128/2684/2684284.png" data-src="https://cdn-icons-png.flaticon.com/128/2684/2684284.png" alt="">
+                    <span id="label-tab-workshops">ورش العمل</span>
+                </a>
+
+                <a id="tab-publish" href="mgala.html" class="bottom-nav-item">
+                    <img id="icon-tab-publish" src="https://cdn-icons-png.flaticon.com/128/3389/3389032.png" data-src="https://cdn-icons-png.flaticon.com/128/3389/3389032.png" alt="">
+                    <span id="label-tab-publish">النشر</span>
+                </a>
+
+                <a id="tab-profile" href="account.html" class="bottom-nav-item">
+                    <img id="icon-tab-profile" src="https://cdn-icons-png.flaticon.com/128/1144/1144760.png" data-src="https://cdn-icons-png.flaticon.com/128/1144/1144760.png" alt="">
+                    <span id="label-tab-profile">ملفي</span>
+                </a>
+
+            </div>
+        </nav>
+    </footer>
+
+    <script src="storage-key.js"></script>
+    <script src="privacy.js"></script>
+<script src="database.js"></script>
+    <script src="user-data.js"></script>
+    <script src="home.js"></script>
+    <script src="home-hero.js"></script>
+</body>
+</html>

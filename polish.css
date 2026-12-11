@@ -1,0 +1,124 @@
+/* =============================================================
+   polish.css — حركات خفيفة وظلال هادئة وتحسينات التجاوب
+   يُحمَّل بعد باقي ملفات التنسيق، ولا يغيّر الألوان ولا التخطيط.
+   القواعد: حركة 150–450ms بالشفافية والإزاحة فقط، وتُلغى كلها
+   عند تفعيل «تقليل الحركة» في جهاز المستخدم.
+   ============================================================= */
+
+:root {
+  --rp-ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --rp-shadow-1: 0 1px 2px rgba(15, 23, 42, 0.05), 0 2px 8px rgba(15, 23, 42, 0.04);
+  --rp-shadow-2: 0 8px 24px -6px rgba(15, 23, 42, 0.12), 0 2px 6px rgba(15, 23, 42, 0.04);
+  --rp-focus: 0 0 0 3px rgba(37, 99, 235, 0.35);
+}
+
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+/* شبكة أمان: لا تمرير أفقي للصفحة بسبب عناصر زخرفية خارج الإطار */
+body { overflow-x: clip; }
+img, video, svg { max-width: 100%; }
+img { height: auto; }
+
+/* ---------- تركيز واضح للوحة المفاتيح ---------- */
+:where(a, button, input, select, textarea, summary):focus-visible {
+  outline: none;
+  box-shadow: var(--rp-focus);
+  border-radius: 8px;
+}
+
+/* ---------- انتقالات ناعمة للأزرار والبطاقات ---------- */
+:where(.btn, .action-icon-btn, .toc-link, .nav-menu a, .hero-cta, .hero-ghost) {
+  transition: transform 0.18s var(--rp-ease), box-shadow 0.2s var(--rp-ease),
+              background-color 0.2s var(--rp-ease), color 0.2s var(--rp-ease),
+              border-color 0.2s var(--rp-ease), opacity 0.2s var(--rp-ease);
+}
+:where(.level-card-main, .service-card, .tool-card, .activity-row-card, .sc-item, .example-card, .ac-card, .pcard) {
+  transition: transform 0.25s var(--rp-ease), box-shadow 0.25s var(--rp-ease), border-color 0.25s var(--rp-ease);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .btn:not(:disabled):not(.btn-disabled):not([aria-disabled="true"]):hover {
+    transform: translateY(-1px);
+    box-shadow: var(--rp-shadow-1);
+  }
+  .btn:not(:disabled):active { transform: translateY(0); box-shadow: none; }
+  .level-card:not(.locked-level) .level-card-main:hover,
+  .service-card:hover, .tool-card:hover, .activity-row-card:hover, .ac-card:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--rp-shadow-2);
+  }
+}
+
+/* ظلال هادئة للبطاقات في حالتها العادية */
+.level-card-main, .overall-progress-card, .controls-toolbar, .sc-item, .example-card {
+  box-shadow: var(--rp-shadow-1);
+}
+
+/* ---------- ظهور تدريجي عند تحميل الصفحة ---------- */
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes rp-fade-up {
+    from { opacity: 0; transform: translateY(14px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes rp-fade-in { from { opacity: 0; } to { opacity: 1; } }
+
+  .page-header, .controls-toolbar, .breadcrumb, .article-hero, .unit-summary-hero-card {
+    animation: rp-fade-up 0.45s var(--rp-ease) both;
+  }
+  .controls-toolbar { animation-delay: 0.06s; }
+  .levels-list > .level-card,
+  .units-list-stage > .level-card { animation: rp-fade-up 0.45s var(--rp-ease) both; }
+  .levels-list > .level-card:nth-child(1) { animation-delay: 0.08s; }
+  .levels-list > .level-card:nth-child(2) { animation-delay: 0.14s; }
+  .levels-list > .level-card:nth-child(3) { animation-delay: 0.20s; }
+  .levels-list > .level-card:nth-child(4) { animation-delay: 0.26s; }
+  .levels-list > .level-card:nth-child(n+5) { animation-delay: 0.30s; }
+  .article-section { animation: rp-fade-in 0.5s var(--rp-ease) both; }
+  .toast-container > *, .article-toast { transition: opacity 0.25s var(--rp-ease), transform 0.25s var(--rp-ease); }
+  details[open] > :not(summary) { animation: rp-fade-in 0.25s var(--rp-ease) both; }
+}
+
+/* احترام «تقليل الحركة»: لا حركة ولا تمرير ناعم */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* ---------- تجاوب: أهداف لمس مريحة وعدم تجاوز العرض ---------- */
+@media (pointer: coarse) {
+  .btn, .action-icon-btn, select, input[type="text"], input[type="email"], input[type="password"],
+  .toc-link, .sc-answer summary { min-height: 44px; }
+  .action-icon-btn { min-width: 44px; }
+}
+.table-container, .tbl-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.article-body-wrapper, .level-card-main, .level-title, .unit-en-name { overflow-wrap: anywhere; }
+
+@media (max-width: 1024px) {
+  .article-workspace-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 768px) {
+  .article-page-container, .levels-page-container { padding-inline: 16px; }
+  .article-title { font-size: clamp(1.5rem, 6vw, 2rem); line-height: 1.45; }
+  .page-title { font-size: clamp(1.5rem, 6vw, 2rem); }
+  .level-card-actions .btn, .dynamic-action-area .btn { width: 100%; justify-content: center; text-align: center; }
+  .dynamic-action-area { width: 100%; }
+}
+@media (max-width: 420px) {
+  .level-metadata-grid { grid-template-columns: 1fr 1fr; }
+}
+
+/* دخول متتابع لبطاقات الوحدات والدروس (cards.css) */
+@media (prefers-reduced-motion: no-preference) {
+  .levels-list > .uc-card { animation: rp-fade-up 0.45s var(--rp-ease) both; }
+  .levels-list > .uc-card:nth-child(2) { animation-delay: 0.06s; }
+  .levels-list > .uc-card:nth-child(3) { animation-delay: 0.12s; }
+  .levels-list > .uc-card:nth-child(4) { animation-delay: 0.18s; }
+  .levels-list > .uc-card:nth-child(n+5) { animation-delay: 0.24s; }
+}
+
+/* قائمة التنقل الرئيسية: لا التفاف للنص مع وجود 6 عناصر */
+#nav-list a { white-space: nowrap; }
+@media (min-width: 901px) and (max-width: 1280px) { #nav-list { gap: 14px !important; } #nav-list a { font-size: .86rem !important; } }

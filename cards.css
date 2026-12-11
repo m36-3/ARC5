@@ -1,0 +1,97 @@
+/* =============================================================
+   cards.css — بطاقات الوحدات (level-units) وبطاقات الدروس (unit-lessons)
+   شبكة متجاوبة، شريط لوني علوي حسب النوع، حلقة تقدم، أزرار بعرض كامل.
+   ============================================================= */
+.roadmap-layout { display: block; }
+.roadmap-connector-column { display: none; }
+
+#units-container, #lessons-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  gap: 20px;
+  align-items: stretch;
+}
+#units-container > .empty-state, #lessons-container > .empty-state { grid-column: 1 / -1; }
+
+.uc-card {
+  --accent: #1b63b9;
+  --accent-soft: rgba(27, 99, 185, .09);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 22px 20px 18px;
+  background: #fff;
+  border: 1px solid #e3eaf3;
+  border-radius: 20px;
+  box-shadow: 0 6px 20px rgba(15, 44, 89, .06);
+  overflow: hidden;
+  transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+}
+.uc-card::before {            /* شريط لوني علوي */
+  content: '';
+  position: absolute; inset: 0 0 auto 0; height: 5px;
+  background: linear-gradient(90deg, var(--accent), color-mix(in srgb, var(--accent) 55%, #fff));
+}
+@media (hover: hover) {
+  .uc-card:not(.st-locked):hover { transform: translateY(-4px); box-shadow: 0 14px 30px rgba(15, 44, 89, .12); border-color: var(--accent); }
+}
+.uc-card.kind-lab { --accent: #745ec4; --accent-soft: rgba(116, 94, 196, .1); }
+.uc-card.kind-project { --accent: #d97706; --accent-soft: rgba(217, 119, 6, .1); }
+.uc-card.st-completed { --accent: #10b981; --accent-soft: rgba(16, 185, 129, .1); }
+.uc-card.st-locked { --accent: #94a3b8; --accent-soft: rgba(148, 163, 184, .12); background: #fafbfd; }
+.uc-card.st-locked .uc-title { color: #64748b; }
+
+.uc-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 4px; }
+.uc-num {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-width: 42px; height: 42px; padding: 0 10px;
+  border-radius: 14px;
+  background: var(--accent-soft); color: var(--accent);
+  font-family: 'Poppins', 'Cairo', sans-serif; font-weight: 700; font-size: 1.05rem;
+  direction: ltr;
+}
+.uc-card.lesson .uc-num { font-size: .9rem; height: 36px; border-radius: 12px; }
+
+.uc-kind {
+  align-self: flex-start;
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 3px 11px; border-radius: 999px;
+  background: var(--accent-soft); color: var(--accent);
+  font-size: .78rem; font-weight: 700;
+}
+.uc-title { margin: 2px 0 0; font-size: 1.12rem; line-height: 1.55; font-weight: 800; color: var(--color-text-dark, #0f2c59); }
+.uc-title.is-en { font-family: 'Poppins', sans-serif; direction: ltr; text-align: right; }
+.uc-desc { margin: 0; font-size: .9rem; line-height: 1.8; color: #475569; }
+.uc-en { display: block; font-family: 'Poppins', sans-serif; font-size: .8rem; color: #64748b; direction: ltr; text-align: right; }
+
+.uc-chips { list-style: none; margin: 4px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.uc-chips li {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 5px 11px; border-radius: 10px;
+  background: #f1f5f9; color: #334155; font-size: .8rem; font-weight: 600;
+}
+.uc-chips li i { color: var(--accent); font-size: .78rem; }
+.uc-chips .is-pending { color: #94a3b8; font-weight: 500; }
+.uc-chips .lv-1 i { color: #10b981; } .uc-chips .lv-2 i { color: #f59e0b; } .uc-chips .lv-3 i { color: #ef4444; }
+
+.uc-foot { display: flex; align-items: center; gap: 14px; margin-top: auto; padding-top: 14px; border-top: 1px dashed #e2e8f0; }
+.uc-action { flex: 1; min-width: 0; }
+.uc-action .btn, .uc-cta { width: 100%; justify-content: center; text-align: center; display: inline-flex; align-items: center; gap: 8px; }
+.uc-foot .uc-cta { flex: 1; }
+
+.uc-ring {
+  --p: 0;
+  flex: 0 0 auto; width: 52px; height: 52px; border-radius: 50%;
+  display: grid; place-items: center;
+  background: conic-gradient(var(--accent) calc(var(--p) * 1%), #e8eef6 0);
+  position: relative;
+}
+.uc-ring::before { content: ''; position: absolute; inset: 5px; background: #fff; border-radius: 50%; }
+.uc-ring span { position: relative; font-size: .72rem; font-weight: 800; color: var(--color-text-dark, #0f2c59); font-family: 'Poppins', sans-serif; }
+
+@media (max-width: 520px) {
+  #units-container, #lessons-container { grid-template-columns: 1fr; gap: 16px; }
+  .uc-card { padding: 20px 16px 16px; }
+}
+@media (prefers-reduced-motion: reduce) { .uc-card { transition: none; } }

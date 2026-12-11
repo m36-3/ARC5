@@ -1,0 +1,75 @@
+/* =============================================================
+   level-units.css — إضافات صفحة وحدات المستوى
+   تعتمد على levels.css (البطاقات والخريطة والأزرار) ولا تكرّرها.
+   ============================================================= */
+
+#page-level-units .page-header .level-number-badge {
+  display: inline-block;
+  margin-bottom: 10px;
+}
+
+/* تنبيه المستوى المغلق */
+.lu-notice {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 18px;
+  margin-bottom: 20px;
+  background-color: #FFFBEB;
+  border: 1px solid #FDE68A;
+  border-radius: var(--border-radius-sm);
+  color: #92400E;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* اسم الوحدة بالإنجليزية تحت العنوان العربي */
+.unit-en-name {
+  display: block;
+  margin-top: 4px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--color-text-secondary);
+  direction: ltr;
+  text-align: right;
+}
+.level-title.is-en {
+  font-family: 'Poppins', sans-serif;
+  direction: ltr;
+  text-align: right;
+}
+
+/* وسم نوع الوحدة */
+.kind-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 12px;
+  border-radius: var(--border-radius-badge);
+  font-size: 12px;
+  font-weight: 700;
+  background-color: #EFF6FF;
+  color: var(--color-primary);
+}
+.kind-chip.kind-lab     { background-color: #F5F3FF; color: var(--color-secondary); }
+.kind-chip.kind-project { background-color: #FFFBEB; color: #B45309; }
+
+/* قيمة غير متاحة بعد */
+.meta-item .is-pending { color: var(--color-text-secondary); font-weight: 500; }
+
+/* التنقل بين المستويات */
+.lu-level-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 40px;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 768px) {
+  .lu-level-nav { flex-direction: column; align-items: stretch; }
+  .lu-level-nav .btn { width: 100%; justify-content: center; }
+  .lu-level-nav #lu-next, .lu-level-nav #lu-prev { order: 2; }
+}

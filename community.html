@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مجتمع الباحثين | منصة المسارات البحثية</title>
+<meta name="description" content="اسأل وأجب، اعثر على شريك بحثي أو مشرف، وتعلّم مع زملاء وحدتك في مسار المنصة.">
+<link rel="stylesheet" href="fonts/cairo.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="site-header.css">
+<link rel="stylesheet" href="community.css">
+<link rel="stylesheet" href="polish.css">
+</head>
+<body class="cm-page">
+<script src="site-header.js"></script>
+
+<div class="cm-banner" id="cm-banner"></div>
+
+<nav class="cm-nav" aria-label="أقسام المجتمع"><div class="cm-wrap" id="cm-tabs">
+  <button data-v="home" class="on">البداية</button>
+  <button data-v="ask">الأسئلة</button>
+  <button data-v="match">شركاء ومشرفون</button>
+  <button data-v="rooms">غرف الوحدات</button>
+  <button data-v="inbox">نشاطي<span class="cm-dot" id="cm-dot" hidden></span></button>
+</div></nav>
+
+<main class="cm-wrap cm-main">
+
+ <!-- البداية -->
+ <section class="cm-view on" id="v-home">
+  <div class="cm-hello">
+   <h1 id="h-title">أهلاً بك في مجتمع الباحثين</h1>
+   <p id="h-sub">اختر هدفك وسنأخذك إلى الخطوة المناسبة.</p>
+   <span class="cm-ctx" id="h-ctx" hidden></span>
+  </div>
+  <div class="cm-intents">
+   <button class="cm-intent" data-go="ask"><i class="ic fas fa-circle-question" style="background:var(--blue)"></i><b>عندي سؤال أو مشكلة بحثية</b><span>اكتب سؤالك فنعرض لك إجابات سابقة قبل النشر، ثم يصل إلى من يساعدك.</span><em>ابدأ بسؤالك ←</em></button>
+   <button class="cm-intent" data-go="match"><i class="ic fas fa-handshake" style="background:var(--purple)"></i><b>أبحث عن شريك أو مشرف</b><span>أجب عن ٣ أسئلة قصيرة فنعرض لك الأنسب مع سبب الاختيار.</span><em>ابحث عن مطابقة ←</em></button>
+   <button class="cm-intent" data-go="rooms"><i class="ic fas fa-people-group" style="background:var(--teal)"></i><b>أتعلّم مع زملاء مساري</b><span>غرفة لكل وحدة في المنصة: نقاش مرتبط بدروسك وزملاء يدرسون معك.</span><em>ادخل غرفة وحدتك ←</em></button>
+  </div>
+  <div class="cm-two">
+   <div class="cm-card pad"><h2><i class="fas fa-bell"></i> ما ينتظرك</h2><div id="h-inbox"></div></div>
+   <div class="cm-card pad"><h2><i class="fas fa-hand-holding-heart"></i> أسئلة تنتظر إجابتك</h2><div id="h-open"></div><button class="cm-link" data-go="ask" data-tab="open" style="margin-top:8px">عرض الكل ←</button></div>
+  </div>
+  <p class="cm-meta" style="margin-top:14px"><i class="fas fa-calendar-days"></i> الورشات والفرص والمؤتمرات في صفحة <a href="forsa.html">الفرص وورش العمل</a>، ولا تتكرر هنا.</p>
+ </section>
+
+ <!-- الأسئلة -->
+ <section class="cm-view" id="v-ask">
+  <h1>الأسئلة</h1><p class="cm-sub">اسأل بخطوات قصيرة، أو ساعد غيرك بإجابة.</p>
+  <div class="cm-card pad" id="wiz">
+   <div class="cm-steps" id="steps"></div>
+   <div id="w1">
+    <div class="cm-f"><label for="qt">ما سؤالك؟ <em>*</em></label><input id="qt" maxlength="140" placeholder="مثال: كيف أختار حجم العيّنة لدراسة وصفية؟"><small>اكتبه كجملة واضحة؛ سنبحث عن أسئلة مشابهة أثناء الكتابة.</small></div>
+    <div id="sim"></div>
+    <button class="cm-btn cm-b" id="n1" disabled>لم أجد إجابتي — تابع</button>
+   </div>
+   <div id="w2" hidden>
+    <div class="cm-row3">
+     <div class="cm-f"><label for="qf">الموضوع <em>*</em></label><select id="qf"></select><small id="qfh"></small></div>
+     <div class="cm-f"><label for="qu">وحدتك في المنصة</label><select id="qu"></select></div>
+     <div class="cm-f"><label for="qk">نوع المساعدة</label><select id="qk"><option>فهم مفهوم</option><option>اختيار طريقة</option><option>مراجعة عمل</option></select></div>
+    </div>
+    <div class="cm-f" id="qlesson" hidden><small><i class="fas fa-book-open"></i> سيُربط السؤال بالدرس: <b id="qltitle"></b> <button type="button" class="cm-link" id="qlclr">إزالة الربط</button></small></div>
+    <div class="cm-f"><label for="qb">تفاصيل السؤال <em>*</em></label><textarea id="qb" rows="3" maxlength="600"></textarea></div>
+    <div class="cm-f"><label for="qx">ما الذي جرّبته أو قرأته؟ <em>*</em></label><textarea id="qx" rows="2" maxlength="400"></textarea><small>هذا الحقل يرفع جودة الإجابات ويقلل الأسئلة السطحية. لا تنشر بيانات مرضى.</small></div>
+    <button class="cm-btn cm-g" id="b2">رجوع</button> <button class="cm-btn cm-b" id="n2">نشر السؤال</button>
+   </div>
+  </div>
+  <h2 style="margin-top:22px">تصفّح الأسئلة</h2>
+  <details class="cm-card pad" id="cm-rules" style="margin-bottom:12px"><summary style="cursor:pointer;font-weight:800">قواعد المجتمع (اقرأها قبل المشاركة)</summary>
+    <ul style="margin:10px 18px 0;line-height:1.9;font-size:.9rem"><li>اسأل سؤالاً بحثياً أو دراسياً واضحاً، وأرفق ما جرّبته.</li><li>لا تنشر بيانات مرضى أو معلومات شخصية (بريد، هاتف، رقم حساب) في الأسئلة أو الرسائل.</li><li>أجب بمصدر أو مبرّر؛ لا تقدّم نصيحة علاجية لحالات حقيقية.</li><li>الاحترام واجب؛ المحتوى المسيء أو الدعائي يُبلَّغ عنه بزر «إبلاغ».</li><li>الانتماء المعروض «معلن» من صاحب الحساب وليس موثّقاً من المنصة.</li></ul></details>
+  <div class="cm-tabs2" id="qtabs"></div>
+  <div id="qlist"></div>
+ </section>
+
+ <!-- مطابقة -->
+ <section class="cm-view" id="v-match">
+  <h1>شركاء ومشرفون</h1><p class="cm-sub">٣ اختيارات قصيرة، ثم مطابقات مرتبة مع سبب كل اختيار.</p>
+  <div class="cm-card pad">
+   <div class="cm-seg" id="seg"><button data-g="partner" class="on">أبحث عن شريك بحثي</button><button data-g="sup">أبحث عن مشرف</button></div>
+   <div class="cm-row3">
+    <div class="cm-f"><label for="mf">مجال اهتمامك <em>*</em></label><select id="mf"></select><small id="mfh"></small></div>
+    <div class="cm-f"><label for="ms">مرحلتك</label><select id="ms"><option>طالب بكالوريوس</option><option>ماجستير</option><option>دكتوراه</option></select></div>
+    <div class="cm-f"><label for="mh">وقتك الأسبوعي</label><select id="mh"><option value="2">أقل من ٣ ساعات</option><option value="5" selected>٣–٦ ساعات</option><option value="8">أكثر من ٦ ساعات</option></select></div>
+   </div>
+   <button class="cm-btn cm-b" id="mgo"><i class="fas fa-wand-magic-sparkles"></i> اعرض المطابقات</button>
+   <a class="cm-link" href="account.html#identity" style="margin-inline-start:12px">حدّث هويتي الأكاديمية لمطابقة أدق ←</a>
+  </div>
+  <div id="mres" style="margin-top:14px"></div>
+ </section>
+
+ <!-- غرف -->
+ <section class="cm-view" id="v-rooms">
+  <div id="rlist"><h1>غرف الوحدات</h1><p class="cm-sub">لكل وحدة في المستوى الأول غرفة: نقاش مرتبط بدروسها وزملاء يدرسونها. تقدّمك فيها محسوب من تعلّمك الفعلي.</p><div class="cm-rooms" id="rgrid"></div></div>
+  <div id="rone" hidden></div>
+ </section>
+
+ <!-- نشاطي -->
+ <section class="cm-view" id="v-inbox">
+  <h1>نشاطي</h1><p class="cm-sub">كل ما يخصّك في مكان واحد.</p>
+  <div class="cm-two">
+   <div class="cm-card pad"><h2>أسئلتي</h2><div id="i-q"></div></div>
+   <div class="cm-card pad"><h2>طلبات التعاون والإشراف</h2><div id="i-r"></div></div>
+  </div>
+  <div class="cm-card pad" style="margin-top:14px"><h2>التوثيق</h2><div id="i-v"></div></div>
+ </section>
+</main>
+
+<div class="cm-ov" id="ov"><form class="cm-modal" id="form"></form></div>
+<div class="cm-toast" id="toast" role="status"></div>
+
+<script src="storage-key.js"></script>
+<script src="privacy.js"></script>
+<script src="database.js"></script>
+<script src="user-data.js"></script>
+<script src="levels-data.js"></script>
+<script src="articles-data.js"></script>
+<script src="progress-l1.js"></script>
+<script src="site-nav.js"></script>
+<script src="community.js"></script>
+</body>
+</html>

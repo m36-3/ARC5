@@ -1,0 +1,484 @@
+/* ==========================================================================
+   HOME PAGE SPECIFIC STYLES (css/pages/home.css)
+   منصة المسارات البحثية - أنماط الصفحة الرئيسية
+   ========================================================================== */
+
+/* قسم بنر الهيرو الترحيبي والرسوم التوضيحية */
+#hero-section {
+    padding: 24px 0;
+}
+
+.hero-wrapper {
+    background: linear-gradient(135deg, var(--color-hero-bg) 0%, #0d4a87 100%);
+    border-radius: var(--radius-lg);
+    padding: 40px 24px;
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: center;
+    gap: 30px;
+    color: var(--color-white);
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-content {
+    text-align: center;
+}
+
+#hero-main-title {
+    font-size: 2rem;
+    font-weight: 800;
+    line-height: 1.4;
+    margin-bottom: 12px;
+}
+
+#hero-sub-title {
+    font-size: 1.2rem;
+    opacity: 0.9;
+    font-weight: 500;
+}
+
+.hero-image-wrapper {
+    width: 100%;
+    max-width: 320px;
+    display: flex;
+    justify-content: center;
+}
+
+#img-researcher-illustration {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+/* توزيع شبكة الخدمات 2x2 (Grid Container) */
+#services-section {
+    padding: 30px 0;
+}
+
+#services-main-heading {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--color-text-dark);
+    margin-bottom: 24px;
+}
+
+.grid-container-2x2 {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+/* التخصيص اللوني الكامل للبطاقات الأربعة لتطابق الصور بدقة */
+.track-card { background-color: var(--color-card-teal); }
+.workshop-card { background-color: var(--color-card-purple); }
+.publishing-card { background-color: var(--color-card-navy); }
+.tools-card { background-color: var(--color-card-cyan); }
+
+.card-icon-area {
+    margin-bottom: 20px;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card-heading {
+    font-size: 1.4rem;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.card-description {
+    font-size: 0.95rem;
+    opacity: 0.85;
+    font-weight: 400;
+    margin-bottom: auto;
+}
+
+/* بطاقة الإعلانات الأفقية (بطاقة فيزا للآخر الإصدارات) */
+#latest-research-section {
+    padding: 16px 0;
+}
+
+.horizontal-announcement-card {
+    background-color: var(--color-white);
+    border: 1px solid #f0f4f8;
+    border-radius: var(--radius-md);
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: var(--shadow-soft);
+    transition: var(--transition-smooth);
+}
+
+.announcement-right {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.announcement-icon-wrapper {
+    background-color: rgba(11, 58, 119, 0.05);
+    width: 52px;
+    height: 52px;
+    border-radius: var(--radius-md);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.announcement-heading {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--color-text-dark);
+}
+
+.announcement-subtext {
+    font-size: 0.9rem;
+    color: var(--color-text-muted);
+}
+
+/* قسم الإحصائيات السفلي */
+#statistics-section {
+    padding: 40px 0;
+    background-color: rgba(15, 44, 89, 0.02);
+    border-top: 1px solid #edf2f7;
+    border-bottom: 1px solid #edf2f7;
+    margin-top: 20px;
+}
+
+.statistics-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    align-items: center;
+    text-align: center;
+}
+
+.stat-number {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: var(--color-accent-blue);
+    display: block;
+    margin-bottom: 6px;
+}
+
+.stat-label {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--color-text-dark);
+}
+
+/* ==========================================================================
+   قواعد الاستجابة للشاشات الكبيرة والتابلت (Responsive Queries)
+   ========================================================================== */
+
+@media (min-width: 481px) {
+    .grid-container-2x2 {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 24px;
+    }
+    
+    .statistics-wrapper {
+        flex-direction: row;
+        justify-content: space-around;
+    }
+}
+
+@media (min-width: 769px) {
+    .hero-wrapper {
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 60px 80px;
+        min-height: 380px;
+    }
+
+    .hero-content {
+        text-align: right;
+        max-width: 50%;
+    }
+
+    #hero-main-title {
+        font-size: 3rem;
+    }
+
+    .hero-image-wrapper {
+        max-width: 45%;
+    }
+
+    .grid-container-2x2 {
+        gap: 30px;
+    }
+
+    .service-card {
+        padding: 40px 32px;
+        min-height: 300px;
+    }
+}
+/* تنسيق الكروت المظللة والمغلقة مؤقتاً مع إضافة تأثير السلاسل والقفل */
+.card-disabled {
+    opacity: 0.55;                 /* تظليل الكرت */
+    filter: grayscale(60%);       /* سحب الألوان لتبدو غير نشطة */
+    cursor: not-allowed !important; /* تغيير شكل الماوس لعلامة المنع */
+    pointer-events: none;         /* إلغاء النقر */
+    position: relative;            /* مهم جداً لضبط موقع القفل */
+    overflow: hidden;              /* لمنع خروج عناصر السلاسل */
+}
+
+/* إضافة طبقة القفل والسلاسل الذكية في منتصف الكرت تماماً */
+.card-disabled::after {
+    content: "\f023";             /* رمز القفل المحمي من مكتبة FontAwesome */
+    font-family: "Font Awesome 6 Free";
+    font-weight: 900;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 3.5rem;             /* حجم القفل ليكون واضحاً وقوياً */
+    color: rgba(255, 255, 255, 0.85); /* لون أبيض ثلجي شبه شفاف ليتناسب مع كل الخلفيات */
+    background: rgba(15, 23, 42, 0.4); /* خلفية دائرية داكنة ناعمة خلف القفل لإبرازه */
+    width: 90px;
+    height: 90px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    z-index: 10;
+    backdrop-filter: blur(2px);   /* تأثير زجاجي ضبابي خلف القفل ليعطي إيحاء السلاسل المقفلة */
+    animation: lockPulse 2s infinite ease-in-out; /* حركة نبض خفيفة تزيد من جمالية التصميم */
+}
+
+/* حركة نبض خفيفة جداً للقفل لجذب الانتباه البصري */
+@keyframes lockPulse {
+    0% { transform: translate(-50%, -50%) scale(1); opacity: 0.85; }
+    50% { transform: translate(-50%, -50%) scale(1.05); opacity: 1; }
+    100% { transform: translate(-50%, -50%) scale(1); opacity: 0.85; }
+}
+
+/* إلغاء حركات التحويم تماماً للكروت المقفلة */
+.card-disabled:hover {
+    transform: none !important;
+    box-shadow: none !important;
+}
+
+/* تعتيم السهم السفلي الداخلي */
+.card-disabled .card-action-btn {
+    opacity: 0.3 !important;
+    background-color: #cbd5e1 !important;
+}
+/* ==========================================================================
+   صدر الصفحة المعتمد — حالتا الزائر والمستخدم العائد
+   ========================================================================== */
+#hero-section.hero-banner{
+    background: var(--color-hero-bg);
+    color: #fff;
+    padding: 46px 0 50px;
+    position: relative;
+    overflow: hidden;
+}
+#hero-section.hero-banner::after{
+    content:"";position:absolute;width:460px;height:460px;
+    background:rgba(63,184,196,.07);transform:rotate(45deg);
+    border-radius:80px;left:-190px;top:-170px;pointer-events:none;
+}
+#hero-section .heroin{
+    display:flex;gap:44px;align-items:center;position:relative;z-index:1;
+}
+#hero-section .heroleft{flex:1;min-width:0}
+#hero-section .eyebrow{
+    display:inline-flex;align-items:center;gap:9px;
+    background:rgba(255,255,255,.1);padding:7px 16px;border-radius:999px;
+    font-size:.82rem;font-weight:500;color:#bcd8f0;margin-bottom:18px;
+}
+#hero-section .dot{width:7px;height:7px;border-radius:50%;background:#3fb8c4;flex-shrink:0}
+#hero-section .hero-title{
+    font-size:2rem;font-weight:700;line-height:1.5;margin:0 0 12px;color:#fff;
+}
+#hero-section .hero-sub{
+    font-size:.95rem;color:#a9c7e4;line-height:1.9;max-width:470px;margin:0 0 24px;
+}
+#hero-section .hero-cta{
+    display:inline-flex;align-items:center;gap:10px;background:#fff;color:var(--color-hero-bg);
+    padding:14px 28px;border-radius:14px;font-size:.95rem;font-weight:700;
+    text-decoration:none;transition:var(--transition-smooth);
+}
+#hero-section .hero-cta:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.18)}
+#hero-section .hero-ghost{
+    display:inline-flex;color:#bcd8f0;font-size:.88rem;font-weight:500;
+    margin-right:22px;text-decoration:none;
+}
+#hero-section .hero-ghost:hover{color:#fff}
+
+.pcard{
+    background:#0b4d8f;border-radius:22px;padding:26px 28px;min-width:268px;flex-shrink:0;
+}
+.pcard-label{font-size:.82rem;color:#a9c7e4;margin-bottom:14px;font-weight:500}
+.pcard-ring{display:flex;align-items:baseline;gap:10px;margin-bottom:15px}
+.pcard-big{font-size:2.6rem;font-weight:700;line-height:1}
+.pcard-of{font-size:.82rem;color:#a9c7e4}
+.pcard-bar{height:7px;background:#06294f;border-radius:999px;overflow:hidden;margin-bottom:15px}
+.pcard-bar i{display:block;height:100%;background:#3fb8c4;border-radius:999px;transition:width .5s ease}
+.pcard-row{
+    display:flex;justify-content:space-between;gap:10px;font-size:.8rem;color:#bcd8f0;
+    padding-top:14px;border-top:1px solid rgba(255,255,255,.12);
+}
+.pcard-row b{color:#fff;font-weight:600}
+.steplist{list-style:none;margin:0 0 15px;padding:0;display:flex;flex-direction:column;gap:12px}
+.steplist li{display:flex;align-items:center;gap:11px;font-size:.84rem;color:#dbe9f7}
+.stepn{
+    width:23px;height:23px;border-radius:50%;background:#3fb8c4;color:#06294f;
+    font-weight:700;font-size:.74rem;display:flex;align-items:center;justify-content:center;flex-shrink:0;
+}
+
+/* ==========================================================================
+   مجتمع الباحثين ونظام إدارة البحوث
+   ========================================================================== */
+.community-area{padding:40px 0 10px}
+.cgrid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.cbox{
+    border-radius:22px;padding:26px 28px;display:flex;align-items:center;gap:20px;
+    text-decoration:none;transition:var(--transition-smooth);
+}
+.cbox:hover{transform:translateY(-3px)}
+.cbox-icon{
+    width:56px;height:56px;border-radius:18px;display:flex;align-items:center;
+    justify-content:center;flex-shrink:0;
+}
+.cbox-icon svg{width:27px;height:27px}
+.cbox-body{display:block}
+.cbox-body strong{display:block;font-size:1.05rem;font-weight:700;margin-bottom:6px}
+.cbox-body small{display:block;font-size:.82rem;line-height:1.8;margin-bottom:11px}
+.cbox-go{display:inline-block;font-size:.82rem;font-weight:700;font-style:normal}
+
+.cbox-primary{background:var(--color-hero-bg);color:#fff}
+.cbox-primary .cbox-icon{background:rgba(255,255,255,.12);color:#3fb8c4}
+.cbox-primary small{color:#a9c7e4}
+.cbox-primary .cbox-go{color:#3fb8c4}
+
+.cbox-light{background:#fff;border:1px solid var(--color-border, #e4ecf4);color:var(--color-text-dark)}
+.cbox-light .cbox-icon{background:#eef0fb;color:#5244a8}
+.cbox-light small{color:var(--color-text-muted)}
+.cbox-light .cbox-go{color:#5244a8}
+
+/* ==========================================================================
+   التذييل المصغّر
+   ========================================================================== */
+/* #main-footer في main.css يفرض خلفية بيضاء بأولوية المعرّف، فكان نص
+   التذييل الفاتح غير مقروء. نرفع الأولوية هنا لتغلب الخلفية الداكنة. */
+footer#main-footer.site-footer{background:#041d39;color:#fff;margin-top:44px;padding:34px 0 0}
+footer#main-footer.site-footer .footer-bottom{background:transparent}
+.footer-grid{
+    display:grid;grid-template-columns:1fr 1.35fr 1fr;gap:38px;align-items:start;padding-bottom:28px;
+}
+.fcol h4{font-size:.85rem;font-weight:700;margin:0 0 14px;color:#fff}
+.flinks{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:9px}
+.flinks a{font-size:.82rem;color:#c3d6e9;text-decoration:none;transition:color .2s}
+.flinks a:hover{color:#fff}
+.flinks .flink-hi{color:#57d3de;font-weight:600}
+
+.fbrand{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.fbrand img{width:32px;height:32px;object-fit:contain}
+.fbrand span{font-size:.92rem;font-weight:700}
+.fdesc{font-size:.8rem;color:#c3d6e9;line-height:1.95;margin:0}
+
+.fsponsor{
+    background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);
+    border-radius:18px;padding:20px 22px;text-align:center;
+}
+.fsponsor-title{font-size:.72rem;color:#aac4dd;margin-bottom:11px;letter-spacing:.3px}
+.fsponsor-row{display:flex;align-items:center;justify-content:center;gap:13px;margin-bottom:11px}
+.fsponsor-logo{width:58px;height:58px;object-fit:contain;flex-shrink:0}
+.fsponsor-name{font-size:.88rem;font-weight:700;line-height:1.6;text-align:right}
+.fsponsor-web{display:block;font-size:.78rem;color:#57d3de;font-weight:600;margin-bottom:9px;text-decoration:none}
+.fsponsor-web:hover{text-decoration:underline}
+.fsponsor-addr{font-size:.75rem;color:#c3d6e9;line-height:1.75;margin:0 0 9px}
+.fsponsor-contact{display:flex;justify-content:center;flex-wrap:wrap;gap:7px 16px;font-size:.74rem;color:#c3d6e9}
+.fsponsor-contact a{color:inherit;text-decoration:none}
+.fsponsor-contact a:hover{color:#fff}
+
+.site-footer .footer-bottom{border-top:1px solid rgba(255,255,255,.14);padding:14px 0}
+.site-footer .legal-text-wrapper{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.site-footer .legal-text-wrapper p{margin:0;font-size:.74rem;color:#aac4dd}
+
+/* ==========================================================================
+   الاستجابة
+   ========================================================================== */
+@media (max-width: 992px){
+    #hero-section .heroin{flex-direction:column;align-items:stretch;gap:26px}
+    .pcard{min-width:0;width:100%}
+    #hero-section .hero-title{font-size:1.6rem}
+    .cgrid{grid-template-columns:1fr}
+    .footer-grid{grid-template-columns:1fr;gap:26px}
+    .fsponsor{order:-1}
+}
+@media (max-width: 560px){
+    #hero-section.hero-banner{padding:32px 0 36px}
+    #hero-section .hero-title{font-size:1.38rem}
+    #hero-section .hero-cta{width:100%;justify-content:center}
+    #hero-section .hero-ghost{margin:14px 0 0;display:block;text-align:center}
+    .cbox{flex-direction:column;align-items:flex-start;gap:14px;padding:22px}
+    .site-footer .legal-text-wrapper{justify-content:center;text-align:center}
+}
+
+
+/* ==========================================================================
+   الترويسة بعد إزالة شريط البحث وروابط الصفحات (طلب ARC4)
+   بقي الشعار وكتلة الدخول فقط، فتوزّع المساحة بينهما.
+   ========================================================================== */
+.site-header .container{
+  display:flex; align-items:center; justify-content:space-between; gap:16px;
+}
+.site-header .logo-area{display:flex;align-items:center;gap:10px}
+
+/* ==========================================================================
+   الحالة المقفولة لمجتمع الباحثين ونظام إدارة البحوث (ARC4)
+   الميزتان قيد التطوير. المحتوى والوجهة محفوظان في data-locked-href،
+   وإعادة التفعيل = إرجاع العنصر إلى <a href> وحذف الأصناف المقفولة.
+   ========================================================================== */
+.cbox-locked{
+  position:relative;
+  cursor:default;
+  opacity:.82;
+}
+.cbox-locked:hover{transform:none;box-shadow:none}
+
+.cbox-lock{
+  position:absolute;
+  inset-inline-start:16px;
+  top:16px;
+  width:30px;height:30px;
+  display:flex;align-items:center;justify-content:center;
+  border-radius:50%;
+  background:rgba(255,255,255,.16);
+  border:1px solid rgba(255,255,255,.26);
+  color:#fff;
+}
+.cbox-lock svg{width:15px;height:15px}
+
+.cbox-light .cbox-lock{
+  background:#eef4fa;
+  border-color:#d8e5f1;
+  color:#5b7794;
+}
+
+.cbox-soon{
+  display:inline-flex;align-items:center;gap:6px;
+  font-style:normal;font-size:.74rem;font-weight:700;
+  padding:4px 11px;border-radius:999px;
+  background:rgba(255,255,255,.15);
+  border:1px solid rgba(255,255,255,.24);
+  color:#d8e9f7;
+  letter-spacing:.2px;
+}
+.cbox-light .cbox-soon{
+  background:#f1f6fb;
+  border-color:#dfe9f3;
+  color:#5b7794;
+}
+
+@media (max-width:560px){
+  .cbox-lock{width:26px;height:26px;top:13px;inset-inline-start:13px}
+}

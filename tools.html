@@ -1,0 +1,1453 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الأدوات المساعدة والمستشار البحثي</title>
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="components.css">
+    <!-- ملف الستايل الخاص بهذه الصفحة سننشئه في الخطوة القادمة -->
+    <link rel="stylesheet" href="tools.css">
+    <!-- مكتبة FontAwesome للأيقونات -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="polish.css">
+</head>
+<body id="tools-page">
+
+    <!-- الهيدر العلوي الموحد للمنصة -->
+<!-- الهيدر العلوي الموحد والمحمي من الانكسار البصري -->
+<header id="main-header" class="site-header">
+  <div id="header-container" class="container">
+    <a id="logo-wrapper" class="logo-area" href="index.html" style="text-decoration:none; color:inherit;">
+      <img id="site-logo" src="logo.png" alt="شعار منصة المسارات البحثية">
+      <span id="logo-text">منصة المسارات البحثية</span>
+    </a>
+
+    <button id="nav-mobile-toggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="desktop-nav" aria-label="فتح قائمة التنقل">
+      <span aria-hidden="true">&#9776;</span>
+    </button>
+
+    <nav id="desktop-nav" class="nav-menu" aria-label="التنقل الرئيسي">
+      <ul id="nav-list">
+        <li><a data-nav-link="index.html"  href="index.html">الرئيسية</a></li>
+        <li><a data-nav-link="levels.html" href="levels.html">المسارات البحثية</a></li>
+        <li><a data-nav-link="mgala.html"  href="mgala.html">دليل النشر</a></li>
+        <li><a data-nav-link="forsa.html"  href="forsa.html">الفرص وورش العمل</a></li>
+        <li><a data-nav-link="tools.html"  href="tools.html">الأدوات المساعدة</a></li>
+        <li><a data-nav-link="community.html" href="community.html">مجتمع الباحثين</a></li>
+      </ul>
+    </nav>
+
+    <div id="auth-actions" class="auth-buttons">
+      <div id="auth-nav-container">
+        <a href="login.html" id="btn-login" class="btn btn-link">تسجيل الدخول</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+    <main class="tools-container container">
+        <!-- ترويسة الصفحة -->
+        <header class="page-header">
+            <h1 class="page-title">الحقيبة البرمجية والأدوات المساعدة</h1>
+            <p class="page-subtitle">دليلك الأكاديمي الشامل لأقوى الأدوات، البرمجيات، والمكتبات العالمية المخصصة لدعم رحلتك البحثية.</p>
+            <p class="page-note">خطط الأسعار المذكورة قد تتغيّر؛ راجع الموقع الرسمي لكل أداة قبل الاعتماد عليها. كثير من الأدوات المدفوعة متاح مجاناً عبر اشتراك جامعتك.</p>
+        </header>
+
+        <!-- [جديد] البحث داخل دليل الأدوات -->
+        <section class="tools-search" aria-label="البحث في الأدوات">
+            <div class="tools-search-box">
+                <i class="fas fa-magnifying-glass" aria-hidden="true"></i>
+                <input type="search" id="tools-search-input"
+                       placeholder="ابحث باسم الأداة أو التصنيف أو كلمة مفتاحية…"
+                       aria-label="ابحث في دليل الأدوات" autocomplete="off">
+                <button type="button" id="tools-search-clear" aria-label="مسح البحث" hidden>&times;</button>
+            </div>
+            <p class="tools-search-count" id="tools-search-count" role="status" aria-live="polite"></p>
+        </section>
+
+        <!-- [أولاً] أزرار التنقل السريع بين التصنيفات (تصفية سريعة) -->
+        <section class="category-tabs" aria-label="تصنيفات الأدوات">
+            <button class="tab-btn active" data-filter="all">كل الأدوات</button>
+            <button class="tab-btn" data-filter="references">إدارة المراجع</button>
+            <button class="tab-btn" data-filter="writing">الكتابة الأكاديمية</button>
+            <button class="tab-btn" data-filter="stats">التحليل الإحصائي</button>
+            <button class="tab-btn" data-filter="ai">ذكاء اصطناعي وتدقيق</button>
+            <button class="tab-btn" data-filter="libraries">مكتبات عالمية</button>
+            <button class="tab-btn" data-filter="centers">مراكز بحثية وجامعات</button>
+        </section>
+
+        <!-- [ثانياً] شبكة الكروت للأدوات -->
+        <section class="tools-grid" id="tools-wrapper">
+            <article class="tool-card" data-category="references" data-keywords="زوتيرو زوتيرو مراجع توثيق">
+                <div class="tool-card-main">
+                    <div class="tool-header">
+                        <div class="tool-icon-wrapper">
+                            <img src="https://www.google.com/s2/favicons?domain=zotero.org&amp;sz=128" alt="شعار Zotero" loading="lazy" referrerpolicy="no-referrer" data-fallback="fa-book-bookmark">
+                        </div>
+                        <div class="tool-title-area">
+                            <h3 class="tool-title">Zotero</h3>
+                            <span class="badge badge-free"><i class="fas fa-gift"></i> مجاني</span>
+                        </div>
+                    </div>
+                    <p class="tool-description">مدير مراجع مجاني ومفتوح المصدر: يلتقط بيانات المقال من PubMed وGoogle Scholar بضغطة، وينظّم ملفات PDF، ويُدرج الاستشهادات بنمط APA أو Vancouver داخل Word.</p>
+                    <div class="tool-actions">
+                        <a href="https://www.zotero.org/" target="_blank" rel="noopener noreferrer" class="btn-tool btn-visit"><i class="fas fa-external-link-alt"></i> الموقع الرسمي</a>
+                        <button type="button" class="btn-tool btn-alternatives" title="البدائل: Mendeley Reference Manager، JabRef" aria-expanded="false"><i class="fas fa-exchange-alt"></i> البدائل</button>
+                    </div>
+                    <div class="alt-list dropdown-content-list" style="display: none;">
+<a href="https://www.mendeley.com/reference-manager/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> Mendeley Reference Manager <small class="alt-note">— مجاني مع مساحة سحابية محدودة</small></a><a href="https://www.jabref.org/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> JabRef <small class="alt-note">— مفتوح المصدر ويدعم BibTeX</small></a>
+                    </div>
+                    <div class="youtube-dropdown-wrapper">
+                        <button type="button" class="dropdown-trigger-btn">
+                            <span><i class="fab fa-youtube text-danger"></i> شروحات يوتيوب بالعربي</span>
+                            <i class="fas fa-chevron-down chevron-icon"></i>
+                        </button>
+                        <div class="dropdown-content-list" style="display: none;">
+<a href="https://www.youtube.com/results?search_query=%D8%B4%D8%B1%D8%AD%20%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%20%D8%B2%D9%88%D8%AA%D9%8A%D8%B1%D9%88%20Zotero%20%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D8%AC%D8%B9" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> شرح Zotero من الصفر</a><a href="https://www.youtube.com/results?search_query=%D8%B2%D9%88%D8%AA%D9%8A%D8%B1%D9%88%20Zotero%20Word%20%D8%AA%D9%88%D8%AB%D9%8A%D9%82%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B4%D9%87%D8%A7%D8%AF%20%D8%A7%D9%84%D9%85%D8%B1%D8%AC%D8%B9%D9%8A%20%D9%81%D8%A7%D9%86%D9%83%D9%88%D9%81%D8%B1" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> ربط Zotero مع Word والتوثيق بنمط Vancouver</a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <article class="tool-card" data-category="references" data-keywords="ميندلي مندلي مراجع توثيق">
+                <div class="tool-card-main">
+                    <div class="tool-header">
+                        <div class="tool-icon-wrapper">
+                            <img src="https://www.google.com/s2/favicons?domain=mendeley.com&amp;sz=128" alt="شعار Mendeley Reference Manager" loading="lazy" referrerpolicy="no-referrer" data-fallback="fa-bookmark">
+                        </div>
+                        <div class="tool-title-area">
+                            <h3 class="tool-title">Mendeley Reference Manager</h3>
+                            <span class="badge badge-free"><i class="fas fa-gift"></i> مجاني</span>
+                        </div>
+                    </div>
+                    <p class="tool-description">مدير مراجع من Elsevier مع قارئ PDF وإضافة للمتصفح وWord. مناسب للعمل التعاوني ضمن مجموعات بحثية صغيرة.</p>
+                    <div class="tool-actions">
+                        <a href="https://www.mendeley.com/reference-manager/" target="_blank" rel="noopener noreferrer" class="btn-tool btn-visit"><i class="fas fa-external-link-alt"></i> الموقع الرسمي</a>
+                        <button type="button" class="btn-tool btn-alternatives" title="البدائل: Zotero، EndNote" aria-expanded="false"><i class="fas fa-exchange-alt"></i> البدائل</button>
+                    </div>
+                    <div class="alt-list dropdown-content-list" style="display: none;">
+<a href="https://www.zotero.org/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> Zotero <small class="alt-note">— بديل مفتوح المصدر بلا قيود تخزين على الملفات المحلية</small></a><a href="https://endnote.com/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> EndNote <small class="alt-note">— الأوسع انتشاراً في الجامعات (مدفوع)</small></a>
+                    </div>
+                    <div class="youtube-dropdown-wrapper">
+                        <button type="button" class="dropdown-trigger-btn">
+                            <span><i class="fab fa-youtube text-danger"></i> شروحات يوتيوب بالعربي</span>
+                            <i class="fas fa-chevron-down chevron-icon"></i>
+                        </button>
+                        <div class="dropdown-content-list" style="display: none;">
+<a href="https://www.youtube.com/results?search_query=%D8%B4%D8%B1%D8%AD%20%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%20%D9%85%D9%8A%D9%86%D8%AF%D9%84%D9%8A%20Mendeley%20%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D8%AC%D8%B9" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> شرح Mendeley للمبتدئين</a><a href="https://www.youtube.com/results?search_query=%D9%85%D9%8A%D9%86%D8%AF%D9%84%D9%8A%20Mendeley%20Cite%20%D8%A5%D8%B6%D8%A7%D9%81%D8%A9%20Word%20%D8%AA%D9%88%D8%AB%D9%8A%D9%82" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> الاستشهاد المرجعي في Word باستخدام Mendeley</a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <article class="tool-card" data-category="references" data-keywords="اند نوت اندنوت مراجع توثيق">
+                <div class="tool-card-main">
+                    <div class="tool-header">
+                        <div class="tool-icon-wrapper">
+                            <img src="https://www.google.com/s2/favicons?domain=endnote.com&amp;sz=128" alt="شعار EndNote" loading="lazy" referrerpolicy="no-referrer" data-fallback="fa-book">
+                        </div>
+                        <div class="tool-title-area">
+                            <h3 class="tool-title">EndNote</h3>
+                            <span class="badge badge-paid"><i class="fas fa-credit-card"></i> مدفوع / اشتراك جامعي</span>
+                        </div>
+                    </div>
+                    <p class="tool-description">برنامج Clarivate لإدارة المراجع وهو شائع في الكليات الطبية؛ يوفّر آلاف أنماط الاستشهاد ومزامنة مع Word. تتيحه بعض الجامعات لطلابها مجاناً.</p>
+                    <div class="tool-actions">
+                        <a href="https://endnote.com/" target="_blank" rel="noopener noreferrer" class="btn-tool btn-visit"><i class="fas fa-external-link-alt"></i> الموقع الرسمي</a>
+                        <button type="button" class="btn-tool btn-alternatives" title="البدائل: Zotero، Mendeley Reference Manager" aria-expanded="false"><i class="fas fa-exchange-alt"></i> البدائل</button>
+                    </div>
+                    <div class="alt-list dropdown-content-list" style="display: none;">
+<a href="https://www.zotero.org/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> Zotero <small class="alt-note">— بديل مجاني كامل</small></a><a href="https://www.mendeley.com/reference-manager/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> Mendeley Reference Manager <small class="alt-note">— بديل مجاني</small></a>
+                    </div>
+                    <div class="youtube-dropdown-wrapper">
+                        <button type="button" class="dropdown-trigger-btn">
+                            <span><i class="fab fa-youtube text-danger"></i> شروحات يوتيوب بالعربي</span>
+                            <i class="fas fa-chevron-down chevron-icon"></i>
+                        </button>
+                        <div class="dropdown-content-list" style="display: none;">
+<a href="https://www.youtube.com/results?search_query=%D8%B4%D8%B1%D8%AD%20%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%20%D8%A7%D9%86%D8%AF%20%D9%86%D9%88%D8%AA%20EndNote%20%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D8%AC%D8%B9" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> شرح EndNote من البداية</a><a href="https://www.youtube.com/results?search_query=%D8%A7%D9%86%D8%AF%20%D9%86%D9%88%D8%AA%20EndNote%20%D8%AA%D9%86%D8%B3%D9%8A%D9%82%20%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%20%D9%81%D8%A7%D9%86%D9%83%D9%88%D9%81%D8%B1%20Word" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> تنسيق المراجع بنمط Vancouver في EndNote</a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <article class="tool-card" data-category="references" data-keywords="رايان ريان مراجعة منهجية فرز">
+                <div class="tool-card-main">
+                    <div class="tool-header">
+                        <div class="tool-icon-wrapper">
+                            <img src="https://www.google.com/s2/favicons?domain=rayyan.ai&amp;sz=128" alt="شعار Rayyan" loading="lazy" referrerpolicy="no-referrer" data-fallback="fa-filter">
+                        </div>
+                        <div class="tool-title-area">
+                            <h3 class="tool-title">Rayyan</h3>
+                            <span class="badge badge-free"><i class="fas fa-gift"></i> مجاني جزئياً (خطة مدفوعة اختيارية)</span>
+                        </div>
+                    </div>
+                    <p class="tool-description">منصة لفرز الدراسات في المراجعات المنهجية: ترفع نتائج البحث، فيعلّم كل باحث على الدراسة (تُقبل/تُستبعد) بشكل مستقل مع حجب القرارات، ثم تُقارن النتائج. تتوفر خطة مجانية أساسية.</p>
+                    <div class="tool-actions">
+                        <a href="https://www.rayyan.ai/" target="_blank" rel="noopener noreferrer" class="btn-tool btn-visit"><i class="fas fa-external-link-alt"></i> الموقع الرسمي</a>
+                        <button type="button" class="btn-tool btn-alternatives" title="البدائل: Covidence، ASReview" aria-expanded="false"><i class="fas fa-exchange-alt"></i> البدائل</button>
+                    </div>
+                    <div class="alt-list dropdown-content-list" style="display: none;">
+<a href="https://www.covidence.org/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> Covidence <small class="alt-note">— منصة مدفوعة شائعة لدى فرق Cochrane</small></a><a href="https://asreview.nl/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> ASReview <small class="alt-note">— مفتوح المصدر ويستخدم التعلم الآلي لترتيب الدراسات</small></a>
+                    </div>
+                    <div class="youtube-dropdown-wrapper">
+                        <button type="button" class="dropdown-trigger-btn">
+                            <span><i class="fab fa-youtube text-danger"></i> شروحات يوتيوب بالعربي</span>
+                            <i class="fas fa-chevron-down chevron-icon"></i>
+                        </button>
+                        <div class="dropdown-content-list" style="display: none;">
+<a href="https://www.youtube.com/results?search_query=%D8%B4%D8%B1%D8%AD%20%D9%85%D9%88%D9%82%D8%B9%20Rayyan%20%D9%84%D9%84%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A7%D8%AA%20%D8%A7%D9%84%D9%85%D9%86%D9%87%D8%AC%D9%8A%D8%A9" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> شرح Rayyan لفرز الدراسات</a><a href="https://www.youtube.com/results?search_query=%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%87%D8%AC%D9%8A%D8%A9%20Systematic%20Review%20%D8%B4%D8%B1%D8%AD%20%D8%AE%D8%B7%D9%88%D8%A7%D8%AA%20%D8%A7%D9%84%D9%81%D8%B1%D8%B2" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> خطوات المراجعة المنهجية: الفرز والتحكيم</a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <article class="tool-card" data-category="writing" data-keywords="وورد ورد مايكروسوفت كتابة">
+                <div class="tool-card-main">
+                    <div class="tool-header">
+                        <div class="tool-icon-wrapper">
+                            <img src="https://www.google.com/s2/favicons?domain=microsoft.com&amp;sz=128" alt="شعار Microsoft Word" loading="lazy" referrerpolicy="no-referrer" data-fallback="fa-file-word">
+                        </div>
+                        <div class="tool-title-area">
+                            <h3 class="tool-title">Microsoft Word</h3>
+                            <span class="badge badge-paid"><i class="fas fa-credit-card"></i> مدفوع / اشتراك جامعي</span>
+                        </div>
+                    </div>
+                    <p class="tool-description">المعيار في كتابة الرسائل والبحوث: الأنماط، الفهارس التلقائية، تتبّع التغييرات والتعليقات، وإضافات إدارة المراجع. تتيحه جامعات كثيرة عبر حساب الطالب الجامعي.</p>
+                    <div class="tool-actions">
+                        <a href="https://www.microsoft.com/microsoft-365/word" target="_blank" rel="noopener noreferrer" class="btn-tool btn-visit"><i class="fas fa-external-link-alt"></i> الموقع الرسمي</a>
+                        <button type="button" class="btn-tool btn-alternatives" title="البدائل: Google Docs، LibreOffice Writer" aria-expanded="false"><i class="fas fa-exchange-alt"></i> البدائل</button>
+                    </div>
+                    <div class="alt-list dropdown-content-list" style="display: none;">
+<a href="https://docs.google.com/document/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> Google Docs <small class="alt-note">— مجاني ويدعم التعاون المباشر</small></a><a href="https://www.libreoffice.org/discover/writer/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> LibreOffice Writer <small class="alt-note">— مجاني ومفتوح المصدر ويقرأ ملفات docx</small></a>
+                    </div>
+                    <div class="youtube-dropdown-wrapper">
+                        <button type="button" class="dropdown-trigger-btn">
+                            <span><i class="fab fa-youtube text-danger"></i> شروحات يوتيوب بالعربي</span>
+                            <i class="fas fa-chevron-down chevron-icon"></i>
+                        </button>
+                        <div class="dropdown-content-list" style="display: none;">
+<a href="https://www.youtube.com/results?search_query=%D8%AA%D9%86%D8%B3%D9%8A%D9%82%20%D8%B1%D8%B3%D8%A7%D9%84%D8%A9%20%D8%A7%D9%84%D9%85%D8%A7%D8%AC%D8%B3%D8%AA%D9%8A%D8%B1%20%D9%88%D8%A7%D9%84%D8%AF%D9%83%D8%AA%D9%88%D8%B1%D8%A7%D9%87%20%D9%81%D9%8A%20%D9%88%D9%88%D8%B1%D8%AF%20%D8%A7%D9%84%D9%81%D9%87%D8%B1%D8%B3%20%D9%88%D8%A7%D9%84%D8%AA%D8%B1%D9%82%D9%8A%D9%85" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> تنسيق الرسائل العلمية في Word</a><a href="https://www.youtube.com/results?search_query=%D9%88%D9%88%D8%B1%D8%AF%20%D9%81%D9%87%D8%B1%D8%B3%20%D8%AA%D9%84%D9%82%D8%A7%D8%A6%D9%8A%20%D9%82%D8%A7%D8%A6%D9%85%D8%A9%20%D8%A7%D9%84%D8%AC%D8%AF%D8%A7%D9%88%D9%84%20%D9%88%D8%A7%D9%84%D8%A3%D8%B4%D9%83%D8%A7%D9%84%20%D8%A7%D9%84%D8%AA%D8%B1%D9%82%D9%8A%D9%85" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> عمل فهرس تلقائي وجداول وأشكال</a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <article class="tool-card" data-category="writing" data-keywords="جوجل دوكس مستندات قوقل">
+                <div class="tool-card-main">
+                    <div class="tool-header">
+                        <div class="tool-icon-wrapper">
+                            <img src="https://www.google.com/s2/favicons?domain=docs.google.com&amp;sz=128" alt="شعار Google Docs" loading="lazy" referrerpolicy="no-referrer" data-fallback="fa-file-lines">
+                        </div>
+                        <div class="tool-title-area">
+                            <h3 class="tool-title">Google Docs</h3>
+                            <span class="badge badge-free"><i class="fas fa-gift"></i> مجاني</span>
+                        </div>
+                    </div>
+                    <p class="tool-description">محرر نصوص سحابي مجاني بحفظ تلقائي وسجل نُسخ وتعليقات مشتركة؛ مفيد لكتابة المسوّدة الأولى مع المشرف أو زملاء الفريق. يدعم إضافات Zotero وMendeley.</p>
+                    <div class="tool-actions">
+                        <a href="https://docs.google.com/document/" target="_blank" rel="noopener noreferrer" class="btn-tool btn-visit"><i class="fas fa-external-link-alt"></i> الموقع الرسمي</a>
+                        <button type="button" class="btn-tool btn-alternatives" title="البدائل: Microsoft Word، LibreOffice Writer" aria-expanded="false"><i class="fas fa-exchange-alt"></i> البدائل</button>
+                    </div>
+                    <div class="alt-list dropdown-content-list" style="display: none;">
+<a href="https://www.microsoft.com/microsoft-365/word" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> Microsoft Word <small class="alt-note">— الأكثر قبولاً عند تسليم الرسائل</small></a><a href="https://www.libreoffice.org/discover/writer/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> LibreOffice Writer <small class="alt-note">— بديل مكتبي مجاني</small></a>
+                    </div>
+                    <div class="youtube-dropdown-wrapper">
+                        <button type="button" class="dropdown-trigger-btn">
+                            <span><i class="fab fa-youtube text-danger"></i> شروحات يوتيوب بالعربي</span>
+                            <i class="fas fa-chevron-down chevron-icon"></i>
+                        </button>
+                        <div class="dropdown-content-list" style="display: none;">
+<a href="https://www.youtube.com/results?search_query=%D8%B4%D8%B1%D8%AD%20%D9%85%D8%B3%D8%AA%D9%86%D8%AF%D8%A7%D8%AA%20%D8%AC%D9%88%D8%AC%D9%84%20Google%20Docs%20%D8%A7%D9%84%D9%83%D8%AA%D8%A7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A%D8%A9" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> شرح Google Docs للكتابة الأكاديمية</a><a href="https://www.youtube.com/results?search_query=Google%20Docs%20%D8%A5%D8%B6%D8%A7%D9%81%D8%A9%20%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%20%D8%B2%D9%88%D8%AA%D9%8A%D8%B1%D9%88%20%D8%AA%D9%88%D8%AB%D9%8A%D9%82" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> إضافة المراجع في Google Docs</a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <article class="tool-card" data-category="writing" data-keywords="ليبر اوفيس">
+                <div class="tool-card-main">
+                    <div class="tool-header">
+                        <div class="tool-icon-wrapper">
+                            <img src="https://www.google.com/s2/favicons?domain=libreoffice.org&amp;sz=128" alt="شعار LibreOffice Writer" loading="lazy" referrerpolicy="no-referrer" data-fallback="fa-pen-nib">
+                        </div>
+                        <div class="tool-title-area">
+                            <h3 class="tool-title">LibreOffice Writer</h3>
+                            <span class="badge badge-free"><i class="fas fa-gift"></i> مجاني</span>
+                        </div>
+                    </div>
+                    <p class="tool-description">معالج نصوص مجاني ومفتوح المصدر يقرأ ويحفظ بصيغة docx ويدعم الكتابة من اليمين لليسار؛ خيار عملي إن لم تتوفر رخصة Word.</p>
+                    <div class="tool-actions">
+                        <a href="https://www.libreoffice.org/discover/writer/" target="_blank" rel="noopener noreferrer" class="btn-tool btn-visit"><i class="fas fa-external-link-alt"></i> الموقع الرسمي</a>
+                        <button type="button" class="btn-tool btn-alternatives" title="البدائل: Google Docs، Microsoft Word" aria-expanded="false"><i class="fas fa-exchange-alt"></i> البدائل</button>
+                    </div>
+                    <div class="alt-list dropdown-content-list" style="display: none;">
+<a href="https://docs.google.com/document/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> Google Docs <small class="alt-note">— سحابي ومجاني</small></a><a href="https://www.microsoft.com/microsoft-365/word" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> Microsoft Word <small class="alt-note">— للمقارنة والتوافق التام</small></a>
+                    </div>
+                    <div class="youtube-dropdown-wrapper">
+                        <button type="button" class="dropdown-trigger-btn">
+                            <span><i class="fab fa-youtube text-danger"></i> شروحات يوتيوب بالعربي</span>
+                            <i class="fas fa-chevron-down chevron-icon"></i>
+                        </button>
+                        <div class="dropdown-content-list" style="display: none;">
+<a href="https://www.youtube.com/results?search_query=%D8%B4%D8%B1%D8%AD%20%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%20%D9%84%D9%8A%D8%A8%D8%B1%20%D8%A7%D9%88%D9%81%D9%8A%D8%B3%20%D8%B1%D8%A7%D9%8A%D8%AA%D8%B1%20LibreOffice%20Writer" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> شرح LibreOffice Writer</a><a href="https://www.youtube.com/results?search_query=%D8%AA%D8%AD%D9%85%D9%8A%D9%84%20%D9%88%D8%AA%D8%AB%D8%A8%D9%8A%D8%AA%20%D9%84%D9%8A%D8%A8%D8%B1%20%D8%A3%D9%88%D9%81%D9%8A%D8%B3%20LibreOffice%20%D8%A8%D8%AF%D9%84%20%D9%85%D8%A7%D9%8A%D9%83%D8%B1%D9%88%D8%B3%D9%88%D9%81%D8%AA%20%D8%A3%D9%88%D9%81%D9%8A%D8%B3" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> تنزيل وتثبيت LibreOffice بالعربية</a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <article class="tool-card" data-category="writing" data-keywords="اوفرليف لاتك">
+                <div class="tool-card-main">
+                    <div class="tool-header">
+                        <div class="tool-icon-wrapper">
+                            <img src="https://www.google.com/s2/favicons?domain=overleaf.com&amp;sz=128" alt="شعار Overleaf (LaTeX)" loading="lazy" referrerpolicy="no-referrer" data-fallback="fa-superscript">
+                        </div>
+                        <div class="tool-title-area">
+                            <h3 class="tool-title">Overleaf (LaTeX)</h3>
+                            <span class="badge badge-free"><i class="fas fa-gift"></i> مجاني جزئياً (خطة مدفوعة اختيارية)</span>
+                        </div>
+                    </div>
+                    <p class="tool-description">محرر LaTeX على الإنترنت دون تثبيت، مناسب للمعادلات والجداول المعقدة وقوالب المجلات الجاهزة. له خطة مجانية أساسية؛ ويحتاج تعلماً مبدئياً.</p>
+                    <div class="tool-actions">
+                        <a href="https://www.overleaf.com/" target="_blank" rel="noopener noreferrer" class="btn-tool btn-visit"><i class="fas fa-external-link-alt"></i> الموقع الرسمي</a>
+                        <button type="button" class="btn-tool btn-alternatives" title="البدائل: TeXstudio، Microsoft Word" aria-expanded="false"><i class="fas fa-exchange-alt"></i> البدائل</button>
+                    </div>
+                    <div class="alt-list dropdown-content-list" style="display: none;">
+<a href="https://texstudio.org/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> TeXstudio <small class="alt-note">— محرر LaTeX مجاني للعمل دون إنترنت</small></a><a href="https://www.microsoft.com/microsoft-365/word" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> Microsoft Word <small class="alt-note">— الأسهل للمبتدئين</small></a>
+                    </div>
+                    <div class="youtube-dropdown-wrapper">
+                        <button type="button" class="dropdown-trigger-btn">
+                            <span><i class="fab fa-youtube text-danger"></i> شروحات يوتيوب بالعربي</span>
+                            <i class="fas fa-chevron-down chevron-icon"></i>
+                        </button>
+                        <div class="dropdown-content-list" style="display: none;">
+<a href="https://www.youtube.com/results?search_query=%D8%B4%D8%B1%D8%AD%20%D9%85%D9%88%D9%82%D8%B9%20Overleaf%20%D9%88LaTeX%20%D9%84%D9%84%D9%85%D8%A8%D8%AA%D8%AF%D8%A6%D9%8A%D9%86" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> شرح Overleaf من الصفر</a><a href="https://www.youtube.com/results?search_query=%D9%83%D8%AA%D8%A7%D8%A8%D8%A9%20%D8%A8%D8%AD%D8%AB%20%D8%B9%D9%84%D9%85%D9%8A%20%D8%A8%D9%84%D8%A7%D8%AA%D9%83%20LaTeX%20%D8%A3%D9%88%D9%81%D8%B1%D9%84%D9%8A%D9%81%20%D9%82%D8%A7%D9%84%D8%A8%20%D9%85%D8%AC%D9%84%D8%A9" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> كتابة بحث علمي بـ LaTeX</a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <article class="tool-card" data-category="stats" data-keywords="اس بي اس اس سبس احصاء تحليل">
+                <div class="tool-card-main">
+                    <div class="tool-header">
+                        <div class="tool-icon-wrapper">
+                            <img src="https://www.google.com/s2/favicons?domain=ibm.com&amp;sz=128" alt="شعار IBM SPSS Statistics" loading="lazy" referrerpolicy="no-referrer" data-fallback="fa-chart-column">
+                        </div>
+                        <div class="tool-title-area">
+                            <h3 class="tool-title">IBM SPSS Statistics</h3>
+                            <span class="badge badge-paid"><i class="fas fa-credit-card"></i> مدفوع / اشتراك جامعي</span>
+                        </div>
+                    </div>
+                    <p class="tool-description">من أكثر البرامج استخداماً في الأبحاث الطبية والصحية: اختبارات t وكاي-سكوير وANOVA والارتباط والانحدار بواجهة قوائم دون برمجة. تتوفر نسخة تجريبية.</p>
+                    <div class="tool-actions">
+                        <a href="https://www.ibm.com/products/spss-statistics" target="_blank" rel="noopener noreferrer" class="btn-tool btn-visit"><i class="fas fa-external-link-alt"></i> الموقع الرسمي</a>
+                        <button type="button" class="btn-tool btn-alternatives" title="البدائل: jamovi، PSPP" aria-expanded="false"><i class="fas fa-exchange-alt"></i> البدائل</button>
+                    </div>
+                    <div class="alt-list dropdown-content-list" style="display: none;">
+<a href="https://www.jamovi.org/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> jamovi <small class="alt-note">— واجهة شبيهة بـ SPSS ومجانية</small></a><a href="https://www.gnu.org/software/pspp/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> PSPP <small class="alt-note">— نسخة مفتوحة تحاكي SPSS</small></a>
+                    </div>
+                    <div class="youtube-dropdown-wrapper">
+                        <button type="button" class="dropdown-trigger-btn">
+                            <span><i class="fab fa-youtube text-danger"></i> شروحات يوتيوب بالعربي</span>
+                            <i class="fas fa-chevron-down chevron-icon"></i>
+                        </button>
+                        <div class="dropdown-content-list" style="display: none;">
+<a href="https://www.youtube.com/results?search_query=%D8%B4%D8%B1%D8%AD%20%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%20SPSS%20%D9%84%D9%84%D8%AA%D8%AD%D9%84%D9%8A%D9%84%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D9%85%D8%A8%D8%AA%D8%AF%D8%A6%D9%8A%D9%86" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> شرح SPSS من الصفر للأبحاث الطبية</a><a href="https://www.youtube.com/results?search_query=%D8%A7%D9%84%D8%AA%D8%AD%D9%84%D9%8A%D9%84%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A%20SPSS%20%D8%A7%D8%AE%D8%AA%D8%A8%D8%A7%D8%B1%20t%20%D9%83%D8%A7%D9%8A%20%D8%B3%D9%83%D9%88%D9%8A%D8%B1%20%D8%AA%D9%81%D8%B3%D9%8A%D8%B1%20%D8%A7%D9%84%D9%86%D8%AA%D8%A7%D8%A6%D8%AC" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> تحليل الاستبيان واختبار الفروض في SPSS</a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <article class="tool-card" data-category="stats" data-keywords="جاموفي احصاء">
+                <div class="tool-card-main">
+                    <div class="tool-header">
+                        <div class="tool-icon-wrapper">
+                            <img src="https://www.google.com/s2/favicons?domain=jamovi.org&amp;sz=128" alt="شعار jamovi" loading="lazy" referrerpolicy="no-referrer" data-fallback="fa-calculator">
+                        </div>
+                        <div class="tool-title-area">
+                            <h3 class="tool-title">jamovi</h3>
+                            <span class="badge badge-free"><i class="fas fa-gift"></i> مجاني</span>
+                        </div>
+                    </div>
+                    <p class="tool-description">برنامج إحصائي مجاني بواجهة سهلة تعرض النتائج فور تغيير الإعدادات، ويقوم على لغة R. بديل ممتاز لـ SPSS للطلاب.</p>
+                    <div class="tool-actions">
+                        <a href="https://www.jamovi.org/" target="_blank" rel="noopener noreferrer" class="btn-tool btn-visit"><i class="fas fa-external-link-alt"></i> الموقع الرسمي</a>
+                        <button type="button" class="btn-tool btn-alternatives" title="البدائل: JASP، IBM SPSS Statistics" aria-expanded="false"><i class="fas fa-exchange-alt"></i> البدائل</button>
+                    </div>
+                    <div class="alt-list dropdown-content-list" style="display: none;">
+<a href="https://jasp-stats.org/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> JASP <small class="alt-note">— مجاني بواجهة بسيطة ويدعم التحليل البيزي</small></a><a href="https://www.ibm.com/products/spss-statistics" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> IBM SPSS Statistics <small class="alt-note">— للمقارنة مع الأدلة الجامعية</small></a>
+                    </div>
+                    <div class="youtube-dropdown-wrapper">
+                        <button type="button" class="dropdown-trigger-btn">
+                            <span><i class="fab fa-youtube text-danger"></i> شروحات يوتيوب بالعربي</span>
+                            <i class="fas fa-chevron-down chevron-icon"></i>
+                        </button>
+                        <div class="dropdown-content-list" style="display: none;">
+<a href="https://www.youtube.com/results?search_query=%D8%B4%D8%B1%D8%AD%20%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%20%D8%AC%D8%A7%D9%85%D9%88%D9%81%D9%8A%20jamovi%20%D9%84%D9%84%D8%AA%D8%AD%D9%84%D9%8A%D9%84%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> شرح jamovi للتحليل الإحصائي</a><a href="https://www.youtube.com/results?search_query=jamovi%20%D8%A8%D8%AF%D9%8A%D9%84%20SPSS%20%D8%A7%D9%84%D9%85%D8%AC%D8%A7%D9%86%D9%8A%20%D8%AA%D8%AD%D9%84%D9%8A%D9%84%20%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> بديل SPSS المجاني jamovi</a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <article class="tool-card" data-category="stats" data-keywords="جاسب احصاء">
+                <div class="tool-card-main">
+                    <div class="tool-header">
+                        <div class="tool-icon-wrapper">
+                            <img src="https://www.google.com/s2/favicons?domain=jasp-stats.org&amp;sz=128" alt="شعار JASP" loading="lazy" referrerpolicy="no-referrer" data-fallback="fa-square-poll-vertical">
+                        </div>
+                        <div class="tool-title-area">
+                            <h3 class="tool-title">JASP</h3>
+                            <span class="badge badge-free"><i class="fas fa-gift"></i> مجاني</span>
+                        </div>
+                    </div>
+                    <p class="tool-description">برنامج مجاني مفتوح المصدر من جامعة أمستردام يعرض جداول بتنسيق APA ويشمل وحدة للتحليل التلوي (Meta-analysis).</p>
+                    <div class="tool-actions">
+                        <a href="https://jasp-stats.org/" target="_blank" rel="noopener noreferrer" class="btn-tool btn-visit"><i class="fas fa-external-link-alt"></i> الموقع الرسمي</a>
+                        <button type="button" class="btn-tool btn-alternatives" title="البدائل: jamovi، R / RStudio" aria-expanded="false"><i class="fas fa-exchange-alt"></i> البدائل</button>
+                    </div>
+                    <div class="alt-list dropdown-content-list" style="display: none;">
+<a href="https://www.jamovi.org/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> jamovi <small class="alt-note">— واجهة مشابهة ومجانية</small></a><a href="https://posit.co/download/rstudio-desktop/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> R / RStudio <small class="alt-note">— الأقوى لمن يريد البرمجة</small></a>
+                    </div>
+                    <div class="youtube-dropdown-wrapper">
+                        <button type="button" class="dropdown-trigger-btn">
+                            <span><i class="fab fa-youtube text-danger"></i> شروحات يوتيوب بالعربي</span>
+                            <i class="fas fa-chevron-down chevron-icon"></i>
+                        </button>
+                        <div class="dropdown-content-list" style="display: none;">
+<a href="https://www.youtube.com/results?search_query=%D8%B4%D8%B1%D8%AD%20%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%20JASP%20%D9%84%D9%84%D8%AA%D8%AD%D9%84%D9%8A%D9%84%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> شرح JASP للمبتدئين</a><a href="https://www.youtube.com/results?search_query=%D8%A7%D9%84%D8%AA%D8%AD%D9%84%D9%8A%D9%84%20%D8%A7%D9%84%D8%AA%D9%84%D9%88%D9%8A%20Meta%20analysis%20%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%20JASP%20%D8%B4%D8%B1%D8%AD" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> التحليل التلوي في JASP</a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <article class="tool-card" data-category="stats" data-keywords="لغة ار ار ستوديو احصاء">
+                <div class="tool-card-main">
+                    <div class="tool-header">
+                        <div class="tool-icon-wrapper">
+                            <img src="https://www.google.com/s2/favicons?domain=posit.co&amp;sz=128" alt="شعار R / RStudio" loading="lazy" referrerpolicy="no-referrer" data-fallback="fa-code">
+                        </div>
+                        <div class="tool-title-area">
+                            <h3 class="tool-title">R / RStudio</h3>
+                            <span class="badge badge-free"><i class="fas fa-gift"></i> مجاني</span>
+                        </div>
+                    </div>
+                    <p class="tool-description">لغة R وبيئة RStudio: مجانيتان وتتيحان إحصاءً متقدماً ورسوماً بيانية عالية الجودة ومكتبات للتحليل التلوي. تحتاج وقتاً للتعلم لكنها الأكثر مرونة.</p>
+                    <div class="tool-actions">
+                        <a href="https://posit.co/download/rstudio-desktop/" target="_blank" rel="noopener noreferrer" class="btn-tool btn-visit"><i class="fas fa-external-link-alt"></i> الموقع الرسمي</a>
+                        <button type="button" class="btn-tool btn-alternatives" title="البدائل: jamovi، Python (Anaconda)" aria-expanded="false"><i class="fas fa-exchange-alt"></i> البدائل</button>
+                    </div>
+                    <div class="alt-list dropdown-content-list" style="display: none;">
+<a href="https://www.jamovi.org/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> jamovi <small class="alt-note">— طبقة رسومية فوق R بلا برمجة</small></a><a href="https://www.anaconda.com/download" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> Python (Anaconda) <small class="alt-note">— لغة بديلة للتحليل وعلم البيانات</small></a>
+                    </div>
+                    <div class="youtube-dropdown-wrapper">
+                        <button type="button" class="dropdown-trigger-btn">
+                            <span><i class="fab fa-youtube text-danger"></i> شروحات يوتيوب بالعربي</span>
+                            <i class="fas fa-chevron-down chevron-icon"></i>
+                        </button>
+                        <div class="dropdown-content-list" style="display: none;">
+<a href="https://www.youtube.com/results?search_query=%D8%B4%D8%B1%D8%AD%20%D9%84%D8%BA%D8%A9%20R%20%D9%88%20RStudio%20%D9%84%D9%84%D9%85%D8%A8%D8%AA%D8%AF%D8%A6%D9%8A%D9%86%20%D8%A7%D9%84%D8%AA%D8%AD%D9%84%D9%8A%D9%84%20%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> أساسيات لغة R للتحليل الإحصائي</a><a href="https://www.youtube.com/results?search_query=ggplot2%20%D8%B1%D8%B3%D9%85%20%D8%A8%D9%8A%D8%A7%D9%86%D9%8A%20%D9%84%D8%BA%D8%A9%20R%20%D8%B4%D8%B1%D8%AD" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> الرسوم البيانية في R بحزمة ggplot2</a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <article class="tool-card" data-category="stats" data-keywords="اكسل إكسل جداول">
+                <div class="tool-card-main">
+                    <div class="tool-header">
+                        <div class="tool-icon-wrapper">
+                            <img src="https://www.google.com/s2/favicons?domain=microsoft.com&amp;sz=128" alt="شعار Microsoft Excel" loading="lazy" referrerpolicy="no-referrer" data-fallback="fa-file-excel">
+                        </div>
+                        <div class="tool-title-area">
+                            <h3 class="tool-title">Microsoft Excel</h3>
+                            <span class="badge badge-paid"><i class="fas fa-credit-card"></i> مدفوع / اشتراك جامعي</span>
+                        </div>
+                    </div>
+                    <p class="tool-description">لإدخال البيانات وتنظيفها وترميزها قبل نقلها إلى برنامج إحصائي، مع المتوسطات والجداول المحورية والرسوم الأساسية.</p>
+                    <div class="tool-actions">
+                        <a href="https://www.microsoft.com/microsoft-365/excel" target="_blank" rel="noopener noreferrer" class="btn-tool btn-visit"><i class="fas fa-external-link-alt"></i> الموقع الرسمي</a>
+                        <button type="button" class="btn-tool btn-alternatives" title="البدائل: Google Sheets، LibreOffice Calc" aria-expanded="false"><i class="fas fa-exchange-alt"></i> البدائل</button>
+                    </div>
+                    <div class="alt-list dropdown-content-list" style="display: none;">
+<a href="https://docs.google.com/spreadsheets/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> Google Sheets <small class="alt-note">— مجاني وتعاوني</small></a><a href="https://www.libreoffice.org/discover/calc/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> LibreOffice Calc <small class="alt-note">— مجاني ومفتوح المصدر</small></a>
+                    </div>
+                    <div class="youtube-dropdown-wrapper">
+                        <button type="button" class="dropdown-trigger-btn">
+                            <span><i class="fab fa-youtube text-danger"></i> شروحات يوتيوب بالعربي</span>
+                            <i class="fas fa-chevron-down chevron-icon"></i>
+                        </button>
+                        <div class="dropdown-content-list" style="display: none;">
+<a href="https://www.youtube.com/results?search_query=%D8%A7%D8%AF%D8%AE%D8%A7%D9%84%20%D9%88%D8%AA%D8%B1%D9%85%D9%8A%D8%B2%20%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA%20%D8%A7%D9%84%D8%A8%D8%AD%D8%AB%20%D9%81%D9%8A%20%D8%A7%D9%83%D8%B3%D9%84%20%D9%82%D8%A8%D9%84%20SPSS" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> تنظيم بيانات البحث وترميزها في Excel</a><a href="https://www.youtube.com/results?search_query=%D8%A7%D9%84%D8%AC%D8%AF%D8%A7%D9%88%D9%84%20%D8%A7%D9%84%D9%85%D8%AD%D9%88%D8%B1%D9%8A%D8%A9%20Pivot%20Table%20%D8%A7%D9%83%D8%B3%D9%84%20%D8%B4%D8%B1%D8%AD%20%D9%84%D9%84%D9%85%D8%A8%D8%AA%D8%AF%D8%A6%D9%8A%D9%86" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> الجداول المحورية والرسوم في Excel</a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <article class="tool-card" data-category="stats" data-keywords="جي باور حجم العينة قوة الاختبار">
+                <div class="tool-card-main">
+                    <div class="tool-header">
+                        <div class="tool-icon-wrapper">
+                            <img src="https://www.google.com/s2/favicons?domain=psychologie.hhu.de&amp;sz=128" alt="شعار G*Power" loading="lazy" referrerpolicy="no-referrer" data-fallback="fa-bolt">
+                        </div>
+                        <div class="tool-title-area">
+                            <h3 class="tool-title">G*Power</h3>
+                            <span class="badge badge-free"><i class="fas fa-gift"></i> مجاني</span>
+                        </div>
+                    </div>
+                    <p class="tool-description">برنامج مجاني من جامعة دوسلدورف لحساب حجم العينة وقوة الاختبار (Power) لاختبارات t وANOVA وكاي-سكوير والانحدار، وهو مطلوب غالباً في خطة البحث.</p>
+                    <div class="tool-actions">
+                        <a href="https://www.psychologie.hhu.de/arbeitsgruppen/allgemeine-psychologie-und-arbeitspsychologie/gpower" target="_blank" rel="noopener noreferrer" class="btn-tool btn-visit"><i class="fas fa-external-link-alt"></i> الموقع الرسمي</a>
+                        <button type="button" class="btn-tool btn-alternatives" title="البدائل: ClinCalc Sample Size، OpenEpi" aria-expanded="false"><i class="fas fa-exchange-alt"></i> البدائل</button>
+                    </div>
+                    <div class="alt-list dropdown-content-list" style="display: none;">
+<a href="https://clincalc.com/stats/samplesize.aspx" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> ClinCalc Sample Size <small class="alt-note">— حاسبة حجم عينة على الويب</small></a><a href="https://www.openepi.com/SampleSize/SSMean.htm" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> OpenEpi <small class="alt-note">— حاسبات عيّنات للدراسات الوبائية</small></a>
+                    </div>
+                    <div class="youtube-dropdown-wrapper">
+                        <button type="button" class="dropdown-trigger-btn">
+                            <span><i class="fab fa-youtube text-danger"></i> شروحات يوتيوب بالعربي</span>
+                            <i class="fas fa-chevron-down chevron-icon"></i>
+                        </button>
+                        <div class="dropdown-content-list" style="display: none;">
+<a href="https://www.youtube.com/results?search_query=%D8%B4%D8%B1%D8%AD%20%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%20G%2APower%20%D8%AD%D8%B3%D8%A7%D8%A8%20%D8%AD%D8%AC%D9%85%20%D8%A7%D9%84%D8%B9%D9%8A%D9%86%D8%A9" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> حساب حجم العينة بـ G*Power</a><a href="https://www.youtube.com/results?search_query=%D8%AD%D8%B3%D8%A7%D8%A8%20%D8%AD%D8%AC%D9%85%20%D8%A7%D9%84%D8%B9%D9%8A%D9%86%D8%A9%20%D9%84%D9%84%D8%A8%D8%AD%D8%AB%20%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%20power%20analysis%20%D8%B4%D8%B1%D8%AD" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> حجم العينة وقوة الاختبار Power</a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <article class="tool-card" data-category="stats" data-keywords="اوبن ايبي وبائيات حساسية نوعية">
+                <div class="tool-card-main">
+                    <div class="tool-header">
+                        <div class="tool-icon-wrapper">
+                            <img src="https://www.google.com/s2/favicons?domain=openepi.com&amp;sz=128" alt="شعار OpenEpi" loading="lazy" referrerpolicy="no-referrer" data-fallback="fa-virus">
+                        </div>
+                        <div class="tool-title-area">
+                            <h3 class="tool-title">OpenEpi</h3>
+                            <span class="badge badge-free"><i class="fas fa-gift"></i> مجاني</span>
+                        </div>
+                    </div>
+                    <p class="tool-description">حاسبات وبائية مجانية على الويب: الخطر النسبي ونسبة الأرجحية، الحساسية والنوعية، وجداول 2×2 وحجم العينة.</p>
+                    <div class="tool-actions">
+                        <a href="https://www.openepi.com/" target="_blank" rel="noopener noreferrer" class="btn-tool btn-visit"><i class="fas fa-external-link-alt"></i> الموقع الرسمي</a>
+                        <button type="button" class="btn-tool btn-alternatives" title="البدائل: Epi Info (CDC)، MedCalc" aria-expanded="false"><i class="fas fa-exchange-alt"></i> البدائل</button>
+                    </div>
+                    <div class="alt-list dropdown-content-list" style="display: none;">
+<a href="https://www.cdc.gov/epiinfo/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> Epi Info (CDC) <small class="alt-note">— برنامج مجاني من مراكز CDC للوبائيات</small></a><a href="https://www.medcalc.org/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> MedCalc <small class="alt-note">— برنامج مدفوع للإحصاء الطبي ومنحنيات ROC</small></a>
+                    </div>
+                    <div class="youtube-dropdown-wrapper">
+                        <button type="button" class="dropdown-trigger-btn">
+                            <span><i class="fab fa-youtube text-danger"></i> شروحات يوتيوب بالعربي</span>
+                            <i class="fas fa-chevron-down chevron-icon"></i>
+                        </button>
+                        <div class="dropdown-content-list" style="display: none;">
+<a href="https://www.youtube.com/results?search_query=%D8%B4%D8%B1%D8%AD%20%D9%85%D9%88%D9%82%D8%B9%20OpenEpi%20%D8%A7%D9%84%D8%A7%D8%AD%D8%B5%D8%A7%D8%A1%20%D8%A7%D9%84%D9%88%D8%A8%D8%A7%D8%A6%D9%8A" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> شرح OpenEpi للجداول 2×2</a><a href="https://www.youtube.com/results?search_query=%D8%A7%D9%84%D8%AD%D8%B3%D8%A7%D8%B3%D9%8A%D8%A9%20%D9%88%D8%A7%D9%84%D9%86%D9%88%D8%B9%D9%8A%D8%A9%20%D8%A7%D9%84%D9%82%D9%8A%D9%85%D8%A9%20%D8%A7%D9%84%D8%AA%D9%86%D8%A8%D8%A4%D9%8A%D8%A9%20%D8%B4%D8%B1%D8%AD%20%D8%A7%D9%84%D8%A7%D8%AD%D8%B5%D8%A7%D8%A1%20%D8%A7%D9%84%D8%B7%D8%A8%D9%8A" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> الحساسية والنوعية والقيمة التنبؤية</a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <article class="tool-card" data-category="stats" data-keywords="ريف مان تحليل تلوي">
+                <div class="tool-card-main">
+                    <div class="tool-header">
+                        <div class="tool-icon-wrapper">
+                            <img src="https://www.google.com/s2/favicons?domain=cochrane.org&amp;sz=128" alt="شعار RevMan (Cochrane)" loading="lazy" referrerpolicy="no-referrer" data-fallback="fa-diagram-project">
+                        </div>
+                        <div class="tool-title-area">
+                            <h3 class="tool-title">RevMan (Cochrane)</h3>
+                            <span class="badge badge-free"><i class="fas fa-gift"></i> مجاني للاستخدام الأكاديمي</span>
+                        </div>
+                    </div>
+                    <p class="tool-description">برنامج Cochrane الرسمي لكتابة المراجعات المنهجية وإجراء التحليل التلوي ورسم مخططات Forest وFunnel. راجع شروط الترخيص قبل الاستخدام.</p>
+                    <div class="tool-actions">
+                        <a href="https://revman.cochrane.org/" target="_blank" rel="noopener noreferrer" class="btn-tool btn-visit"><i class="fas fa-external-link-alt"></i> الموقع الرسمي</a>
+                        <button type="button" class="btn-tool btn-alternatives" title="البدائل: JASP (Meta-Analysis)، حزمة meta في R" aria-expanded="false"><i class="fas fa-exchange-alt"></i> البدائل</button>
+                    </div>
+                    <div class="alt-list dropdown-content-list" style="display: none;">
+<a href="https://jasp-stats.org/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> JASP (Meta-Analysis) <small class="alt-note">— وحدة تحليل تلوي بواجهة سهلة</small></a><a href="https://cran.r-project.org/package=meta" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> حزمة meta في R <small class="alt-note">— للتحليل التلوي المتقدم</small></a>
+                    </div>
+                    <div class="youtube-dropdown-wrapper">
+                        <button type="button" class="dropdown-trigger-btn">
+                            <span><i class="fab fa-youtube text-danger"></i> شروحات يوتيوب بالعربي</span>
+                            <i class="fas fa-chevron-down chevron-icon"></i>
+                        </button>
+                        <div class="dropdown-content-list" style="display: none;">
+<a href="https://www.youtube.com/results?search_query=%D8%B4%D8%B1%D8%AD%20%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%20RevMan%20%D8%A7%D9%84%D8%AA%D8%AD%D9%84%D9%8A%D9%84%20%D8%A7%D9%84%D8%AA%D9%84%D9%88%D9%8A%20Cochrane" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> شرح RevMan للتحليل التلوي</a><a href="https://www.youtube.com/results?search_query=%D8%B1%D8%B3%D9%85%20Forest%20Plot%20%D8%A7%D9%84%D8%AA%D8%AD%D9%84%D9%8A%D9%84%20%D8%A7%D9%84%D8%AA%D9%84%D9%88%D9%8A%20%D8%B4%D8%B1%D8%AD" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> رسم مخطط Forest Plot</a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <article class="tool-card" data-category="ai" data-keywords="اوبن ايفيدنس سريري">
+                <div class="tool-card-main">
+                    <div class="tool-header">
+                        <div class="tool-icon-wrapper">
+                            <img src="https://www.google.com/s2/favicons?domain=openevidence.com&amp;sz=128" alt="شعار OpenEvidence" loading="lazy" referrerpolicy="no-referrer" data-fallback="fa-user-doctor">
+                        </div>
+                        <div class="tool-title-area">
+                            <h3 class="tool-title">OpenEvidence</h3>
+                            <span class="badge badge-free"><i class="fas fa-gift"></i> مجاني جزئياً / يتطلب تسجيلاً</span>
+                        </div>
+                    </div>
+                    <p class="tool-description">مساعد بحث سريري يجيب عن الأسئلة الطبية استناداً إلى دراسات محكّمة مع عرض المراجع. قد يقتصر الوصول الكامل على العاملين الصحيين المسجّلين. تحقق دائماً من المصدر الأصلي.</p>
+                    <div class="tool-actions">
+                        <a href="https://www.openevidence.com/" target="_blank" rel="noopener noreferrer" class="btn-tool btn-visit"><i class="fas fa-external-link-alt"></i> الموقع الرسمي</a>
+                        <button type="button" class="btn-tool btn-alternatives" title="البدائل: PubMed Clinical Queries، Elicit" aria-expanded="false"><i class="fas fa-exchange-alt"></i> البدائل</button>
+                    </div>
+                    <div class="alt-list dropdown-content-list" style="display: none;">
+<a href="https://pubmed.ncbi.nlm.nih.gov/clinical/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> PubMed Clinical Queries <small class="alt-note">— فلاتر للدراسات السريرية في PubMed</small></a><a href="https://elicit.com/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> Elicit <small class="alt-note">— استخراج بيانات من الأوراق البحثية</small></a>
+                    </div>
+                    <div class="youtube-dropdown-wrapper">
+                        <button type="button" class="dropdown-trigger-btn">
+                            <span><i class="fab fa-youtube text-danger"></i> شروحات يوتيوب بالعربي</span>
+                            <i class="fas fa-chevron-down chevron-icon"></i>
+                        </button>
+                        <div class="dropdown-content-list" style="display: none;">
+<a href="https://www.youtube.com/results?search_query=%D8%A7%D9%84%D8%B7%D8%A8%20%D8%A7%D9%84%D9%85%D8%A8%D9%86%D9%8A%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D8%AF%D9%84%D9%8A%D9%84%20Evidence%20Based%20Medicine%20%D8%B4%D8%B1%D8%AD%20%D8%A8%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> البحث السريري المبني على الدليل</a><a href="https://www.youtube.com/results?search_query=%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1%20%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A%20%D9%84%D9%84%D8%A8%D8%A7%D8%AD%D8%AB%D9%8A%D9%86%20%D9%81%D9%8A%20%D8%A7%D9%84%D9%85%D8%AC%D8%A7%D9%84%20%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%20%D8%A3%D8%AF%D9%88%D8%A7%D8%AA%20%D8%A7%D9%84%D8%A8%D8%AD%D8%AB" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> الذكاء الاصطناعي في البحث الطبي</a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <article class="tool-card" data-category="ai" data-keywords="كونسنسوس ذكاء اصطناعي">
+                <div class="tool-card-main">
+                    <div class="tool-header">
+                        <div class="tool-icon-wrapper">
+                            <img src="https://www.google.com/s2/favicons?domain=consensus.app&amp;sz=128" alt="شعار Consensus" loading="lazy" referrerpolicy="no-referrer" data-fallback="fa-comments">
+                        </div>
+                        <div class="tool-title-area">
+                            <h3 class="tool-title">Consensus</h3>
+                            <span class="badge badge-free"><i class="fas fa-gift"></i> مجاني جزئياً (خطة مدفوعة اختيارية)</span>
+                        </div>
+                    </div>
+                    <p class="tool-description">محرك بحث أكاديمي بالذكاء الاصطناعي يجيب عن سؤال بحثي بخلاصة من أوراق محكّمة. له خطة مجانية محدودة. لا تعتمد على الخلاصة دون قراءة الورقة.</p>
+                    <div class="tool-actions">
+                        <a href="https://consensus.app/" target="_blank" rel="noopener noreferrer" class="btn-tool btn-visit"><i class="fas fa-external-link-alt"></i> الموقع الرسمي</a>
+                        <button type="button" class="btn-tool btn-alternatives" title="البدائل: Elicit، Semantic Scholar" aria-expanded="false"><i class="fas fa-exchange-alt"></i> البدائل</button>
+                    </div>
+                    <div class="alt-list dropdown-content-list" style="display: none;">
+<a href="https://elicit.com/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> Elicit <small class="alt-note">— لتلخيص ومقارنة الدراسات</small></a><a href="https://www.semanticscholar.org/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> Semantic Scholar <small class="alt-note">— بحث أكاديمي مجاني</small></a>
+                    </div>
+                    <div class="youtube-dropdown-wrapper">
+                        <button type="button" class="dropdown-trigger-btn">
+                            <span><i class="fab fa-youtube text-danger"></i> شروحات يوتيوب بالعربي</span>
+                            <i class="fas fa-chevron-down chevron-icon"></i>
+                        </button>
+                        <div class="dropdown-content-list" style="display: none;">
+<a href="https://www.youtube.com/results?search_query=%D8%B4%D8%B1%D8%AD%20%D9%85%D9%88%D9%82%D8%B9%20Consensus%20%D9%84%D9%84%D8%A8%D8%AD%D8%AB%20%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%20%D8%A8%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1%20%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> شرح Consensus للبحث العلمي</a><a href="https://www.youtube.com/results?search_query=%D8%A3%D8%AF%D9%88%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1%20%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A%20%D9%84%D9%84%D8%A8%D8%A7%D8%AD%D8%AB%D9%8A%D9%86%20%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9%20%D8%A7%D9%84%D8%A3%D8%AF%D8%A8%D9%8A%D8%A7%D8%AA" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> أفضل أدوات الذكاء الاصطناعي للباحثين</a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <article class="tool-card" data-category="ai" data-keywords="اليسيت ذكاء اصطناعي">
+                <div class="tool-card-main">
+                    <div class="tool-header">
+                        <div class="tool-icon-wrapper">
+                            <img src="https://www.google.com/s2/favicons?domain=elicit.com&amp;sz=128" alt="شعار Elicit" loading="lazy" referrerpolicy="no-referrer" data-fallback="fa-table-list">
+                        </div>
+                        <div class="tool-title-area">
+                            <h3 class="tool-title">Elicit</h3>
+                            <span class="badge badge-free"><i class="fas fa-gift"></i> مجاني جزئياً (خطة مدفوعة اختيارية)</span>
+                        </div>
+                    </div>
+                    <p class="tool-description">مساعد لمراجعة الأدبيات: يبحث في الأوراق ويستخرج المنهجية والعيّنة والنتائج في جدول للمقارنة. يوفّر عدداً محدوداً مجاناً.</p>
+                    <div class="tool-actions">
+                        <a href="https://elicit.com/" target="_blank" rel="noopener noreferrer" class="btn-tool btn-visit"><i class="fas fa-external-link-alt"></i> الموقع الرسمي</a>
+                        <button type="button" class="btn-tool btn-alternatives" title="البدائل: Consensus، SciSpace" aria-expanded="false"><i class="fas fa-exchange-alt"></i> البدائل</button>
+                    </div>
+                    <div class="alt-list dropdown-content-list" style="display: none;">
+<a href="https://consensus.app/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> Consensus <small class="alt-note">— إجابات سريعة من الأوراق</small></a><a href="https://scispace.com/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> SciSpace <small class="alt-note">— مساعد لقراءة الأوراق وشرحها</small></a>
+                    </div>
+                    <div class="youtube-dropdown-wrapper">
+                        <button type="button" class="dropdown-trigger-btn">
+                            <span><i class="fab fa-youtube text-danger"></i> شروحات يوتيوب بالعربي</span>
+                            <i class="fas fa-chevron-down chevron-icon"></i>
+                        </button>
+                        <div class="dropdown-content-list" style="display: none;">
+<a href="https://www.youtube.com/results?search_query=%D8%B4%D8%B1%D8%AD%20%D9%85%D9%88%D9%82%D8%B9%20Elicit%20%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9%20%D8%A7%D9%84%D8%A3%D8%AF%D8%A8%D9%8A%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1%20%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> شرح Elicit للمراجعة الأدبية</a><a href="https://www.youtube.com/results?search_query=%D9%83%D8%AA%D8%A7%D8%A8%D8%A9%20%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9%20%D8%A7%D9%84%D8%A3%D8%AF%D8%A8%D9%8A%D8%A7%D8%AA%20Literature%20Review%20%D8%AE%D8%B7%D9%88%D8%A7%D8%AA%20%D8%B4%D8%B1%D8%AD" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> كتابة مراجعة الأدبيات بخطوات</a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <article class="tool-card" data-category="ai" data-keywords="ساي سبيس ذكاء اصطناعي">
+                <div class="tool-card-main">
+                    <div class="tool-header">
+                        <div class="tool-icon-wrapper">
+                            <img src="https://www.google.com/s2/favicons?domain=scispace.com&amp;sz=128" alt="شعار SciSpace" loading="lazy" referrerpolicy="no-referrer" data-fallback="fa-wand-magic-sparkles">
+                        </div>
+                        <div class="tool-title-area">
+                            <h3 class="tool-title">SciSpace</h3>
+                            <span class="badge badge-free"><i class="fas fa-gift"></i> مجاني جزئياً (خطة مدفوعة اختيارية)</span>
+                        </div>
+                    </div>
+                    <p class="tool-description">منصة بحث ومساعد لقراءة الأوراق العلمية: تشرح المقطع الذي تحدده وتجيب عن أسئلتك حول ملف PDF. تتوفر خطة مجانية محدودة.</p>
+                    <div class="tool-actions">
+                        <a href="https://scispace.com/" target="_blank" rel="noopener noreferrer" class="btn-tool btn-visit"><i class="fas fa-external-link-alt"></i> الموقع الرسمي</a>
+                        <button type="button" class="btn-tool btn-alternatives" title="البدائل: Elicit، ResearchRabbit" aria-expanded="false"><i class="fas fa-exchange-alt"></i> البدائل</button>
+                    </div>
+                    <div class="alt-list dropdown-content-list" style="display: none;">
+<a href="https://elicit.com/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> Elicit <small class="alt-note">— لاستخراج بيانات الدراسات</small></a><a href="https://www.researchrabbit.ai/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> ResearchRabbit <small class="alt-note">— لاكتشاف الأوراق المرتبطة</small></a>
+                    </div>
+                    <div class="youtube-dropdown-wrapper">
+                        <button type="button" class="dropdown-trigger-btn">
+                            <span><i class="fab fa-youtube text-danger"></i> شروحات يوتيوب بالعربي</span>
+                            <i class="fas fa-chevron-down chevron-icon"></i>
+                        </button>
+                        <div class="dropdown-content-list" style="display: none;">
+<a href="https://www.youtube.com/results?search_query=%D8%B4%D8%B1%D8%AD%20%D9%85%D9%88%D9%82%D8%B9%20SciSpace%20%D9%82%D8%B1%D8%A7%D8%A1%D8%A9%20%D8%A7%D9%84%D8%A3%D8%A8%D8%AD%D8%A7%D8%AB%20%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> شرح SciSpace لقراءة الأوراق</a><a href="https://www.youtube.com/results?search_query=%D8%AA%D9%84%D8%AE%D9%8A%D8%B5%20%D8%A7%D9%84%D8%A3%D8%A8%D8%AD%D8%A7%D8%AB%20%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9%20%D8%A8%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1%20%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A%20%D8%B4%D8%B1%D8%AD" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> تلخيص الأبحاث بالذكاء الاصطناعي</a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <article class="tool-card" data-category="ai" data-keywords="كونكتد بيبرز خريطة">
+                <div class="tool-card-main">
+                    <div class="tool-header">
+                        <div class="tool-icon-wrapper">
+                            <img src="https://www.google.com/s2/favicons?domain=connectedpapers.com&amp;sz=128" alt="شعار Connected Papers" loading="lazy" referrerpolicy="no-referrer" data-fallback="fa-share-nodes">
+                        </div>
+                        <div class="tool-title-area">
+                            <h3 class="tool-title">Connected Papers</h3>
+                            <span class="badge badge-free"><i class="fas fa-gift"></i> مجاني جزئياً (خطة مدفوعة اختيارية)</span>
+                        </div>
+                    </div>
+                    <p class="tool-description">يرسم خريطة بصرية للأوراق المرتبطة بورقة أساسية لاكتشاف المراجع المهمة والأحدث. عدد الخرائط المجانية محدود شهرياً.</p>
+                    <div class="tool-actions">
+                        <a href="https://www.connectedpapers.com/" target="_blank" rel="noopener noreferrer" class="btn-tool btn-visit"><i class="fas fa-external-link-alt"></i> الموقع الرسمي</a>
+                        <button type="button" class="btn-tool btn-alternatives" title="البدائل: ResearchRabbit، Litmaps" aria-expanded="false"><i class="fas fa-exchange-alt"></i> البدائل</button>
+                    </div>
+                    <div class="alt-list dropdown-content-list" style="display: none;">
+<a href="https://www.researchrabbit.ai/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> ResearchRabbit <small class="alt-note">— مجاني ويتتبع مجموعاتك</small></a><a href="https://www.litmaps.com/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> Litmaps <small class="alt-note">— خرائط استشهادات وتنبيهات</small></a>
+                    </div>
+                    <div class="youtube-dropdown-wrapper">
+                        <button type="button" class="dropdown-trigger-btn">
+                            <span><i class="fab fa-youtube text-danger"></i> شروحات يوتيوب بالعربي</span>
+                            <i class="fas fa-chevron-down chevron-icon"></i>
+                        </button>
+                        <div class="dropdown-content-list" style="display: none;">
+<a href="https://www.youtube.com/results?search_query=%D8%B4%D8%B1%D8%AD%20%D9%85%D9%88%D9%82%D8%B9%20Connected%20Papers%20%D9%84%D8%A5%D9%8A%D8%AC%D8%A7%D8%AF%20%D8%A7%D9%84%D8%A3%D9%88%D8%B1%D8%A7%D9%82%20%D8%A7%D9%84%D9%85%D8%B1%D8%AA%D8%A8%D8%B7%D8%A9" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> شرح Connected Papers</a><a href="https://www.youtube.com/results?search_query=%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9%20%D8%A7%D9%84%D8%A3%D8%AF%D8%A8%D9%8A%D8%A7%D8%AA%20%D8%AE%D8%B1%D9%8A%D8%B7%D8%A9%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B4%D9%87%D8%A7%D8%AF%D8%A7%D8%AA%20Connected%20Papers" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> مراجعة الأدبيات بالخرائط البصرية</a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <article class="tool-card" data-category="ai" data-keywords="ريسيرش رابت">
+                <div class="tool-card-main">
+                    <div class="tool-header">
+                        <div class="tool-icon-wrapper">
+                            <img src="https://www.google.com/s2/favicons?domain=researchrabbit.ai&amp;sz=128" alt="شعار ResearchRabbit" loading="lazy" referrerpolicy="no-referrer" data-fallback="fa-seedling">
+                        </div>
+                        <div class="tool-title-area">
+                            <h3 class="tool-title">ResearchRabbit</h3>
+                            <span class="badge badge-free"><i class="fas fa-gift"></i> مجاني</span>
+                        </div>
+                    </div>
+                    <p class="tool-description">أداة لاكتشاف الأوراق: تبني مجموعة من أوراقك المفضلة ثم تقترح أوراقاً مرتبطة وباحثين ومخططات شبكية. التسجيل مجاني.</p>
+                    <div class="tool-actions">
+                        <a href="https://www.researchrabbit.ai/" target="_blank" rel="noopener noreferrer" class="btn-tool btn-visit"><i class="fas fa-external-link-alt"></i> الموقع الرسمي</a>
+                        <button type="button" class="btn-tool btn-alternatives" title="البدائل: Connected Papers، Litmaps" aria-expanded="false"><i class="fas fa-exchange-alt"></i> البدائل</button>
+                    </div>
+                    <div class="alt-list dropdown-content-list" style="display: none;">
+<a href="https://www.connectedpapers.com/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> Connected Papers <small class="alt-note">— خريطة لورقة واحدة</small></a><a href="https://www.litmaps.com/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> Litmaps <small class="alt-note">— بديل لتتبع الأدبيات</small></a>
+                    </div>
+                    <div class="youtube-dropdown-wrapper">
+                        <button type="button" class="dropdown-trigger-btn">
+                            <span><i class="fab fa-youtube text-danger"></i> شروحات يوتيوب بالعربي</span>
+                            <i class="fas fa-chevron-down chevron-icon"></i>
+                        </button>
+                        <div class="dropdown-content-list" style="display: none;">
+<a href="https://www.youtube.com/results?search_query=%D8%B4%D8%B1%D8%AD%20%D9%85%D9%88%D9%82%D8%B9%20ResearchRabbit%20%D9%84%D9%84%D8%A8%D8%AD%D8%AB%20%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> شرح ResearchRabbit</a><a href="https://www.youtube.com/results?search_query=ResearchRabbit%20%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9%20%D8%A7%D9%84%D8%A3%D8%AF%D8%A8%D9%8A%D8%A7%D8%AA%20%D8%B4%D8%B1%D8%AD%20%D8%A8%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> اكتشاف الأوراق المرتبطة بالذكاء الاصطناعي</a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <article class="tool-card" data-category="ai" data-keywords="جرامرلي قرامرلي تدقيق">
+                <div class="tool-card-main">
+                    <div class="tool-header">
+                        <div class="tool-icon-wrapper">
+                            <img src="https://www.google.com/s2/favicons?domain=grammarly.com&amp;sz=128" alt="شعار Grammarly" loading="lazy" referrerpolicy="no-referrer" data-fallback="fa-spell-check">
+                        </div>
+                        <div class="tool-title-area">
+                            <h3 class="tool-title">Grammarly</h3>
+                            <span class="badge badge-free"><i class="fas fa-gift"></i> مجاني جزئياً (خطة مدفوعة اختيارية)</span>
+                        </div>
+                    </div>
+                    <p class="tool-description">مدقّق إنجليزي للأخطاء النحوية والإملائية والأسلوب، يعمل في المتصفح وWord. الخطة المجانية تكفي للأخطاء الأساسية. لا يدعم العربية.</p>
+                    <div class="tool-actions">
+                        <a href="https://www.grammarly.com/" target="_blank" rel="noopener noreferrer" class="btn-tool btn-visit"><i class="fas fa-external-link-alt"></i> الموقع الرسمي</a>
+                        <button type="button" class="btn-tool btn-alternatives" title="البدائل: LanguageTool، Microsoft Editor" aria-expanded="false"><i class="fas fa-exchange-alt"></i> البدائل</button>
+                    </div>
+                    <div class="alt-list dropdown-content-list" style="display: none;">
+<a href="https://languagetool.org/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> LanguageTool <small class="alt-note">— مجاني ويدعم العربية والإنجليزية</small></a><a href="https://www.microsoft.com/microsoft-365/microsoft-editor" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> Microsoft Editor <small class="alt-note">— مدمج مع حساب Microsoft</small></a>
+                    </div>
+                    <div class="youtube-dropdown-wrapper">
+                        <button type="button" class="dropdown-trigger-btn">
+                            <span><i class="fab fa-youtube text-danger"></i> شروحات يوتيوب بالعربي</span>
+                            <i class="fas fa-chevron-down chevron-icon"></i>
+                        </button>
+                        <div class="dropdown-content-list" style="display: none;">
+<a href="https://www.youtube.com/results?search_query=%D8%B4%D8%B1%D8%AD%20%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%20Grammarly%20%D9%84%D9%84%D8%AA%D8%AF%D9%82%D9%8A%D9%82%20%D8%A7%D9%84%D9%84%D8%BA%D9%88%D9%8A" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> شرح Grammarly للتدقيق اللغوي</a><a href="https://www.youtube.com/results?search_query=%D8%AA%D8%AD%D8%B3%D9%8A%D9%86%20%D8%A7%D9%84%D9%83%D8%AA%D8%A7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A%D8%A9%20%D8%A8%D8%A7%D9%84%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A9%20%D9%84%D9%84%D8%A8%D8%A7%D8%AD%D8%AB%D9%8A%D9%86%20%D8%A3%D8%AE%D8%B7%D8%A7%D8%A1%20%D8%B4%D8%A7%D8%A6%D8%B9%D8%A9" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> تحسين الكتابة الأكاديمية بالإنجليزية</a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <article class="tool-card" data-category="ai" data-keywords="لانجوج تول تدقيق عربي">
+                <div class="tool-card-main">
+                    <div class="tool-header">
+                        <div class="tool-icon-wrapper">
+                            <img src="https://www.google.com/s2/favicons?domain=languagetool.org&amp;sz=128" alt="شعار LanguageTool" loading="lazy" referrerpolicy="no-referrer" data-fallback="fa-language">
+                        </div>
+                        <div class="tool-title-area">
+                            <h3 class="tool-title">LanguageTool</h3>
+                            <span class="badge badge-free"><i class="fas fa-gift"></i> مجاني جزئياً (خطة مدفوعة اختيارية)</span>
+                        </div>
+                    </div>
+                    <p class="tool-description">مدقّق لغوي مفتوح المصدر يدعم العربية والإنجليزية ولغات أخرى، ويعمل كإضافة للمتصفح وWord. الخطة المجانية كافية للاستخدام اليومي.</p>
+                    <div class="tool-actions">
+                        <a href="https://languagetool.org/" target="_blank" rel="noopener noreferrer" class="btn-tool btn-visit"><i class="fas fa-external-link-alt"></i> الموقع الرسمي</a>
+                        <button type="button" class="btn-tool btn-alternatives" title="البدائل: Grammarly، Microsoft Editor" aria-expanded="false"><i class="fas fa-exchange-alt"></i> البدائل</button>
+                    </div>
+                    <div class="alt-list dropdown-content-list" style="display: none;">
+<a href="https://www.grammarly.com/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> Grammarly <small class="alt-note">— أقوى للأسلوب الإنجليزي</small></a><a href="https://www.microsoft.com/microsoft-365/microsoft-editor" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> Microsoft Editor <small class="alt-note">— بديل مدمج مع Word</small></a>
+                    </div>
+                    <div class="youtube-dropdown-wrapper">
+                        <button type="button" class="dropdown-trigger-btn">
+                            <span><i class="fab fa-youtube text-danger"></i> شروحات يوتيوب بالعربي</span>
+                            <i class="fas fa-chevron-down chevron-icon"></i>
+                        </button>
+                        <div class="dropdown-content-list" style="display: none;">
+<a href="https://www.youtube.com/results?search_query=%D8%B4%D8%B1%D8%AD%20LanguageTool%20%D8%A7%D9%84%D8%AA%D8%AF%D9%82%D9%8A%D9%82%20%D8%A7%D9%84%D9%84%D8%BA%D9%88%D9%8A%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> شرح LanguageTool للتدقيق العربي</a><a href="https://www.youtube.com/results?search_query=LanguageTool%20%D8%A5%D8%B6%D8%A7%D9%81%D8%A9%20%D9%83%D8%B1%D9%88%D9%85%20%D9%88%D9%88%D8%B1%D8%AF%20%D8%A7%D9%84%D8%AA%D8%AF%D9%82%D9%8A%D9%82%20%D8%A7%D9%84%D8%A7%D9%85%D9%84%D8%A7%D8%A6%D9%8A" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> إضافة التدقيق إلى المتصفح وWord</a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <article class="tool-card" data-category="ai" data-keywords="كويل بوت اعادة صياغة">
+                <div class="tool-card-main">
+                    <div class="tool-header">
+                        <div class="tool-icon-wrapper">
+                            <img src="https://www.google.com/s2/favicons?domain=quillbot.com&amp;sz=128" alt="شعار QuillBot" loading="lazy" referrerpolicy="no-referrer" data-fallback="fa-feather-pointed">
+                        </div>
+                        <div class="tool-title-area">
+                            <h3 class="tool-title">QuillBot</h3>
+                            <span class="badge badge-free"><i class="fas fa-gift"></i> مجاني جزئياً (خطة مدفوعة اختيارية)</span>
+                        </div>
+                    </div>
+                    <p class="tool-description">أداة لإعادة الصياغة والتلخيص وتدقيق القواعد بالإنجليزية. استعملها لتحسين جملك أنت، ولا تعتمد عليها لتوليد النص، وراعِ سياسة النزاهة الأكاديمية في جامعتك.</p>
+                    <div class="tool-actions">
+                        <a href="https://quillbot.com/" target="_blank" rel="noopener noreferrer" class="btn-tool btn-visit"><i class="fas fa-external-link-alt"></i> الموقع الرسمي</a>
+                        <button type="button" class="btn-tool btn-alternatives" title="البدائل: Paperpal، LanguageTool" aria-expanded="false"><i class="fas fa-exchange-alt"></i> البدائل</button>
+                    </div>
+                    <div class="alt-list dropdown-content-list" style="display: none;">
+<a href="https://paperpal.com/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> Paperpal <small class="alt-note">— مساعد كتابة أكاديمية</small></a><a href="https://languagetool.org/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> LanguageTool <small class="alt-note">— تدقيق مجاني</small></a>
+                    </div>
+                    <div class="youtube-dropdown-wrapper">
+                        <button type="button" class="dropdown-trigger-btn">
+                            <span><i class="fab fa-youtube text-danger"></i> شروحات يوتيوب بالعربي</span>
+                            <i class="fas fa-chevron-down chevron-icon"></i>
+                        </button>
+                        <div class="dropdown-content-list" style="display: none;">
+<a href="https://www.youtube.com/results?search_query=%D8%B4%D8%B1%D8%AD%20%D9%85%D9%88%D9%82%D8%B9%20QuillBot%20%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9%20%D8%A7%D9%84%D8%B5%D9%8A%D8%A7%D8%BA%D8%A9" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> شرح QuillBot لإعادة الصياغة</a><a href="https://www.youtube.com/results?search_query=%D8%AA%D8%AC%D9%86%D8%A8%20%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D8%AD%D8%A7%D9%84%20%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%20%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%A8%D8%A7%D8%B3%20%D9%88%D8%A7%D9%84%D8%B5%D9%8A%D8%A7%D8%BA%D8%A9%20%D8%A7%D9%84%D8%A8%D8%AD%D8%AB%20%D8%A7%D9%84%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> تجنّب الانتحال العلمي</a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <article class="tool-card" data-category="libraries" data-keywords="بابميد ببميد">
+                <div class="tool-card-main">
+                    <div class="tool-header">
+                        <div class="tool-icon-wrapper">
+                            <img src="https://www.google.com/s2/favicons?domain=pubmed.ncbi.nlm.nih.gov&amp;sz=128" alt="شعار PubMed" loading="lazy" referrerpolicy="no-referrer" data-fallback="fa-magnifying-glass-plus">
+                        </div>
+                        <div class="tool-title-area">
+                            <h3 class="tool-title">PubMed</h3>
+                            <span class="badge badge-free"><i class="fas fa-gift"></i> مجاني</span>
+                        </div>
+                    </div>
+                    <p class="tool-description">قاعدة المكتبة الوطنية الأمريكية للطب: عشرات الملايين من الاستشهادات في الطب والتمريض والصيدلة، مع فهرسة MeSH وفلاتر لنوع الدراسة. أساس كل بحث طبي.</p>
+                    <div class="tool-actions">
+                        <a href="https://pubmed.ncbi.nlm.nih.gov/" target="_blank" rel="noopener noreferrer" class="btn-tool btn-visit"><i class="fas fa-external-link-alt"></i> الموقع الرسمي</a>
+                        <button type="button" class="btn-tool btn-alternatives" title="البدائل: Europe PMC، Google Scholar" aria-expanded="false"><i class="fas fa-exchange-alt"></i> البدائل</button>
+                    </div>
+                    <div class="alt-list dropdown-content-list" style="display: none;">
+<a href="https://europepmc.org/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> Europe PMC <small class="alt-note">— يضم PubMed ونصوصاً كاملة مفتوحة</small></a><a href="https://scholar.google.com/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> Google Scholar <small class="alt-note">— أوسع تغطية لكن أقل دقة</small></a>
+                    </div>
+                    <div class="youtube-dropdown-wrapper">
+                        <button type="button" class="dropdown-trigger-btn">
+                            <span><i class="fab fa-youtube text-danger"></i> شروحات يوتيوب بالعربي</span>
+                            <i class="fas fa-chevron-down chevron-icon"></i>
+                        </button>
+                        <div class="dropdown-content-list" style="display: none;">
+<a href="https://www.youtube.com/results?search_query=%D8%B4%D8%B1%D8%AD%20%D8%A7%D9%84%D8%A8%D8%AD%D8%AB%20%D9%81%D9%8A%20PubMed%20%D8%A8%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> شرح البحث في PubMed</a><a href="https://www.youtube.com/results?search_query=PubMed%20MeSH%20Terms%20%D8%A7%D9%84%D8%A8%D8%AD%D8%AB%20%D8%A7%D9%84%D9%85%D8%AA%D9%82%D8%AF%D9%85%20%D8%B4%D8%B1%D8%AD" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> استراتيجية البحث بمصطلحات MeSH</a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <article class="tool-card" data-category="libraries" data-keywords="كوكرين Cochrane">
+                <div class="tool-card-main">
+                    <div class="tool-header">
+                        <div class="tool-icon-wrapper">
+                            <img src="https://www.google.com/s2/favicons?domain=cochranelibrary.com&amp;sz=128" alt="شعار مكتبة كوكرين" loading="lazy" referrerpolicy="no-referrer" data-fallback="fa-book-medical">
+                        </div>
+                        <div class="tool-title-area">
+                            <h3 class="tool-title">مكتبة كوكرين</h3>
+                            <span class="badge badge-free"><i class="fas fa-gift"></i> مجاني (الملخصات) / نصوص كاملة حسب الدولة</span>
+                        </div>
+                    </div>
+                    <p class="tool-description">المرجع الأول للمراجعات المنهجية والطب المبني على الدليل. الملخصات متاحة للجميع، وبعض الدول تحصل على الوصول للنص الكامل عبر اشتراك وطني.</p>
+                    <div class="tool-actions">
+                        <a href="https://www.cochranelibrary.com/" target="_blank" rel="noopener noreferrer" class="btn-tool btn-visit"><i class="fas fa-external-link-alt"></i> الموقع الرسمي</a>
+                        <button type="button" class="btn-tool btn-alternatives" title="البدائل: Epistemonikos، PubMed Systematic Reviews" aria-expanded="false"><i class="fas fa-exchange-alt"></i> البدائل</button>
+                    </div>
+                    <div class="alt-list dropdown-content-list" style="display: none;">
+<a href="https://www.epistemonikos.org/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> Epistemonikos <small class="alt-note">— قاعدة بيانات للمراجعات المنهجية والأدلة الصحية</small></a><a href="https://pubmed.ncbi.nlm.nih.gov/?filter=pubt.systematicreview" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> PubMed Systematic Reviews <small class="alt-note">— مراجعات منهجية في PubMed</small></a>
+                    </div>
+                    <div class="youtube-dropdown-wrapper">
+                        <button type="button" class="dropdown-trigger-btn">
+                            <span><i class="fab fa-youtube text-danger"></i> شروحات يوتيوب بالعربي</span>
+                            <i class="fas fa-chevron-down chevron-icon"></i>
+                        </button>
+                        <div class="dropdown-content-list" style="display: none;">
+<a href="https://www.youtube.com/results?search_query=%D8%B4%D8%B1%D8%AD%20%D9%85%D9%83%D8%AA%D8%A8%D8%A9%20%D9%83%D9%88%D9%83%D8%B1%D9%8A%D9%86%20Cochrane%20Library" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> شرح مكتبة Cochrane</a><a href="https://www.youtube.com/results?search_query=%D9%82%D8%B1%D8%A7%D8%A1%D8%A9%20%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%87%D8%AC%D9%8A%D8%A9%20Forest%20Plot%20%D8%B4%D8%B1%D8%AD" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> قراءة المراجعة المنهجية وفهم Forest Plot</a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <article class="tool-card" data-category="libraries" data-keywords="قوقل سكولار جوجل الباحث العلمي">
+                <div class="tool-card-main">
+                    <div class="tool-header">
+                        <div class="tool-icon-wrapper">
+                            <img src="https://www.google.com/s2/favicons?domain=scholar.google.com&amp;sz=128" alt="شعار Google Scholar" loading="lazy" referrerpolicy="no-referrer" data-fallback="fa-graduation-cap">
+                        </div>
+                        <div class="tool-title-area">
+                            <h3 class="tool-title">Google Scholar</h3>
+                            <span class="badge badge-free"><i class="fas fa-gift"></i> مجاني</span>
+                        </div>
+                    </div>
+                    <p class="tool-description">محرك بحث أكاديمي واسع يُظهر عدد الاستشهادات والمقالات المرتبطة ونسخ PDF المتاحة. استخدمه مع PubMed لا بديلاً عنه في الطب.</p>
+                    <div class="tool-actions">
+                        <a href="https://scholar.google.com/" target="_blank" rel="noopener noreferrer" class="btn-tool btn-visit"><i class="fas fa-external-link-alt"></i> الموقع الرسمي</a>
+                        <button type="button" class="btn-tool btn-alternatives" title="البدائل: Semantic Scholar، BASE" aria-expanded="false"><i class="fas fa-exchange-alt"></i> البدائل</button>
+                    </div>
+                    <div class="alt-list dropdown-content-list" style="display: none;">
+<a href="https://www.semanticscholar.org/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> Semantic Scholar <small class="alt-note">— ملخصات ذكية وتوصيات</small></a><a href="https://www.base-search.net/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> BASE <small class="alt-note">— محرك مفتوح لملايين الوثائق</small></a>
+                    </div>
+                    <div class="youtube-dropdown-wrapper">
+                        <button type="button" class="dropdown-trigger-btn">
+                            <span><i class="fab fa-youtube text-danger"></i> شروحات يوتيوب بالعربي</span>
+                            <i class="fas fa-chevron-down chevron-icon"></i>
+                        </button>
+                        <div class="dropdown-content-list" style="display: none;">
+<a href="https://www.youtube.com/results?search_query=%D8%B4%D8%B1%D8%AD%20%D9%82%D9%88%D9%82%D9%84%20%D8%B3%D9%83%D9%88%D9%84%D8%A7%D8%B1%20Google%20Scholar%20%D9%84%D9%84%D8%A8%D8%AD%D8%AB%20%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> البحث في Google Scholar</a><a href="https://www.youtube.com/results?search_query=%D9%82%D9%88%D9%82%D9%84%20%D8%B3%D9%83%D9%88%D9%84%D8%A7%D8%B1%20%D8%A7%D9%86%D8%B4%D8%A7%D8%A1%20%D9%85%D9%84%D9%81%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%AB%20Google%20Scholar%20Profile" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> إنشاء ملف باحث وتتبع الاستشهادات</a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <article class="tool-card" data-category="libraries" data-keywords="يوروب بي ام سي">
+                <div class="tool-card-main">
+                    <div class="tool-header">
+                        <div class="tool-icon-wrapper">
+                            <img src="https://www.google.com/s2/favicons?domain=europepmc.org&amp;sz=128" alt="شعار Europe PMC" loading="lazy" referrerpolicy="no-referrer" data-fallback="fa-earth-europe">
+                        </div>
+                        <div class="tool-title-area">
+                            <h3 class="tool-title">Europe PMC</h3>
+                            <span class="badge badge-free"><i class="fas fa-gift"></i> مجاني</span>
+                        </div>
+                    </div>
+                    <p class="tool-description">قاعدة مجانية تضم PubMed وPubMed Central وملايين النصوص الكاملة المفتوحة والمسوّدات المسبقة (Preprints) مع أدوات الاستخراج.</p>
+                    <div class="tool-actions">
+                        <a href="https://europepmc.org/" target="_blank" rel="noopener noreferrer" class="btn-tool btn-visit"><i class="fas fa-external-link-alt"></i> الموقع الرسمي</a>
+                        <button type="button" class="btn-tool btn-alternatives" title="البدائل: PubMed Central، CORE" aria-expanded="false"><i class="fas fa-exchange-alt"></i> البدائل</button>
+                    </div>
+                    <div class="alt-list dropdown-content-list" style="display: none;">
+<a href="https://pmc.ncbi.nlm.nih.gov/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> PubMed Central <small class="alt-note">— أرشيف النصوص الكاملة المجانية</small></a><a href="https://core.ac.uk/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> CORE <small class="alt-note">— وثائق مفتوحة الوصول من مستودعات العالم</small></a>
+                    </div>
+                    <div class="youtube-dropdown-wrapper">
+                        <button type="button" class="dropdown-trigger-btn">
+                            <span><i class="fab fa-youtube text-danger"></i> شروحات يوتيوب بالعربي</span>
+                            <i class="fas fa-chevron-down chevron-icon"></i>
+                        </button>
+                        <div class="dropdown-content-list" style="display: none;">
+<a href="https://www.youtube.com/results?search_query=%D8%B4%D8%B1%D8%AD%20%D9%85%D9%88%D9%82%D8%B9%20Europe%20PMC%20%D9%84%D9%84%D8%A8%D8%AD%D8%AB%20%D8%A7%D9%84%D8%B7%D8%A8%D9%8A" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> شرح Europe PMC</a><a href="https://www.youtube.com/results?search_query=%D8%B7%D8%B1%D9%82%20%D8%A7%D9%84%D8%AD%D8%B5%D9%88%D9%84%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D8%A3%D8%A8%D8%AD%D8%A7%D8%AB%20%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%D8%A9%20%D9%85%D8%AC%D8%A7%D9%86%D8%A7%20PubMed%20Central" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> الوصول للأبحاث الطبية المجانية</a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <article class="tool-card" data-category="libraries" data-keywords="دواج مجلات مفتوحة">
+                <div class="tool-card-main">
+                    <div class="tool-header">
+                        <div class="tool-icon-wrapper">
+                            <img src="https://www.google.com/s2/favicons?domain=doaj.org&amp;sz=128" alt="شعار DOAJ" loading="lazy" referrerpolicy="no-referrer" data-fallback="fa-unlock">
+                        </div>
+                        <div class="tool-title-area">
+                            <h3 class="tool-title">DOAJ</h3>
+                            <span class="badge badge-free"><i class="fas fa-gift"></i> مجاني</span>
+                        </div>
+                    </div>
+                    <p class="tool-description">دليل المجلات مفتوحة الوصول المحكّمة؛ يساعدك على التحقق من أن المجلة موثوقة وليست مفترسة قبل النشر فيها.</p>
+                    <div class="tool-actions">
+                        <a href="https://doaj.org/" target="_blank" rel="noopener noreferrer" class="btn-tool btn-visit"><i class="fas fa-external-link-alt"></i> الموقع الرسمي</a>
+                        <button type="button" class="btn-tool btn-alternatives" title="البدائل: الدليل العراقي IASJ، PubMed Central" aria-expanded="false"><i class="fas fa-exchange-alt"></i> البدائل</button>
+                    </div>
+                    <div class="alt-list dropdown-content-list" style="display: none;">
+<a href="https://www.iasj.net/iasj/journals" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> الدليل العراقي IASJ <small class="alt-note">— مجلات الجامعات العراقية</small></a><a href="https://pmc.ncbi.nlm.nih.gov/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> PubMed Central <small class="alt-note">— نصوص كاملة مجانية</small></a>
+                    </div>
+                    <div class="youtube-dropdown-wrapper">
+                        <button type="button" class="dropdown-trigger-btn">
+                            <span><i class="fab fa-youtube text-danger"></i> شروحات يوتيوب بالعربي</span>
+                            <i class="fas fa-chevron-down chevron-icon"></i>
+                        </button>
+                        <div class="dropdown-content-list" style="display: none;">
+<a href="https://www.youtube.com/results?search_query=%D9%83%D9%8A%D9%81%20%D8%A7%D8%AA%D8%AD%D9%82%D9%82%20%D9%85%D9%86%20%D9%85%D9%88%D8%AB%D9%88%D9%82%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9%20DOAJ" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> التحقق من موثوقية المجلة</a><a href="https://www.youtube.com/results?search_query=%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%A7%D8%AA%20%D8%A7%D9%84%D9%85%D9%81%D8%AA%D8%B1%D8%B3%D8%A9%20%D8%AA%D8%AD%D8%B0%D9%8A%D8%B1%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%AB%D9%8A%D9%86%20%D8%B4%D8%B1%D8%AD" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> المجلات المفترسة وكيف تتجنبها</a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <article class="tool-card" data-category="libraries" data-keywords="كور">
+                <div class="tool-card-main">
+                    <div class="tool-header">
+                        <div class="tool-icon-wrapper">
+                            <img src="https://www.google.com/s2/favicons?domain=core.ac.uk&amp;sz=128" alt="شعار CORE" loading="lazy" referrerpolicy="no-referrer" data-fallback="fa-box-archive">
+                        </div>
+                        <div class="tool-title-area">
+                            <h3 class="tool-title">CORE</h3>
+                            <span class="badge badge-free"><i class="fas fa-gift"></i> مجاني</span>
+                        </div>
+                    </div>
+                    <p class="tool-description">أكبر مجمّع لوثائق البحث مفتوحة الوصول من آلاف المستودعات الجامعية. ابحث فيه حين لا تجد النص الكامل في مكان آخر.</p>
+                    <div class="tool-actions">
+                        <a href="https://core.ac.uk/" target="_blank" rel="noopener noreferrer" class="btn-tool btn-visit"><i class="fas fa-external-link-alt"></i> الموقع الرسمي</a>
+                        <button type="button" class="btn-tool btn-alternatives" title="البدائل: Unpaywall، BASE" aria-expanded="false"><i class="fas fa-exchange-alt"></i> البدائل</button>
+                    </div>
+                    <div class="alt-list dropdown-content-list" style="display: none;">
+<a href="https://unpaywall.org/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> Unpaywall <small class="alt-note">— إضافة متصفح تُظهر النسخة المجانية القانونية</small></a><a href="https://www.base-search.net/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> BASE <small class="alt-note">— محرك مستودعات مفتوحة</small></a>
+                    </div>
+                    <div class="youtube-dropdown-wrapper">
+                        <button type="button" class="dropdown-trigger-btn">
+                            <span><i class="fab fa-youtube text-danger"></i> شروحات يوتيوب بالعربي</span>
+                            <i class="fas fa-chevron-down chevron-icon"></i>
+                        </button>
+                        <div class="dropdown-content-list" style="display: none;">
+<a href="https://www.youtube.com/results?search_query=%D8%B4%D8%B1%D8%AD%20%D9%85%D9%88%D9%82%D8%B9%20CORE%20%D8%A7%D9%84%D8%A7%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A%20%D9%84%D9%84%D8%A8%D8%AD%D8%AB%20%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%20%D8%A7%D9%84%D9%85%D8%AC%D8%A7%D9%86%D9%8A" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> شرح موقع CORE</a><a href="https://www.youtube.com/results?search_query=%D8%A7%D9%84%D8%AD%D8%B5%D9%88%D9%84%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D8%A7%D8%A8%D8%AD%D8%A7%D8%AB%20%D8%A7%D9%84%D9%85%D8%AF%D9%81%D9%88%D8%B9%D8%A9%20%D8%A8%D8%B7%D8%B1%D9%82%20%D9%82%D8%A7%D9%86%D9%88%D9%86%D9%8A%D8%A9%20Unpaywall" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> الحصول على الأبحاث المدفوعة قانونياً</a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <article class="tool-card" data-category="libraries" data-keywords="سيمانتك سكولار">
+                <div class="tool-card-main">
+                    <div class="tool-header">
+                        <div class="tool-icon-wrapper">
+                            <img src="https://www.google.com/s2/favicons?domain=semanticscholar.org&amp;sz=128" alt="شعار Semantic Scholar" loading="lazy" referrerpolicy="no-referrer" data-fallback="fa-brain">
+                        </div>
+                        <div class="tool-title-area">
+                            <h3 class="tool-title">Semantic Scholar</h3>
+                            <span class="badge badge-free"><i class="fas fa-gift"></i> مجاني</span>
+                        </div>
+                    </div>
+                    <p class="tool-description">محرك بحث أكاديمي من معهد Allen يقدّم ملخصات قصيرة للأوراق وأهم الاستشهادات وتوصيات بأوراق مشابهة.</p>
+                    <div class="tool-actions">
+                        <a href="https://www.semanticscholar.org/" target="_blank" rel="noopener noreferrer" class="btn-tool btn-visit"><i class="fas fa-external-link-alt"></i> الموقع الرسمي</a>
+                        <button type="button" class="btn-tool btn-alternatives" title="البدائل: Google Scholar، Lens.org" aria-expanded="false"><i class="fas fa-exchange-alt"></i> البدائل</button>
+                    </div>
+                    <div class="alt-list dropdown-content-list" style="display: none;">
+<a href="https://scholar.google.com/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> Google Scholar <small class="alt-note">— تغطية أوسع</small></a><a href="https://www.lens.org/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> Lens.org <small class="alt-note">— بحث في الأوراق وبراءات الاختراع</small></a>
+                    </div>
+                    <div class="youtube-dropdown-wrapper">
+                        <button type="button" class="dropdown-trigger-btn">
+                            <span><i class="fab fa-youtube text-danger"></i> شروحات يوتيوب بالعربي</span>
+                            <i class="fas fa-chevron-down chevron-icon"></i>
+                        </button>
+                        <div class="dropdown-content-list" style="display: none;">
+<a href="https://www.youtube.com/results?search_query=%D8%B4%D8%B1%D8%AD%20%D9%85%D9%88%D9%82%D8%B9%20%D8%B3%D9%8A%D9%85%D8%A7%D9%86%D8%AA%D9%83%20%D8%B3%D9%83%D9%88%D9%84%D8%A7%D8%B1%20Semantic%20Scholar" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> شرح Semantic Scholar</a><a href="https://www.youtube.com/results?search_query=%D9%85%D8%AD%D8%B1%D9%83%D8%A7%D8%AA%20%D8%A7%D9%84%D8%A8%D8%AD%D8%AB%20%D8%A7%D9%84%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A%D8%A9%20%D8%A8%D8%AF%D8%A7%D8%A6%D9%84%20%D9%82%D9%88%D9%82%D9%84%20%D8%B3%D9%83%D9%88%D9%84%D8%A7%D8%B1" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> محركات البحث الأكاديمي</a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <article class="tool-card" data-category="libraries" data-keywords="كلينيكال تريالز تجارب سريرية">
+                <div class="tool-card-main">
+                    <div class="tool-header">
+                        <div class="tool-icon-wrapper">
+                            <img src="https://www.google.com/s2/favicons?domain=clinicaltrials.gov&amp;sz=128" alt="شعار ClinicalTrials.gov" loading="lazy" referrerpolicy="no-referrer" data-fallback="fa-flask-vial">
+                        </div>
+                        <div class="tool-title-area">
+                            <h3 class="tool-title">ClinicalTrials.gov</h3>
+                            <span class="badge badge-free"><i class="fas fa-gift"></i> مجاني</span>
+                        </div>
+                    </div>
+                    <p class="tool-description">سجل التجارب السريرية الأمريكي: تعرف على التجارب الجارية والمنتهية وبروتوكولاتها ونتائجها، مفيد لتحديد الفجوة البحثية.</p>
+                    <div class="tool-actions">
+                        <a href="https://clinicaltrials.gov/" target="_blank" rel="noopener noreferrer" class="btn-tool btn-visit"><i class="fas fa-external-link-alt"></i> الموقع الرسمي</a>
+                        <button type="button" class="btn-tool btn-alternatives" title="البدائل: WHO ICTRP، ISRCTN" aria-expanded="false"><i class="fas fa-exchange-alt"></i> البدائل</button>
+                    </div>
+                    <div class="alt-list dropdown-content-list" style="display: none;">
+<a href="https://www.who.int/tools/clinical-trials-registry-platform" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> WHO ICTRP <small class="alt-note">— بوابة منظمة الصحة لسجلات التجارب</small></a><a href="https://www.isrctn.com/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> ISRCTN <small class="alt-note">— سجل دولي للتجارب</small></a>
+                    </div>
+                    <div class="youtube-dropdown-wrapper">
+                        <button type="button" class="dropdown-trigger-btn">
+                            <span><i class="fab fa-youtube text-danger"></i> شروحات يوتيوب بالعربي</span>
+                            <i class="fas fa-chevron-down chevron-icon"></i>
+                        </button>
+                        <div class="dropdown-content-list" style="display: none;">
+<a href="https://www.youtube.com/results?search_query=%D8%B4%D8%B1%D8%AD%20%D9%85%D9%88%D9%82%D8%B9%20ClinicalTrials.gov%20%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A8%20%D8%A7%D9%84%D8%B3%D8%B1%D9%8A%D8%B1%D9%8A%D8%A9" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> شرح ClinicalTrials.gov</a><a href="https://www.youtube.com/results?search_query=%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A8%20%D8%A7%D9%84%D8%B3%D8%B1%D9%8A%D8%B1%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D8%B4%D9%88%D8%A7%D8%A6%D9%8A%D8%A9%20RCT%20%D8%B4%D8%B1%D8%AD%20%D9%85%D8%A8%D8%B3%D8%B7" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> التجارب السريرية: أساسيات التصميم</a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <article class="tool-card" data-category="libraries" data-keywords="ستات بيرلز كتب طبية">
+                <div class="tool-card-main">
+                    <div class="tool-header">
+                        <div class="tool-icon-wrapper">
+                            <img src="https://www.google.com/s2/favicons?domain=ncbi.nlm.nih.gov&amp;sz=128" alt="شعار NCBI Bookshelf" loading="lazy" referrerpolicy="no-referrer" data-fallback="fa-book-open">
+                        </div>
+                        <div class="tool-title-area">
+                            <h3 class="tool-title">NCBI Bookshelf</h3>
+                            <span class="badge badge-free"><i class="fas fa-gift"></i> مجاني</span>
+                        </div>
+                    </div>
+                    <p class="tool-description">مكتبة كتب ومراجع طبية مجانية من NCBI تشمل StatPearls؛ ملخصات سريرية موثقة تصلح للدراسة وتمهيداً للبحث.</p>
+                    <div class="tool-actions">
+                        <a href="https://www.ncbi.nlm.nih.gov/books/" target="_blank" rel="noopener noreferrer" class="btn-tool btn-visit"><i class="fas fa-external-link-alt"></i> الموقع الرسمي</a>
+                        <button type="button" class="btn-tool btn-alternatives" title="البدائل: MedlinePlus، Open Anesthesia" aria-expanded="false"><i class="fas fa-exchange-alt"></i> البدائل</button>
+                    </div>
+                    <div class="alt-list dropdown-content-list" style="display: none;">
+<a href="https://medlineplus.gov/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> MedlinePlus <small class="alt-note">— معلومات صحية موثوقة للمرضى والطلاب</small></a><a href="https://www.openanesthesia.org/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> Open Anesthesia <small class="alt-note">— محتوى تعليمي في التخدير</small></a>
+                    </div>
+                    <div class="youtube-dropdown-wrapper">
+                        <button type="button" class="dropdown-trigger-btn">
+                            <span><i class="fab fa-youtube text-danger"></i> شروحات يوتيوب بالعربي</span>
+                            <i class="fas fa-chevron-down chevron-icon"></i>
+                        </button>
+                        <div class="dropdown-content-list" style="display: none;">
+<a href="https://www.youtube.com/results?search_query=%D8%B4%D8%B1%D8%AD%20%D9%85%D9%88%D9%82%D8%B9%20StatPearls%20%D9%83%D8%AA%D8%A8%20%D8%B7%D8%A8%D9%8A%D8%A9%20%D9%85%D8%AC%D8%A7%D9%86%D9%8A%D8%A9%20NCBI%20Bookshelf" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> كيفية استخدام StatPearls وBookshelf</a><a href="https://www.youtube.com/results?search_query=%D9%85%D8%B5%D8%A7%D8%AF%D8%B1%20%D8%B7%D8%A8%D9%8A%D8%A9%20%D9%85%D8%AC%D8%A7%D9%86%D9%8A%D8%A9%20%D9%84%D8%B7%D9%84%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B7%D8%A8%20%D9%85%D9%83%D8%AA%D8%A8%D8%A7%D8%AA%20%D8%B1%D9%82%D9%85%D9%8A%D8%A9" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> مصادر طبية مجانية للطلاب</a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <article class="tool-card" data-category="libraries" data-keywords="منظمة الصحة العالمية تقارير">
+                <div class="tool-card-main">
+                    <div class="tool-header">
+                        <div class="tool-icon-wrapper">
+                            <img src="https://www.google.com/s2/favicons?domain=who.int&amp;sz=128" alt="شعار مستودع WHO IRIS" loading="lazy" referrerpolicy="no-referrer" data-fallback="fa-landmark">
+                        </div>
+                        <div class="tool-title-area">
+                            <h3 class="tool-title">مستودع WHO IRIS</h3>
+                            <span class="badge badge-free"><i class="fas fa-gift"></i> مجاني</span>
+                        </div>
+                    </div>
+                    <p class="tool-description">المستودع المؤسسي لمنظمة الصحة العالمية: التقارير والإرشادات السريرية ووثائق السياسات الصحية بنصوص كاملة مجانية.</p>
+                    <div class="tool-actions">
+                        <a href="https://iris.who.int/" target="_blank" rel="noopener noreferrer" class="btn-tool btn-visit"><i class="fas fa-external-link-alt"></i> الموقع الرسمي</a>
+                        <button type="button" class="btn-tool btn-alternatives" title="البدائل: Global Index Medicus، NIH / NLM" aria-expanded="false"><i class="fas fa-exchange-alt"></i> البدائل</button>
+                    </div>
+                    <div class="alt-list dropdown-content-list" style="display: none;">
+<a href="https://www.globalindexmedicus.net/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> Global Index Medicus <small class="alt-note">— فهرس WHO للأدبيات الصحية الإقليمية</small></a><a href="https://www.nlm.nih.gov/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> NIH / NLM <small class="alt-note">— المكتبة الوطنية الأمريكية للطب</small></a>
+                    </div>
+                    <div class="youtube-dropdown-wrapper">
+                        <button type="button" class="dropdown-trigger-btn">
+                            <span><i class="fab fa-youtube text-danger"></i> شروحات يوتيوب بالعربي</span>
+                            <i class="fas fa-chevron-down chevron-icon"></i>
+                        </button>
+                        <div class="dropdown-content-list" style="display: none;">
+<a href="https://www.youtube.com/results?search_query=%D8%B4%D8%B1%D8%AD%20%D9%85%D9%88%D9%82%D8%B9%20%D9%85%D9%86%D8%B8%D9%85%D8%A9%20%D8%A7%D9%84%D8%B5%D8%AD%D8%A9%20%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9%20IRIS%20%D9%84%D9%84%D8%AA%D9%82%D8%A7%D8%B1%D9%8A%D8%B1" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> شرح مستودع WHO IRIS</a><a href="https://www.youtube.com/results?search_query=%D9%83%D9%8A%D9%81%20%D8%AA%D9%82%D8%B1%D8%A3%20%D8%A7%D9%84%D8%A5%D8%B1%D8%B4%D8%A7%D8%AF%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B3%D8%B1%D9%8A%D8%B1%D9%8A%D8%A9%20%D9%85%D9%86%D8%B8%D9%85%D8%A9%20%D8%A7%D9%84%D8%B5%D8%AD%D8%A9%20%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> إرشادات منظمة الصحة العالمية</a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <article class="tool-card" data-category="libraries" data-keywords="هيناري ريسيرش فور لايف">
+                <div class="tool-card-main">
+                    <div class="tool-header">
+                        <div class="tool-icon-wrapper">
+                            <img src="https://www.google.com/s2/favicons?domain=research4life.org&amp;sz=128" alt="شعار HINARI / Research4Life" loading="lazy" referrerpolicy="no-referrer" data-fallback="fa-key">
+                        </div>
+                        <div class="tool-title-area">
+                            <h3 class="tool-title">HINARI / Research4Life</h3>
+                            <span class="badge badge-free"><i class="fas fa-gift"></i> عبر مؤسستك (مجموعة B)</span>
+                        </div>
+                    </div>
+                    <p class="tool-description">برنامج مع منظمة الصحة العالمية يتيح نصوص آلاف المجلات الطبية للمؤسسات في الدول المؤهلة. العراق ضمن المجموعة B (اشتراك مؤسسي منخفض الكلفة)، فيُطلب الوصول عبر مكتبة جامعتك لا بشكل فردي.</p>
+                    <div class="tool-actions">
+                        <a href="https://www.research4life.org/access/" target="_blank" rel="noopener noreferrer" class="btn-tool btn-visit"><i class="fas fa-external-link-alt"></i> الموقع الرسمي</a>
+                        <button type="button" class="btn-tool btn-alternatives" title="البدائل: PubMed Central، Unpaywall" aria-expanded="false"><i class="fas fa-exchange-alt"></i> البدائل</button>
+                    </div>
+                    <div class="alt-list dropdown-content-list" style="display: none;">
+<a href="https://pmc.ncbi.nlm.nih.gov/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> PubMed Central <small class="alt-note">— نصوص كاملة بلا اشتراك</small></a><a href="https://unpaywall.org/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> Unpaywall <small class="alt-note">— نسخ مجانية قانونية</small></a>
+                    </div>
+                    <div class="youtube-dropdown-wrapper">
+                        <button type="button" class="dropdown-trigger-btn">
+                            <span><i class="fab fa-youtube text-danger"></i> شروحات يوتيوب بالعربي</span>
+                            <i class="fas fa-chevron-down chevron-icon"></i>
+                        </button>
+                        <div class="dropdown-content-list" style="display: none;">
+<a href="https://www.youtube.com/results?search_query=%D8%B4%D8%B1%D8%AD%20HINARI%20Research4Life%20%D8%A7%D9%84%D9%88%D8%B5%D9%88%D9%84%20%D9%84%D9%84%D9%85%D8%AC%D9%84%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%D8%A9" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> شرح HINARI وResearch4Life</a><a href="https://www.youtube.com/results?search_query=%D8%A7%D9%84%D9%88%D8%B5%D9%88%D9%84%20%D9%84%D9%84%D9%85%D8%AC%D9%84%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D8%AF%D9%81%D9%88%D8%B9%D8%A9%20%D8%B9%D8%A8%D8%B1%20%D9%85%D9%83%D8%AA%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D8%A9" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> الوصول للمجلات المدفوعة عبر الجامعة</a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <article class="tool-card" data-category="libraries" data-keywords="مجلات عراقية آياسجي">
+                <div class="tool-card-main">
+                    <div class="tool-header">
+                        <div class="tool-icon-wrapper">
+                            <img src="https://www.google.com/s2/favicons?domain=iasj.net&amp;sz=128" alt="شعار IASJ (المجلات العراقية)" loading="lazy" referrerpolicy="no-referrer" data-fallback="fa-flag">
+                        </div>
+                        <div class="tool-title-area">
+                            <h3 class="tool-title">IASJ (المجلات العراقية)</h3>
+                            <span class="badge badge-free"><i class="fas fa-gift"></i> مجاني</span>
+                        </div>
+                    </div>
+                    <p class="tool-description">منصة المجلات الأكاديمية العراقية العلمية بإشراف وزارة التعليم العالي: مجلات محكّمة مفتوحة الوصول بالعربية والإنجليزية، منها مجلات طبية.</p>
+                    <div class="tool-actions">
+                        <a href="https://www.iasj.net/iasj/journals" target="_blank" rel="noopener noreferrer" class="btn-tool btn-visit"><i class="fas fa-external-link-alt"></i> الموقع الرسمي</a>
+                        <button type="button" class="btn-tool btn-alternatives" title="البدائل: DOAJ، Google Scholar" aria-expanded="false"><i class="fas fa-exchange-alt"></i> البدائل</button>
+                    </div>
+                    <div class="alt-list dropdown-content-list" style="display: none;">
+<a href="https://doaj.org/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> DOAJ <small class="alt-note">— دليل المجلات المفتوحة العالمي</small></a><a href="https://scholar.google.com/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> Google Scholar <small class="alt-note">— بحث عبر مجلات متعددة</small></a>
+                    </div>
+                    <div class="youtube-dropdown-wrapper">
+                        <button type="button" class="dropdown-trigger-btn">
+                            <span><i class="fab fa-youtube text-danger"></i> شروحات يوتيوب بالعربي</span>
+                            <i class="fas fa-chevron-down chevron-icon"></i>
+                        </button>
+                        <div class="dropdown-content-list" style="display: none;">
+<a href="https://www.youtube.com/results?search_query=%D8%B4%D8%B1%D8%AD%20%D9%85%D9%88%D9%82%D8%B9%20%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%A7%D8%AA%20%D8%A7%D9%84%D8%A7%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A%D8%A9%20IASJ" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> شرح موقع IASJ</a><a href="https://www.youtube.com/results?search_query=%D8%A7%D9%84%D9%86%D8%B4%D8%B1%20%D9%81%D9%8A%20%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D8%AD%D9%83%D9%85%D8%A9%20%D8%B4%D8%B1%D9%88%D8%B7%20%D8%A7%D9%84%D9%86%D8%B4%D8%B1" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> النشر في المجلات العراقية المحكّمة</a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <article class="tool-card" data-category="centers" data-keywords="who">
+                <div class="tool-card-main">
+                    <div class="tool-header">
+                        <div class="tool-icon-wrapper">
+                            <img src="https://www.google.com/s2/favicons?domain=who.int&amp;sz=128" alt="شعار منظمة الصحة العالمية (WHO)" loading="lazy" referrerpolicy="no-referrer" data-fallback="fa-globe">
+                        </div>
+                        <div class="tool-title-area">
+                            <h3 class="tool-title">منظمة الصحة العالمية (WHO)</h3>
+                            <span class="badge badge-free"><i class="fas fa-gift"></i> مجاني</span>
+                        </div>
+                    </div>
+                    <p class="tool-description">مرجع الإرشادات والإحصاءات الصحية الدولية، ولها قسم للتعليم والتدريب المجاني عبر منصة OpenWHO.</p>
+                    <div class="tool-actions">
+                        <a href="https://www.who.int/" target="_blank" rel="noopener noreferrer" class="btn-tool btn-visit"><i class="fas fa-external-link-alt"></i> الموقع الرسمي</a>
+                        <button type="button" class="btn-tool btn-alternatives" title="البدائل: OpenWHO (دورات مجانية)، المكتب الإقليمي لشرق المتوسط" aria-expanded="false"><i class="fas fa-exchange-alt"></i> البدائل</button>
+                    </div>
+                    <div class="alt-list dropdown-content-list" style="display: none;">
+<a href="https://openwho.org/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> OpenWHO (دورات مجانية) <small class="alt-note">— دورات إلكترونية بالعربية وغيرها</small></a><a href="https://www.emro.who.int/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> المكتب الإقليمي لشرق المتوسط <small class="alt-note">— موارد الإقليم</small></a>
+                    </div>
+                    <div class="youtube-dropdown-wrapper">
+                        <button type="button" class="dropdown-trigger-btn">
+                            <span><i class="fab fa-youtube text-danger"></i> شروحات يوتيوب بالعربي</span>
+                            <i class="fas fa-chevron-down chevron-icon"></i>
+                        </button>
+                        <div class="dropdown-content-list" style="display: none;">
+<a href="https://www.youtube.com/results?search_query=%D8%AF%D9%88%D8%B1%D8%A7%D8%AA%20%D9%85%D9%86%D8%B8%D9%85%D8%A9%20%D8%A7%D9%84%D8%B5%D8%AD%D8%A9%20%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9%20OpenWHO%20%D9%85%D8%AC%D8%A7%D9%86%D9%8A%D8%A9%20%D8%B4%D9%87%D8%A7%D8%AF%D8%A9" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> دورات OpenWHO المجانية</a><a href="https://www.youtube.com/results?search_query=%D8%A7%D9%84%D8%A5%D8%B1%D8%B4%D8%A7%D8%AF%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B3%D8%B1%D9%8A%D8%B1%D9%8A%D8%A9%20%D9%85%D9%86%D8%B8%D9%85%D8%A9%20%D8%A7%D9%84%D8%B5%D8%AD%D8%A9%20%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9%20%D9%84%D9%84%D8%B7%D9%84%D8%A7%D8%A8" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> الإرشادات السريرية</a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <article class="tool-card" data-category="centers" data-keywords="ان اي اتش">
+                <div class="tool-card-main">
+                    <div class="tool-header">
+                        <div class="tool-icon-wrapper">
+                            <img src="https://www.google.com/s2/favicons?domain=nih.gov&amp;sz=128" alt="شعار المعاهد الوطنية للصحة (NIH)" loading="lazy" referrerpolicy="no-referrer" data-fallback="fa-building-columns">
+                        </div>
+                        <div class="tool-title-area">
+                            <h3 class="tool-title">المعاهد الوطنية للصحة (NIH)</h3>
+                            <span class="badge badge-free"><i class="fas fa-gift"></i> مجاني</span>
+                        </div>
+                    </div>
+                    <p class="tool-description">أكبر جهة تمويل بحثي طبي في العالم؛ تنشر موارد تعليمية ومعايير أخلاقيات البحث والمنح.</p>
+                    <div class="tool-actions">
+                        <a href="https://www.nih.gov/" target="_blank" rel="noopener noreferrer" class="btn-tool btn-visit"><i class="fas fa-external-link-alt"></i> الموقع الرسمي</a>
+                        <button type="button" class="btn-tool btn-alternatives" title="البدائل: NLM، Wellcome" aria-expanded="false"><i class="fas fa-exchange-alt"></i> البدائل</button>
+                    </div>
+                    <div class="alt-list dropdown-content-list" style="display: none;">
+<a href="https://www.nlm.nih.gov/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> NLM <small class="alt-note">— المكتبة الوطنية للطب</small></a><a href="https://wellcome.org/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> Wellcome <small class="alt-note">— مؤسسة تمويل بريطانية للبحث الصحي</small></a>
+                    </div>
+                    <div class="youtube-dropdown-wrapper">
+                        <button type="button" class="dropdown-trigger-btn">
+                            <span><i class="fab fa-youtube text-danger"></i> شروحات يوتيوب بالعربي</span>
+                            <i class="fas fa-chevron-down chevron-icon"></i>
+                        </button>
+                        <div class="dropdown-content-list" style="display: none;">
+<a href="https://www.youtube.com/results?search_query=%D8%A3%D8%AE%D9%84%D8%A7%D9%82%D9%8A%D8%A7%D8%AA%20%D8%A7%D9%84%D8%A8%D8%AD%D8%AB%20%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%20%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%20%D9%85%D9%88%D8%A7%D9%81%D9%82%D8%A9%20%D8%A7%D9%84%D9%85%D8%B1%D9%8A%D8%B6%20%D8%B4%D8%B1%D8%AD" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> أخلاقيات البحث الطبي</a><a href="https://www.youtube.com/results?search_query=%D9%85%D9%88%D8%A7%D8%B1%D8%AF%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D9%87%D8%AF%20%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9%20%D9%84%D9%84%D8%B5%D8%AD%D8%A9%20NIH%20%D9%84%D9%84%D8%A8%D8%A7%D8%AD%D8%AB%D9%8A%D9%86%20%D8%B4%D8%B1%D8%AD" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> مصادر NIH للباحثين</a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <article class="tool-card" data-category="centers" data-keywords="">
+                <div class="tool-card-main">
+                    <div class="tool-header">
+                        <div class="tool-icon-wrapper">
+                            <img src="https://www.google.com/s2/favicons?domain=wfsahq.org&amp;sz=128" alt="شعار الاتحاد العالمي لجمعيات التخدير (WFSA)" loading="lazy" referrerpolicy="no-referrer" data-fallback="fa-lungs">
+                        </div>
+                        <div class="tool-title-area">
+                            <h3 class="tool-title">الاتحاد العالمي لجمعيات التخدير (WFSA)</h3>
+                            <span class="badge badge-free"><i class="fas fa-gift"></i> مجاني</span>
+                        </div>
+                    </div>
+                    <p class="tool-description">مكتبة WFSA الافتراضية تضم دروس «Anaesthesia Tutorial of the Week» ومجلة «Update in Anaesthesia» المفتوحة، وهي موجهة لمقدمي التخدير في بيئات محدودة الموارد.</p>
+                    <div class="tool-actions">
+                        <a href="https://wfsahq.org/" target="_blank" rel="noopener noreferrer" class="btn-tool btn-visit"><i class="fas fa-external-link-alt"></i> الموقع الرسمي</a>
+                        <button type="button" class="btn-tool btn-alternatives" title="البدائل: ASA، ESAIC" aria-expanded="false"><i class="fas fa-exchange-alt"></i> البدائل</button>
+                    </div>
+                    <div class="alt-list dropdown-content-list" style="display: none;">
+<a href="https://www.asahq.org/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> ASA <small class="alt-note">— الجمعية الأمريكية لأطباء التخدير</small></a><a href="https://www.esaic.org/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> ESAIC <small class="alt-note">— الجمعية الأوروبية للتخدير والعناية المركزة</small></a>
+                    </div>
+                    <div class="youtube-dropdown-wrapper">
+                        <button type="button" class="dropdown-trigger-btn">
+                            <span><i class="fab fa-youtube text-danger"></i> شروحات يوتيوب بالعربي</span>
+                            <i class="fas fa-chevron-down chevron-icon"></i>
+                        </button>
+                        <div class="dropdown-content-list" style="display: none;">
+<a href="https://www.youtube.com/results?search_query=%D8%B4%D8%B1%D8%AD%20%D8%A3%D8%B3%D8%A7%D8%B3%D9%8A%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AA%D8%AE%D8%AF%D9%8A%D8%B1%20%D9%84%D9%84%D8%B7%D9%84%D8%A7%D8%A8%20%D8%A8%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> شرح أساسيات التخدير</a><a href="https://www.youtube.com/results?search_query=%D8%A3%D8%A8%D8%AD%D8%A7%D8%AB%20%D8%A7%D9%84%D8%AA%D8%AE%D8%AF%D9%8A%D8%B1%20%D9%83%D9%8A%D9%81%20%D8%AA%D8%AE%D8%AA%D8%A7%D8%B1%20%D9%85%D9%88%D8%B6%D9%88%D8%B9%20%D8%A8%D8%AD%D8%AB%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%AA%D8%AE%D8%AF%D9%8A%D8%B1" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> مراجعة الأدبيات في التخدير</a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <article class="tool-card" data-category="centers" data-keywords="اوبن انستزيا تخدير">
+                <div class="tool-card-main">
+                    <div class="tool-header">
+                        <div class="tool-icon-wrapper">
+                            <img src="https://www.google.com/s2/favicons?domain=openanesthesia.org&amp;sz=128" alt="شعار Open Anesthesia" loading="lazy" referrerpolicy="no-referrer" data-fallback="fa-user-nurse">
+                        </div>
+                        <div class="tool-title-area">
+                            <h3 class="tool-title">Open Anesthesia</h3>
+                            <span class="badge badge-free"><i class="fas fa-gift"></i> مجاني</span>
+                        </div>
+                    </div>
+                    <p class="tool-description">موسوعة تعليمية مجانية في التخدير من الجمعية الدولية لأبحاث التخدير (IARS): فصول ومحاضرات ومراجعات مصغّرة للمفاهيم.</p>
+                    <div class="tool-actions">
+                        <a href="https://www.openanesthesia.org/" target="_blank" rel="noopener noreferrer" class="btn-tool btn-visit"><i class="fas fa-external-link-alt"></i> الموقع الرسمي</a>
+                        <button type="button" class="btn-tool btn-alternatives" title="البدائل: WFSA، LITFL" aria-expanded="false"><i class="fas fa-exchange-alt"></i> البدائل</button>
+                    </div>
+                    <div class="alt-list dropdown-content-list" style="display: none;">
+<a href="https://wfsahq.org/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> WFSA <small class="alt-note">— موارد تعليمية مفتوحة</small></a><a href="https://litfl.com/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> LITFL <small class="alt-note">— موسوعة طوارئ وعناية حرجة مجانية</small></a>
+                    </div>
+                    <div class="youtube-dropdown-wrapper">
+                        <button type="button" class="dropdown-trigger-btn">
+                            <span><i class="fab fa-youtube text-danger"></i> شروحات يوتيوب بالعربي</span>
+                            <i class="fas fa-chevron-down chevron-icon"></i>
+                        </button>
+                        <div class="dropdown-content-list" style="display: none;">
+<a href="https://www.youtube.com/results?search_query=%D8%B4%D8%B1%D8%AD%20%D9%85%D8%A7%D8%AF%D8%A9%20%D8%A7%D9%84%D8%AA%D8%AE%D8%AF%D9%8A%D8%B1%20%D9%84%D9%84%D9%85%D8%A8%D8%AA%D8%AF%D8%A6%D9%8A%D9%86%20%D8%A7%D9%84%D8%A3%D8%AF%D9%88%D9%8A%D8%A9%20%D9%88%D8%A7%D9%84%D8%AA%D9%82%D9%86%D9%8A%D8%A7%D8%AA" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> دراسة التخدير للمبتدئين</a><a href="https://www.youtube.com/results?search_query=%D8%A3%D8%B3%D8%A7%D8%B3%D9%8A%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D8%A9%20%D9%84%D9%84%D8%B7%D9%84%D8%A7%D8%A8%20%D8%B4%D8%B1%D8%AD%20%D8%A8%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> أساسيات الإنعاش والعناية المركزة</a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <article class="tool-card" data-category="centers" data-keywords="">
+                <div class="tool-card-main">
+                    <div class="tool-header">
+                        <div class="tool-icon-wrapper">
+                            <img src="https://www.google.com/s2/favicons?domain=esaic.org&amp;sz=128" alt="شعار الجمعية الأوروبية للتخدير (ESAIC)" loading="lazy" referrerpolicy="no-referrer" data-fallback="fa-heart-pulse">
+                        </div>
+                        <div class="tool-title-area">
+                            <h3 class="tool-title">الجمعية الأوروبية للتخدير (ESAIC)</h3>
+                            <span class="badge badge-free"><i class="fas fa-gift"></i> مجاني / عضوية للطلاب</span>
+                        </div>
+                    </div>
+                    <p class="tool-description">جمعية أوروبية تنشر إرشادات وتوصيات سريرية وتنظم مؤتمرات وبرامج تعليمية للمتدربين، مع مزايا عضوية للطلاب.</p>
+                    <div class="tool-actions">
+                        <a href="https://www.esaic.org/" target="_blank" rel="noopener noreferrer" class="btn-tool btn-visit"><i class="fas fa-external-link-alt"></i> الموقع الرسمي</a>
+                        <button type="button" class="btn-tool btn-alternatives" title="البدائل: ASA، WFSA" aria-expanded="false"><i class="fas fa-exchange-alt"></i> البدائل</button>
+                    </div>
+                    <div class="alt-list dropdown-content-list" style="display: none;">
+<a href="https://www.asahq.org/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> ASA <small class="alt-note">— موارد تعليمية وإرشادات ممارسة</small></a><a href="https://wfsahq.org/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> WFSA <small class="alt-note">— موارد عالمية للتخدير</small></a>
+                    </div>
+                    <div class="youtube-dropdown-wrapper">
+                        <button type="button" class="dropdown-trigger-btn">
+                            <span><i class="fab fa-youtube text-danger"></i> شروحات يوتيوب بالعربي</span>
+                            <i class="fas fa-chevron-down chevron-icon"></i>
+                        </button>
+                        <div class="dropdown-content-list" style="display: none;">
+<a href="https://www.youtube.com/results?search_query=%D8%A5%D8%B1%D8%B4%D8%A7%D8%AF%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AA%D8%AE%D8%AF%D9%8A%D8%B1%20%D8%A7%D9%84%D8%A7%D9%88%D8%B1%D9%88%D8%A8%D9%8A%D8%A9%20ESAIC%20%D8%B4%D8%B1%D8%AD" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> الإرشادات السريرية في التخدير</a><a href="https://www.youtube.com/results?search_query=%D9%85%D8%A4%D8%AA%D9%85%D8%B1%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AA%D8%AE%D8%AF%D9%8A%D8%B1%20%D9%88%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D8%A9%20%D9%84%D9%84%D8%B7%D9%84%D8%A7%D8%A8" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> مؤتمرات التخدير للطلاب</a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <article class="tool-card" data-category="centers" data-keywords="">
+                <div class="tool-card-main">
+                    <div class="tool-header">
+                        <div class="tool-icon-wrapper">
+                            <img src="https://www.google.com/s2/favicons?domain=asahq.org&amp;sz=128" alt="شعار الجمعية الأمريكية لأطباء التخدير (ASA)" loading="lazy" referrerpolicy="no-referrer" data-fallback="fa-staff-snake">
+                        </div>
+                        <div class="tool-title-area">
+                            <h3 class="tool-title">الجمعية الأمريكية لأطباء التخدير (ASA)</h3>
+                            <span class="badge badge-free"><i class="fas fa-gift"></i> مجاني / عضوية</span>
+                        </div>
+                    </div>
+                    <p class="tool-description">تنشر الإرشادات والمعايير المهنية (مثل تصنيف ASA للحالة البدنية) وموارد لسلامة المريض. بعض المحتوى للأعضاء فقط.</p>
+                    <div class="tool-actions">
+                        <a href="https://www.asahq.org/" target="_blank" rel="noopener noreferrer" class="btn-tool btn-visit"><i class="fas fa-external-link-alt"></i> الموقع الرسمي</a>
+                        <button type="button" class="btn-tool btn-alternatives" title="البدائل: ESAIC، Open Anesthesia" aria-expanded="false"><i class="fas fa-exchange-alt"></i> البدائل</button>
+                    </div>
+                    <div class="alt-list dropdown-content-list" style="display: none;">
+<a href="https://www.esaic.org/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> ESAIC <small class="alt-note">— بديل أوروبي</small></a><a href="https://www.openanesthesia.org/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> Open Anesthesia <small class="alt-note">— محتوى تعليمي مجاني</small></a>
+                    </div>
+                    <div class="youtube-dropdown-wrapper">
+                        <button type="button" class="dropdown-trigger-btn">
+                            <span><i class="fab fa-youtube text-danger"></i> شروحات يوتيوب بالعربي</span>
+                            <i class="fas fa-chevron-down chevron-icon"></i>
+                        </button>
+                        <div class="dropdown-content-list" style="display: none;">
+<a href="https://www.youtube.com/results?search_query=%D8%AA%D8%B5%D9%86%D9%8A%D9%81%20ASA%20%D9%84%D9%84%D8%AD%D8%A7%D9%84%D8%A9%20%D8%A7%D9%84%D8%A8%D8%AF%D9%86%D9%8A%D8%A9%20%D9%84%D9%84%D9%85%D8%B1%D9%8A%D8%B6%20%D8%B4%D8%B1%D8%AD" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> تصنيف ASA للمرضى</a><a href="https://www.youtube.com/results?search_query=%D8%B3%D9%84%D8%A7%D9%85%D8%A9%20%D8%A7%D9%84%D9%85%D8%B1%D9%8A%D8%B6%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%AA%D8%AE%D8%AF%D9%8A%D8%B1%20%D8%B4%D8%B1%D8%AD%20%D8%A8%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> سلامة المريض في التخدير</a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <article class="tool-card" data-category="centers" data-keywords="">
+                <div class="tool-card-main">
+                    <div class="tool-header">
+                        <div class="tool-icon-wrapper">
+                            <img src="https://www.google.com/s2/favicons?domain=sccm.org&amp;sz=128" alt="شعار جمعية طب الحالات الحرجة (SCCM)" loading="lazy" referrerpolicy="no-referrer" data-fallback="fa-bed-pulse">
+                        </div>
+                        <div class="tool-title-area">
+                            <h3 class="tool-title">جمعية طب الحالات الحرجة (SCCM)</h3>
+                            <span class="badge badge-free"><i class="fas fa-gift"></i> مجاني / عضوية</span>
+                        </div>
+                    </div>
+                    <p class="tool-description">مرجع العناية المركزة: إرشادات «Surviving Sepsis» وموارد تعليمية للعاملين في وحدات العناية المركزة. بعض الموارد للأعضاء.</p>
+                    <div class="tool-actions">
+                        <a href="https://sccm.org/" target="_blank" rel="noopener noreferrer" class="btn-tool btn-visit"><i class="fas fa-external-link-alt"></i> الموقع الرسمي</a>
+                        <button type="button" class="btn-tool btn-alternatives" title="البدائل: ESICM، LITFL" aria-expanded="false"><i class="fas fa-exchange-alt"></i> البدائل</button>
+                    </div>
+                    <div class="alt-list dropdown-content-list" style="display: none;">
+<a href="https://www.esicm.org/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> ESICM <small class="alt-note">— الجمعية الأوروبية للعناية المركزة</small></a><a href="https://litfl.com/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> LITFL <small class="alt-note">— شروحات مجانية للحالات الحرجة</small></a>
+                    </div>
+                    <div class="youtube-dropdown-wrapper">
+                        <button type="button" class="dropdown-trigger-btn">
+                            <span><i class="fab fa-youtube text-danger"></i> شروحات يوتيوب بالعربي</span>
+                            <i class="fas fa-chevron-down chevron-icon"></i>
+                        </button>
+                        <div class="dropdown-content-list" style="display: none;">
+<a href="https://www.youtube.com/results?search_query=%D8%A5%D8%B1%D8%B4%D8%A7%D8%AF%D8%A7%D8%AA%20%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%A7%D9%86%20Surviving%20Sepsis%20%D8%B4%D8%B1%D8%AD%20%D8%A8%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> إرشادات الإنتان Surviving Sepsis</a><a href="https://www.youtube.com/results?search_query=%D8%A3%D8%B3%D8%A7%D8%B3%D9%8A%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D8%A9%20%D9%84%D9%84%D8%AA%D9%85%D8%B1%D9%8A%D8%B6%20%D9%88%D9%81%D9%86%D9%8A%D9%8A%20%D8%A7%D9%84%D8%AA%D8%AE%D8%AF%D9%8A%D8%B1%20%D8%B4%D8%B1%D8%AD" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> أساسيات وحدة العناية المركزة</a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <article class="tool-card" data-category="centers" data-keywords="">
+                <div class="tool-card-main">
+                    <div class="tool-header">
+                        <div class="tool-icon-wrapper">
+                            <img src="https://www.google.com/s2/favicons?domain=jhsph.edu&amp;sz=128" alt="شعار Johns Hopkins OpenCourseWare" loading="lazy" referrerpolicy="no-referrer" data-fallback="fa-university">
+                        </div>
+                        <div class="tool-title-area">
+                            <h3 class="tool-title">Johns Hopkins OpenCourseWare</h3>
+                            <span class="badge badge-free"><i class="fas fa-gift"></i> مجاني</span>
+                        </div>
+                    </div>
+                    <p class="tool-description">مقررات مفتوحة مجانية من كلية بلومبرغ للصحة العامة: الإحصاء الحيوي والوبائيات ومنهجية البحث بمحاضرات وملفات.</p>
+                    <div class="tool-actions">
+                        <a href="https://ocw.jhsph.edu/" target="_blank" rel="noopener noreferrer" class="btn-tool btn-visit"><i class="fas fa-external-link-alt"></i> الموقع الرسمي</a>
+                        <button type="button" class="btn-tool btn-alternatives" title="البدائل: Coursera، edX" aria-expanded="false"><i class="fas fa-exchange-alt"></i> البدائل</button>
+                    </div>
+                    <div class="alt-list dropdown-content-list" style="display: none;">
+<a href="https://www.coursera.org/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> Coursera <small class="alt-note">— دورات جامعية (التدقيق مجاني في بعضها)</small></a><a href="https://www.edx.org/" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-arrow-up-right-from-square"></i> edX <small class="alt-note">— دورات جامعية عالمية</small></a>
+                    </div>
+                    <div class="youtube-dropdown-wrapper">
+                        <button type="button" class="dropdown-trigger-btn">
+                            <span><i class="fab fa-youtube text-danger"></i> شروحات يوتيوب بالعربي</span>
+                            <i class="fas fa-chevron-down chevron-icon"></i>
+                        </button>
+                        <div class="dropdown-content-list" style="display: none;">
+<a href="https://www.youtube.com/results?search_query=%D8%A7%D9%84%D8%A7%D8%AD%D8%B5%D8%A7%D8%A1%20%D8%A7%D9%84%D8%AD%D9%8A%D9%88%D9%8A%20%D9%88%D8%A7%D9%84%D9%88%D8%A8%D8%A7%D8%A6%D9%8A%D8%A7%D8%AA%20%D8%B4%D8%B1%D8%AD%20%D8%A8%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%20%D9%84%D9%84%D8%B7%D9%84%D8%A7%D8%A8" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> الإحصاء الحيوي والوبائيات</a><a href="https://www.youtube.com/results?search_query=%D9%85%D9%86%D9%87%D8%AC%D9%8A%D8%A9%20%D8%A7%D9%84%D8%A8%D8%AD%D8%AB%20%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%20%D9%81%D9%8A%20%D8%A7%D9%84%D9%85%D8%AC%D8%A7%D9%84%20%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%20%D8%B4%D8%B1%D8%AD" target="_blank" rel="noopener noreferrer" class="dropdown-item-link"><i class="fas fa-play-circle"></i> منهجية البحث العلمي</a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+        </section>
+        <p class="tools-no-results" id="tools-no-results" hidden>
+            <i class="fas fa-circle-info" aria-hidden="true"></i>
+            لا توجد أداة تطابق بحثك. جرّب كلمة أعمّ، أو اختر «كل الأدوات» من التصنيفات أعلاه.
+        </p>
+
+    </main>
+
+    <!-- الفوتر السفلي الموحد للمنصة -->
+    <footer class="site-footer">
+        <div class="container text-center">
+            <p>جميع الحقوق محفوظة © منصة المسارات البحثية ٢٠٢٦</p>
+        </div>
+    </footer>
+
+    <!-- ملف الجافاسكربت الخاص بالصفحة لتشغيل القوائم المنسدلة والتصفية -->
+    <script src="privacy.js"></script>
+<script src="database.js"></script>
+    <script src="site-nav.js"></script>
+<script src="tools.js"></script>
+</body>
+</html>
